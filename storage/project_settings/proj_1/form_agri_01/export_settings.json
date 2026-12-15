@@ -1,0 +1,71 @@
+{
+  "selected_entity_list": null,
+  "comparison_mode": "sub_vs_upload",
+  "source_a": "submissions",
+  "source_b": "uploaded_file",
+  "match_key_a": "SR#",
+  "match_key_b": "SR#",
+  "sub_entity_match_key": "emp_code",
+  "entity_sub_match_key": null,
+  "selected_outsource_cuts": [],
+  "banner_cuts": [
+    "gender",
+    "region"
+  ],
+  "custom_codebook": {
+    "gender": [
+      {
+        "code": "1",
+        "label": "Male",
+        "raw_value": "1"
+      },
+      {
+        "code": "2",
+        "label": "Female",
+        "raw_value": "2"
+      }
+    ],
+    "q1_satisfaction": [
+      {
+        "code": "5",
+        "label": "Very Satisfied",
+        "raw_value": "5"
+      },
+      {
+        "code": "4",
+        "label": "Satisfied",
+        "raw_value": "4"
+      },
+      {
+        "code": "3",
+        "label": "Neutral",
+        "raw_value": "3"
+      },
+      {
+        "code": "2",
+        "label": "Dissatisfied",
+        "raw_value": "2"
+      },
+      {
+        "code": "1",
+        "label": "Very Dissatisfied",
+        "raw_value": "1"
+      }
+    ]
+  },
+  "cut_ranges": {},
+  "outsource_column_placement": "end",
+  "ordered_header_keys": [],
+  "tabulation_groups": [],
+  "preserve_banner_cut_order": false,
+  "excel_styling": {
+    "coloringDirection": "column_wise",
+    "theme": "custom",
+    "customPrimaryColor": "#581C87",
+    "customSecondaryColor": "#E9D5FF",
+    "customStripeColor": "#FAF5FF",
+    "borderStyle": "subtle",
+    "borderColor": "theme",
+    "applyToBothSheets": true
+  }
+}

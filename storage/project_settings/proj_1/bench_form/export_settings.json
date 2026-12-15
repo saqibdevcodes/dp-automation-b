@@ -1,0 +1,29 @@
+{
+  "selected_entity_list": null,
+  "comparison_mode": "sub_vs_upload",
+  "source_a": "submissions",
+  "source_b": "uploaded_file",
+  "match_key_a": null,
+  "match_key_b": null,
+  "sub_entity_match_key": null,
+  "entity_sub_match_key": null,
+  "selected_outsource_cuts": [],
+  "banner_cuts": [
+    "cut_0",
+    "cut_1",
+    "cut_2",
+    "cut_3",
+    "cut_4",
+    "cut_5",
+    "cut_6",
+    "cut_7",
+    "cut_8",
+    "cut_9",
+    "cut_10",
+    "cut_11",
+    "cut_12"
+  ],
+  "custom_codebook": {},
+  "outsource_column_placement": "end",
+  "ordered_header_keys": []
+}

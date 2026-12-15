@@ -1,0 +1,61 @@
+{
+  "selected_entity_list": null,
+  "comparison_mode": "sub_vs_upload",
+  "source_a": "submissions",
+  "source_b": "uploaded_file",
+  "match_key_a": null,
+  "match_key_b": null,
+  "sub_entity_match_key": null,
+  "entity_sub_match_key": null,
+  "selected_outsource_cuts": [],
+  "banner_cuts": [
+    "age"
+  ],
+  "custom_codebook": {},
+  "cut_ranges": {
+    "age": [
+      {
+        "id": "r1",
+        "operator": "less_than",
+        "min": "",
+        "max": "18",
+        "label": "Less than 18",
+        "code": "1"
+      },
+      {
+        "id": "r2",
+        "operator": "between",
+        "min": "18",
+        "max": "25",
+        "label": "18 - 25",
+        "code": "2"
+      },
+      {
+        "id": "r3",
+        "operator": "between",
+        "min": "26",
+        "max": "35",
+        "label": "26 - 35",
+        "code": "3"
+      },
+      {
+        "id": "r4",
+        "operator": "between",
+        "min": "36",
+        "max": "50",
+        "label": "36 - 50",
+        "code": "4"
+      },
+      {
+        "id": "r5",
+        "operator": "greater_than_equal",
+        "min": "51",
+        "max": "",
+        "label": "51 and above",
+        "code": "5"
+      }
+    ]
+  },
+  "outsource_column_placement": "end",
+  "ordered_header_keys": []
+}

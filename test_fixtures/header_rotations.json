@@ -1,0 +1,29 @@
+{
+  "headers": [
+    { "key": "city", "label": "City" },
+    { "key": "q1", "label": "First question" },
+    { "key": "q2", "label": "Second question" },
+    { "key": "q3", "label": "Third question" },
+    { "key": "q4", "label": "Fourth question" }
+  ],
+  "rows": [
+    { "city": "Karachi", "q1": "1", "q2": "2", "q3": "3", "q4": "4" },
+    { "city": "Lahore", "q1": "0", "q2": "1", "q3": "2", "q4": "3" }
+  ],
+  "config": {
+    "common_headers": ["city"],
+    "rotations": [
+      { "id": 1, "headers": ["q3", "q1"] },
+      { "id": 2, "headers": ["q2"] },
+      { "id": 3, "headers": ["q4", "q1"] },
+      { "id": 4, "headers": ["q2", "q3"] }
+    ]
+  },
+  "expected_keys": ["city", "q3", "q1", "q2", "q4", "q1", "q2", "q3"],
+  "expected_headers": ["City", "Third question", "First question", "Second question", "Fourth question", "First question", "Second question", "Third question"],
+  "expected_blocks": [0, 1, 1, 2, 3, 3, 4, 4],
+  "expected_rows": [
+    ["Karachi", "3", "1", "2", "4", "1", "2", "3"],
+    ["Lahore", "2", "0", "1", "3", "0", "1", "2"]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "selected_entity_list": null,
+  "comparison_mode": "sub_vs_upload",
+  "source_a": "submissions",
+  "source_b": "uploaded_file",
+  "match_key_a": null,
+  "match_key_b": null,
+  "sub_entity_match_key": null,
+  "entity_sub_match_key": null,
+  "selected_outsource_cuts": [],
+  "banner_cuts": [
+    "gender"
+  ],
+  "preserve_banner_cut_order": false,
+  "tabulation_groups": [],
+  "custom_codebook": {
+    "gender": [
+      {
+        "code": "male",
+        "label": "Male"
+      },
+      {
+        "code": "female",
+        "label": "Female"
+      }
+    ],
+    "satisfaction": [
+      {
+        "code": "1",
+        "label": "Very Dissatisfied"
+      },
+      {
+        "code": "2",
+        "label": "Dissatisfied"
+      },
+      {
+        "code": "3",
+        "label": "Neutral"
+      },
+      {
+        "code": "4",
+        "label": "Satisfied"
+      },
+      {
+        "code": "5",
+        "label": "Very Satisfied"
+      }
+    ]
+  },
+  "cut_ranges": {},
+  "outsource_column_placement": "end",
+  "ordered_header_keys": [],
+  "excel_styling": {
+    "coloringDirection": "column_wise",
+    "theme": "classic_pastel",
+    "borderStyle": "thin"
+  }
+}

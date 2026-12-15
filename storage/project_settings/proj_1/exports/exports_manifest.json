@@ -1,0 +1,104 @@
+[
+  {
+    "file_id": "exp_1795510914_b72985",
+    "filename": "Tabulation_Workplace_Culture_Survey_of_AKBL_2026_20261124_140154.xlsx",
+    "created_at": "2026-11-24T09:01:55.541981+00:00",
+    "project_id": 1,
+    "form_id": "WPCS 2026 V2",
+    "form_name": "Workplace Culture Survey of AKBL 2026",
+    "file_size": "1.12 MB",
+    "file_size_bytes": 1175466,
+    "records_count": 9941,
+    "questions_count": 12,
+    "banner_cuts": [
+      "Gender",
+      "Age",
+      "Tenure",
+      "Designation",
+      "Region",
+      "Department",
+      "Region 1"
+    ],
+    "styling": {
+      "coloringDirection": "column_wise",
+      "theme": "emerald",
+      "customPrimaryColor": "#1E3A8A",
+      "customSecondaryColor": "#DBEAFE",
+      "customStripeColor": "#F0F7FF",
+      "borderStyle": "thin",
+      "borderColor": "default",
+      "applyToBothSheets": true,
+      "styleSheet1": true,
+      "styleSheet2": true
+    },
+    "is_cleaned": false
+  },
+  {
+    "file_id": "exp_1795503310_150c35",
+    "filename": "Tabulation_Workplace_Culture_Survey_of_AKBL_2026_20261124_115510.xlsx",
+    "created_at": "2026-11-24T06:55:12.366381+00:00",
+    "project_id": 1,
+    "form_id": "WPCS 2026 V2",
+    "form_name": "Workplace Culture Survey of AKBL 2026",
+    "file_size": "7.92 MB",
+    "file_size_bytes": 8300310,
+    "records_count": 9941,
+    "questions_count": 163,
+    "banner_cuts": [
+      "Gender",
+      "Age",
+      "Tenure",
+      "Designation",
+      "Region",
+      "Department",
+      "Region 1"
+    ],
+    "styling": {
+      "coloringDirection": "column_wise",
+      "theme": "emerald",
+      "customPrimaryColor": "#1E3A8A",
+      "customSecondaryColor": "#DBEAFE",
+      "customStripeColor": "#F0F7FF",
+      "borderStyle": "thin",
+      "borderColor": "default",
+      "applyToBothSheets": true,
+      "styleSheet1": true,
+      "styleSheet2": true
+    },
+    "is_cleaned": false
+  },
+  {
+    "file_id": "exp_1795503164_253140",
+    "filename": "Tabulation_Workplace_Culture_Survey_of_AKBL_2026_20261124_115244.xlsx",
+    "created_at": "2026-11-24T06:52:45.661078+00:00",
+    "project_id": 1,
+    "form_id": "WPCS 2026 V2",
+    "form_name": "Workplace Culture Survey of AKBL 2026",
+    "file_size": "1.15 MB",
+    "file_size_bytes": 1209477,
+    "records_count": 9941,
+    "questions_count": 12,
+    "banner_cuts": [
+      "Gender",
+      "Age",
+      "Tenure",
+      "Designation",
+      "Region",
+      "Department",
+      "Region 1"
+    ],
+    "styling": {
+      "coloringDirection": "column_wise",
+      "theme": "emerald",
+      "customPrimaryColor": "#1E3A8A",
+      "customSecondaryColor": "#DBEAFE",
+      "customStripeColor": "#F0F7FF",
+      "borderStyle": "thin",
+      "borderColor": "default",
+      "applyToBothSheets": true,
+      "styleSheet1": true,
+      "styleSheet2": true
+    },
+    "is_cleaned": false
+  }
+]

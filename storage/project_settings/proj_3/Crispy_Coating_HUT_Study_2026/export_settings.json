@@ -1,0 +1,5461 @@
+{
+  "selected_entity_list": "",
+  "comparison_mode": "no_comparison",
+  "source_a": "submissions",
+  "source_b": "uploaded_file",
+  "match_key_a": "",
+  "match_key_b": "",
+  "sub_entity_match_key": "",
+  "entity_sub_match_key": "",
+  "selected_outsource_cuts": [],
+  "outsource_column_placement": "end",
+  "ordered_header_keys": [
+    "date",
+    "serial_no",
+    "interviewer_name",
+    "city",
+    "hint_city",
+    "acknowledge1",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s7a",
+    "s8",
+    "s8a",
+    "s8a_other1",
+    "s8b",
+    "s8c",
+    "s8c_other1",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "sec_a1",
+    "sec_a2",
+    "sec_b",
+    "sec_c",
+    "sec_d",
+    "sec_e1",
+    "sec_e2",
+    "acknowledge2",
+    "s14",
+    "s15",
+    "s16",
+    "s16_other1",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "g1",
+    "g2",
+    "g2_other1",
+    "g3",
+    "g4",
+    "g5",
+    "g5_other1",
+    "g6",
+    "g6_other1",
+    "g7",
+    "g7_other1",
+    "g8",
+    "g8_other1",
+    "respondent_name",
+    "address",
+    "area",
+    "mobile_no",
+    "sample_code_1",
+    "sample_code_2",
+    "sample_code_3",
+    "sample_code_4",
+    "start_phase_1",
+    "acknowledge4_r1",
+    "first_sample_code_1",
+    "p1_r1",
+    "p1a_r1",
+    "p2_r1",
+    "p2_r1_others1",
+    "q1_r1",
+    "q2_r1",
+    "q3_r1",
+    "q4_r1",
+    "q5_r1",
+    "q6_r1",
+    "q7_r1",
+    "q8_r1",
+    "q9_r1",
+    "q10_r1",
+    "q11_r1",
+    "q12_r1",
+    "q13_r1",
+    "q14_r1",
+    "q15_r1",
+    "q16_r1",
+    "q17_r1",
+    "q18_r1",
+    "q19_r1",
+    "q20_r1",
+    "q21_r1",
+    "q22_r1",
+    "q23_r1",
+    "acknowledge56_r1",
+    "q24_r1",
+    "q25_r1",
+    "q26_r1",
+    "q27_r1",
+    "q28_r1",
+    "q29_r1",
+    "q30_r1",
+    "q31_r1",
+    "q32_r1",
+    "q33_r1",
+    "q34_r1",
+    "q34_r1_other1",
+    "q35_r1",
+    "q35a_r1",
+    "q35b_r1",
+    "q35c_r1",
+    "q35d_r1",
+    "q36_r1",
+    "m1_r1",
+    "m2_r1",
+    "m2_r1_other1",
+    "m3_r1",
+    "m3_r1_other1",
+    "m4_r1",
+    "m4_r1_other1",
+    "start_phase_2",
+    "acknowledge4_r2",
+    "q0_sample_code_r2",
+    "p1_r2",
+    "p1a_r2",
+    "p2_r2",
+    "p2_r2_others1",
+    "q1_r2",
+    "q2_r2",
+    "q3_r2",
+    "q4_r2",
+    "q5_r2",
+    "q6_r2",
+    "q7_r2",
+    "q8_r2",
+    "q9_r2",
+    "q10_r2",
+    "q11_r2",
+    "q12_r2",
+    "q13_r2",
+    "q14_r2",
+    "q15_r2",
+    "q16_r2",
+    "q17_r2",
+    "q18_r2",
+    "q19_r2",
+    "q20_r2",
+    "q21_r2",
+    "q22_r2",
+    "q23_r2",
+    "acknowledge56_r2",
+    "q24_r2",
+    "q25_r2",
+    "q26_r2",
+    "q27_r2",
+    "q28_r2",
+    "q29_r2",
+    "q30_r2",
+    "q31_r2",
+    "q32_r2",
+    "q33_r2",
+    "q34_r2",
+    "q34_r2_other1",
+    "q35_r2",
+    "q35a_r2",
+    "q35b_r2",
+    "q35c_r2",
+    "q35d_r2",
+    "q36_r2",
+    "m1_r2",
+    "m2_r2",
+    "m2_r2_other1",
+    "m3_r2",
+    "m3_r2_other1",
+    "m4_r2",
+    "m4_r2_other1",
+    "start_phase_3",
+    "acknowledge4_r3",
+    "q0_sample_code_r3",
+    "p1_r3",
+    "p1a_r3",
+    "p2_r3",
+    "p2_r3_others1",
+    "q1_r3",
+    "q2_r3",
+    "q3_r3",
+    "q4_r3",
+    "q5_r3",
+    "q6_r3",
+    "q7_r3",
+    "q8_r3",
+    "q9_r3",
+    "q10_r3",
+    "q11_r3",
+    "q12_r3",
+    "q13_r3",
+    "q14_r3",
+    "q15_r3",
+    "q16_r3",
+    "q17_r3",
+    "q18_r3",
+    "q19_r3",
+    "q20_r3",
+    "q21_r3",
+    "q22_r3",
+    "q23_r3",
+    "acknowledge56_r3",
+    "q24_r3",
+    "q25_r3",
+    "q26_r3",
+    "q27_r3",
+    "q28_r3",
+    "q29_r3",
+    "q30_r3",
+    "q31_r3",
+    "q32_r3",
+    "q33_r3",
+    "q34_r3",
+    "q34_r3_other1",
+    "q35_r3",
+    "q35a_r3",
+    "q35b_r3",
+    "q35c_r3",
+    "q35d_r3",
+    "q36_r3",
+    "m1_r3",
+    "m2_r3",
+    "m2_r3_other1",
+    "m3_r3",
+    "m3_r3_other1",
+    "m4_r3",
+    "m4_r3_other1",
+    "start_phase_4",
+    "acknowledge4_r4",
+    "q0_sample_code_r4",
+    "p1_r4",
+    "p1a_r4",
+    "p2_r4",
+    "p2_r4_others1",
+    "q1_r4",
+    "q2_r4",
+    "q3_r4",
+    "q4_r4",
+    "q5_r4",
+    "q6_r4",
+    "q7_r4",
+    "q8_r4",
+    "q9_r4",
+    "q10_r4",
+    "q11_r4",
+    "q12_r4",
+    "q13_r4",
+    "q14_r4",
+    "q15_r4",
+    "q16_r4",
+    "q17_r4",
+    "q18_r4",
+    "q19_r4",
+    "q20_r4",
+    "q21_r4",
+    "q22_r4",
+    "q23_r4",
+    "acknowledge56_r4",
+    "q24_r4",
+    "q25_r4",
+    "q26_r4",
+    "q27_r4",
+    "q28_r4",
+    "q29_r4",
+    "q30_r4",
+    "q31_r4",
+    "q32_r4",
+    "q33_r4",
+    "q34_r4",
+    "q34_r4_other1",
+    "q35_r4",
+    "q35a_r4",
+    "q35b_r4",
+    "q35c_r4",
+    "q35d_r4",
+    "q36_r4",
+    "m1_r4",
+    "m2_r4",
+    "m2_r4_other1",
+    "m3_r4",
+    "m3_r4_other1",
+    "m4_r4",
+    "m4_r4_other1",
+    "acknowledge45",
+    "q37_1",
+    "q37_2",
+    "q37_3",
+    "q37_4",
+    "q38"
+  ],
+  "cut_ranges": {},
+  "custom_codebook": {
+    "city": [
+      {
+        "code": "1",
+        "label": "Karachi"
+      },
+      {
+        "code": "2",
+        "label": "Lahore"
+      },
+      {
+        "code": "3",
+        "label": "Islamabad/Rawalpindi"
+      }
+    ],
+    "hint_city": [
+      {
+        "code": "اسلام آباد/راولپنڈی,",
+        "label": "Islamabad/Rawalpindi",
+        "raw_value": "اسلام آباد/راولپنڈی,"
+      },
+      {
+        "code": "لاہور,",
+        "label": "Lahore",
+        "raw_value": "لاہور,"
+      },
+      {
+        "code": "کراچی,",
+        "label": "Karachi",
+        "raw_value": "کراچی,"
+      }
+    ],
+    "s1": [
+      {
+        "code": "1",
+        "label": "Male"
+      },
+      {
+        "code": "2",
+        "label": "Female"
+      }
+    ],
+    "s2": [
+      {
+        "code": "1",
+        "label": "Electronic or print media (eg TV/Radio/Newspaper/Magazine etc.)"
+      },
+      {
+        "code": "2",
+        "label": "Advertising Agency / Public Relations / PR Company"
+      },
+      {
+        "code": "3",
+        "label": "A market research company"
+      },
+      {
+        "code": "4",
+        "label": "Foodstuff Manufacturing/Selling Company/Distribution/Store"
+      },
+      {
+        "code": "786",
+        "label": "Any other (specify) ________"
+      }
+    ],
+    "s3": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "s4": [
+      {
+        "code": "1",
+        "label": "Under 25 years"
+      },
+      {
+        "code": "2",
+        "label": "25 years - 32 years"
+      },
+      {
+        "code": "3",
+        "label": "33 years - 40 years"
+      },
+      {
+        "code": "4",
+        "label": "More than 40 years"
+      }
+    ],
+    "s5": [
+      {
+        "code": "1",
+        "label": "The final decision is mine"
+      },
+      {
+        "code": "2",
+        "label": "I take decisions together with my family"
+      },
+      {
+        "code": "3",
+        "label": "I don't judge"
+      }
+    ],
+    "s6": [
+      {
+        "code": "1",
+        "label": "Less than once a month"
+      },
+      {
+        "code": "2",
+        "label": "Once a month"
+      },
+      {
+        "code": "3",
+        "label": "Twice a month"
+      },
+      {
+        "code": "4",
+        "label": "Three times a month"
+      },
+      {
+        "code": "5",
+        "label": "More than three times a month"
+      }
+    ],
+    "s7": [
+      {
+        "code": "1",
+        "label": "I use a branded coating mix for coating the chicken"
+      },
+      {
+        "code": "2",
+        "label": "I prepare the coating mix myself"
+      }
+    ],
+    "s7a": [
+      {
+        "code": "1",
+        "label": "I use a branded coating mix for coating the chicken"
+      },
+      {
+        "code": "2",
+        "label": "I prepare the coating mix myself"
+      }
+    ],
+    "s8": [
+      {
+        "code": "1",
+        "label": "unmarried"
+      },
+      {
+        "code": "2",
+        "label": "Married"
+      },
+      {
+        "code": "3",
+        "label": "Divorced/Widowed"
+      }
+    ],
+    "s8a": [
+      {
+        "code": "1",
+        "label": "one"
+      },
+      {
+        "code": "2",
+        "label": "two"
+      },
+      {
+        "code": "3",
+        "label": "Three"
+      },
+      {
+        "code": "4",
+        "label": "Four"
+      },
+      {
+        "code": "5",
+        "label": "Five"
+      },
+      {
+        "code": "786",
+        "label": "More than five (specify)"
+      }
+    ],
+    "s8b": [
+      {
+        "code": "1",
+        "label": "1-5 years"
+      },
+      {
+        "code": "2",
+        "label": "6-11 years"
+      },
+      {
+        "code": "3",
+        "label": "12-17 years"
+      },
+      {
+        "code": "4",
+        "label": "18 years and above"
+      }
+    ],
+    "s8c": [
+      {
+        "code": "1",
+        "label": "I myself"
+      },
+      {
+        "code": "786",
+        "label": "Any other (specify) ________"
+      }
+    ],
+    "s9": [
+      {
+        "code": "1",
+        "label": "Uneducated/Illiterate"
+      },
+      {
+        "code": "2",
+        "label": "Less than primary"
+      },
+      {
+        "code": "3",
+        "label": "5th to 8th grade"
+      },
+      {
+        "code": "4",
+        "label": "Matric/ O Level"
+      },
+      {
+        "code": "5",
+        "label": "Intermediate/ A Level"
+      },
+      {
+        "code": "6",
+        "label": "Graduate"
+      },
+      {
+        "code": "7",
+        "label": "Post graduate"
+      }
+    ],
+    "s10": [
+      {
+        "code": "1",
+        "label": "Uneducated/Illiterate"
+      },
+      {
+        "code": "2",
+        "label": "Less than primary"
+      },
+      {
+        "code": "3",
+        "label": "5th to 8th grade"
+      },
+      {
+        "code": "4",
+        "label": "Matric/ O Level"
+      },
+      {
+        "code": "5",
+        "label": "Intermediate/ A Level"
+      },
+      {
+        "code": "6",
+        "label": "Graduate"
+      },
+      {
+        "code": "7",
+        "label": "Post graduate"
+      }
+    ],
+    "s11": [
+      {
+        "code": "1",
+        "label": "Unskilled labour"
+      },
+      {
+        "code": "2",
+        "label": "Petty Trader"
+      },
+      {
+        "code": "3",
+        "label": "Skilled workers"
+      },
+      {
+        "code": "4",
+        "label": "Non-Executive Staff (Clerk/Salesman)"
+      },
+      {
+        "code": "5",
+        "label": "Supervisor level"
+      },
+      {
+        "code": "6",
+        "label": "Officer/Executive Small Vendors"
+      },
+      {
+        "code": "7",
+        "label": "Lower/Middle Officer/Executive"
+      },
+      {
+        "code": "8",
+        "label": "Self-Employed/Providers of Professional Services (Doctors/Lawyers)"
+      },
+      {
+        "code": "9",
+        "label": "Medium-sized business"
+      },
+      {
+        "code": "10",
+        "label": "Senior Executive/Officer"
+      },
+      {
+        "code": "11",
+        "label": "Large Business/Factory Owner"
+      },
+      {
+        "code": "12",
+        "label": "Retired"
+      },
+      {
+        "code": "13",
+        "label": "housewife"
+      },
+      {
+        "code": "14",
+        "label": "The student"
+      }
+    ],
+    "s12": [
+      {
+        "code": "1",
+        "label": "Unskilled labour"
+      },
+      {
+        "code": "2",
+        "label": "Petty Trader"
+      },
+      {
+        "code": "3",
+        "label": "Skilled workers"
+      },
+      {
+        "code": "4",
+        "label": "Non-Executive Staff (Clerk/Salesman)"
+      },
+      {
+        "code": "5",
+        "label": "Supervisor level"
+      },
+      {
+        "code": "6",
+        "label": "Officer/Executive Small Vendors"
+      },
+      {
+        "code": "7",
+        "label": "Lower/Middle Officer/Executive"
+      },
+      {
+        "code": "8",
+        "label": "Self-Employed/Providers of Professional Services (Doctors/Lawyers)"
+      },
+      {
+        "code": "9",
+        "label": "Medium-sized business"
+      },
+      {
+        "code": "10",
+        "label": "Senior Executive/Officer"
+      },
+      {
+        "code": "11",
+        "label": "Large Business/Factory Owner"
+      },
+      {
+        "code": "12",
+        "label": "Retired"
+      }
+    ],
+    "s13": [
+      {
+        "code": "1",
+        "label": "Unskilled labour"
+      },
+      {
+        "code": "2",
+        "label": "Petty Trader"
+      },
+      {
+        "code": "3",
+        "label": "Skilled workers"
+      },
+      {
+        "code": "4",
+        "label": "Non-Executive Staff (Clerk/Salesman)"
+      },
+      {
+        "code": "5",
+        "label": "Supervisor level"
+      },
+      {
+        "code": "6",
+        "label": "Officer/Executive Small Vendors"
+      },
+      {
+        "code": "7",
+        "label": "Lower/Middle Officer/Executive"
+      },
+      {
+        "code": "8",
+        "label": "Self-Employed/Providers of Professional Services (Doctors/Lawyers)"
+      },
+      {
+        "code": "9",
+        "label": "Medium-sized business"
+      },
+      {
+        "code": "10",
+        "label": "Senior Executive/Officer"
+      },
+      {
+        "code": "11",
+        "label": "Large Business/Factory Owner"
+      },
+      {
+        "code": "12",
+        "label": "Retired"
+      }
+    ],
+    "s14": [
+      {
+        "code": "1",
+        "label": "Fried chicken"
+      },
+      {
+        "code": "2",
+        "label": "Fried chips"
+      },
+      {
+        "code": "3",
+        "label": "Burgers"
+      },
+      {
+        "code": "4",
+        "label": "Pizza"
+      },
+      {
+        "code": "5",
+        "label": "Samosa"
+      },
+      {
+        "code": "6",
+        "label": "Spring roll"
+      },
+      {
+        "code": "7",
+        "label": "Nuggets"
+      },
+      {
+        "code": "99",
+        "label": "None of these products were consumed"
+      }
+    ],
+    "s15": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "s16": [
+      {
+        "code": "1",
+        "label": "Dashi"
+      },
+      {
+        "code": "2",
+        "label": "Falak"
+      },
+      {
+        "code": "3",
+        "label": "Knorr"
+      },
+      {
+        "code": "786",
+        "label": "Any other (specify)"
+      }
+    ],
+    "s18": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "s19": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "s20": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "g1": [
+      {
+        "code": "1",
+        "label": "Children like to eat more"
+      },
+      {
+        "code": "2",
+        "label": "Adults like to eat more"
+      },
+      {
+        "code": "3",
+        "label": "Both like equally"
+      }
+    ],
+    "g2": [
+      {
+        "code": "1",
+        "label": "In the morning breakfast"
+      },
+      {
+        "code": "2",
+        "label": "After lunch"
+      },
+      {
+        "code": "3",
+        "label": "With evening tea"
+      },
+      {
+        "code": "4",
+        "label": "On weekends"
+      },
+      {
+        "code": "5",
+        "label": "At gatherings/parties"
+      },
+      {
+        "code": "6",
+        "label": "On Eid"
+      },
+      {
+        "code": "7",
+        "label": "Sal at the knot"
+      },
+      {
+        "code": "8",
+        "label": "At the behest of the children"
+      },
+      {
+        "code": "9",
+        "label": "With relatives/friends"
+      },
+      {
+        "code": "10",
+        "label": "When special guests arrive"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "g3": [
+      {
+        "code": "1",
+        "label": "increased in number,"
+      },
+      {
+        "code": "2",
+        "label": "The number decreased"
+      },
+      {
+        "code": "3",
+        "label": "The number has remained the same"
+      }
+    ],
+    "g5": [
+      {
+        "code": "1",
+        "label": "Chicken (with bone)"
+      },
+      {
+        "code": "2",
+        "label": "Chicken fillet (for burgers)"
+      },
+      {
+        "code": "3",
+        "label": "Chicken strips /chicken strips"
+      },
+      {
+        "code": "4",
+        "label": "Nuggets/"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "g6": [
+      {
+        "code": "1",
+        "label": "Less than 500 grams"
+      },
+      {
+        "code": "2",
+        "label": "500-1000 grams"
+      },
+      {
+        "code": "3",
+        "label": "1-2 kg"
+      },
+      {
+        "code": "4",
+        "label": "More than 2 kg"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "g7": [
+      {
+        "code": "1",
+        "label": "1-2 persons"
+      },
+      {
+        "code": "2",
+        "label": "3-4 persons"
+      },
+      {
+        "code": "3",
+        "label": "More than 4 persons"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "g8": [
+      {
+        "code": "1",
+        "label": "Less than 500 grams"
+      },
+      {
+        "code": "2",
+        "label": "500-1000 grams"
+      },
+      {
+        "code": "3",
+        "label": "1-2 kg"
+      },
+      {
+        "code": "4",
+        "label": "More than 2 kg"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "p1_r1": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "p2_r1": [
+      {
+        "code": "1",
+        "label": "The whole pack"
+      },
+      {
+        "code": "2",
+        "label": "Three quarters of the pack"
+      },
+      {
+        "code": "3",
+        "label": "Half a pack"
+      },
+      {
+        "code": "4",
+        "label": "A quarter of a pack"
+      },
+      {
+        "code": "5",
+        "label": "Less than a quarter of the pack"
+      }
+    ],
+    "q1_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q2_r1": [
+      {
+        "code": "5",
+        "label": "Seemed too easy"
+      },
+      {
+        "code": "4",
+        "label": "Somewhat easy"
+      },
+      {
+        "code": "3",
+        "label": "It was neither easy nor difficult"
+      },
+      {
+        "code": "2",
+        "label": "Somewhat difficult"
+      },
+      {
+        "code": "1",
+        "label": "It was very difficult"
+      }
+    ],
+    "q3_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q4_r1": [
+      {
+        "code": "5",
+        "label": "Too deep"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Very little deep"
+      }
+    ],
+    "q5_r1": [
+      {
+        "code": "5",
+        "label": "Sticks very well"
+      },
+      {
+        "code": "4",
+        "label": "Sticks somewhat well"
+      },
+      {
+        "code": "3",
+        "label": "Neither well-glued nor badly-glued"
+      },
+      {
+        "code": "2",
+        "label": "Not sticking well at all"
+      },
+      {
+        "code": "1",
+        "label": "Didn't stick well at all"
+      }
+    ],
+    "q6_r1": [
+      {
+        "code": "7",
+        "label": "Liked it a lot"
+      },
+      {
+        "code": "6",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "Not liked enough"
+      },
+      {
+        "code": "1",
+        "label": "Disliked a lot"
+      }
+    ],
+    "q9_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q10_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q11_r1": [
+      {
+        "code": "5",
+        "label": "Too deep"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Very little deep"
+      }
+    ],
+    "q12_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q13_r1": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q14_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q15_r1": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q16_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q17_r1": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q18_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q19_r1": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q20_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q21_r1": [
+      {
+        "code": "5",
+        "label": "Very juicy"
+      },
+      {
+        "code": "4",
+        "label": "A bit more juicy"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "A bit more dry"
+      },
+      {
+        "code": "1",
+        "label": "Very dry"
+      }
+    ],
+    "q22_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q23_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q24_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q25_r1": [
+      {
+        "code": "5",
+        "label": "Sticks very well"
+      },
+      {
+        "code": "4",
+        "label": "Sticks somewhat well"
+      },
+      {
+        "code": "3",
+        "label": "Neither well-glued nor badly-glued"
+      },
+      {
+        "code": "2",
+        "label": "Not sticking well at all"
+      },
+      {
+        "code": "1",
+        "label": "Didn't stick well at all"
+      }
+    ],
+    "q26_r1": [
+      {
+        "code": "5",
+        "label": "It was very thick"
+      },
+      {
+        "code": "4",
+        "label": "It was somewhat thick"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "She was somewhat thin"
+      },
+      {
+        "code": "1",
+        "label": "She was very thin"
+      }
+    ],
+    "q27_r1": [
+      {
+        "code": "5",
+        "label": "Absorbed too much"
+      },
+      {
+        "code": "4",
+        "label": "Absorbed a bit more"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Absorbed somewhat less"
+      },
+      {
+        "code": "1",
+        "label": "Very little absorbed"
+      }
+    ],
+    "q28_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q29_r1": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q30_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q31_r1": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q32_r1": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q33_r1": [
+      {
+        "code": "5",
+        "label": "Saves a lot of time"
+      },
+      {
+        "code": "4",
+        "label": "Saves some time"
+      },
+      {
+        "code": "3",
+        "label": "Takes about the same amount of time as it normally takes"
+      },
+      {
+        "code": "2",
+        "label": "Takes a bit more time than it usually takes"
+      },
+      {
+        "code": "1",
+        "label": "Takes a lot longer than it usually takes"
+      }
+    ],
+    "q34_r1": [
+      {
+        "code": "1",
+        "label": "5 – 10 minutes"
+      },
+      {
+        "code": "2",
+        "label": "10 -15 minutes"
+      },
+      {
+        "code": "3",
+        "label": "15 – 20 minutes"
+      },
+      {
+        "code": "4",
+        "label": "20 -25 minutes"
+      },
+      {
+        "code": "5",
+        "label": "25 – 30 minutes"
+      },
+      {
+        "code": "6",
+        "label": "More than 30 minutes"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "q35_r1": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ],
+    "q35a_r1": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35b_r1": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35c_r1": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35d_r1": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q36_r1": [
+      {
+        "code": "10",
+        "label": "Would absolutely recommend"
+      },
+      {
+        "code": "9",
+        "label": "9"
+      },
+      {
+        "code": "8",
+        "label": "8"
+      },
+      {
+        "code": "7",
+        "label": "7"
+      },
+      {
+        "code": "6",
+        "label": "6"
+      },
+      {
+        "code": "5",
+        "label": "5"
+      },
+      {
+        "code": "4",
+        "label": "4"
+      },
+      {
+        "code": "3",
+        "label": "3"
+      },
+      {
+        "code": "2",
+        "label": "2"
+      },
+      {
+        "code": "1",
+        "label": "1"
+      },
+      {
+        "code": "0",
+        "label": "Would not recommend at all"
+      }
+    ],
+    "m2_r1": [
+      {
+        "code": "1",
+        "label": "The flour"
+      },
+      {
+        "code": "2",
+        "label": "salt"
+      },
+      {
+        "code": "3",
+        "label": "Black pepper"
+      },
+      {
+        "code": "4",
+        "label": "Red pepper powder"
+      },
+      {
+        "code": "5",
+        "label": "Hot spice"
+      },
+      {
+        "code": "6",
+        "label": "Bread crumbs"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "m3_r1": [
+      {
+        "code": "1",
+        "label": "30 minutes"
+      },
+      {
+        "code": "2",
+        "label": "30 minutes to an hour"
+      },
+      {
+        "code": "3",
+        "label": "1-2 hours"
+      },
+      {
+        "code": "4",
+        "label": "2-3 hours"
+      },
+      {
+        "code": "5",
+        "label": "3-4 hours"
+      },
+      {
+        "code": "6",
+        "label": "More than 4 hours"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "m4_r1": [
+      {
+        "code": "1",
+        "label": "salt"
+      },
+      {
+        "code": "2",
+        "label": "Black pepper"
+      },
+      {
+        "code": "3",
+        "label": "Red pepper powder"
+      },
+      {
+        "code": "4",
+        "label": "Dadri Chilli"
+      },
+      {
+        "code": "5",
+        "label": "Chaat masala"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "p1_r2": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "p2_r2": [
+      {
+        "code": "1",
+        "label": "The whole pack"
+      },
+      {
+        "code": "2",
+        "label": "Three quarters of the pack"
+      },
+      {
+        "code": "3",
+        "label": "Half a pack"
+      },
+      {
+        "code": "4",
+        "label": "A quarter of a pack"
+      },
+      {
+        "code": "5",
+        "label": "Less than a quarter of the pack"
+      }
+    ],
+    "q1_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q2_r2": [
+      {
+        "code": "5",
+        "label": "Seemed too easy"
+      },
+      {
+        "code": "4",
+        "label": "Somewhat easy"
+      },
+      {
+        "code": "3",
+        "label": "It was neither easy nor difficult"
+      },
+      {
+        "code": "2",
+        "label": "Somewhat difficult"
+      },
+      {
+        "code": "1",
+        "label": "It was very difficult"
+      }
+    ],
+    "q3_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q4_r2": [
+      {
+        "code": "5",
+        "label": "Too deep"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Very little deep"
+      }
+    ],
+    "q5_r2": [
+      {
+        "code": "5",
+        "label": "Sticks very well"
+      },
+      {
+        "code": "4",
+        "label": "Sticks somewhat well"
+      },
+      {
+        "code": "3",
+        "label": "Neither well-glued nor badly-glued"
+      },
+      {
+        "code": "2",
+        "label": "Not sticking well at all"
+      },
+      {
+        "code": "1",
+        "label": "Didn't stick well at all"
+      }
+    ],
+    "q6_r2": [
+      {
+        "code": "7",
+        "label": "Liked it a lot"
+      },
+      {
+        "code": "6",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "Not liked enough"
+      },
+      {
+        "code": "1",
+        "label": "Disliked a lot"
+      }
+    ],
+    "q9_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q10_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q11_r2": [
+      {
+        "code": "5",
+        "label": "Too deep"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Very little deep"
+      }
+    ],
+    "q12_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q13_r2": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q14_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q15_r2": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q16_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q17_r2": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q18_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q19_r2": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q20_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q21_r2": [
+      {
+        "code": "5",
+        "label": "Very juicy"
+      },
+      {
+        "code": "4",
+        "label": "A bit more juicy"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "A bit more dry"
+      },
+      {
+        "code": "1",
+        "label": "Very dry"
+      }
+    ],
+    "q22_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q23_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q24_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q25_r2": [
+      {
+        "code": "5",
+        "label": "Sticks very well"
+      },
+      {
+        "code": "4",
+        "label": "Sticks somewhat well"
+      },
+      {
+        "code": "3",
+        "label": "Neither well-glued nor badly-glued"
+      },
+      {
+        "code": "2",
+        "label": "Not sticking well at all"
+      },
+      {
+        "code": "1",
+        "label": "Didn't stick well at all"
+      }
+    ],
+    "q26_r2": [
+      {
+        "code": "5",
+        "label": "It was very thick"
+      },
+      {
+        "code": "4",
+        "label": "It was somewhat thick"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "She was somewhat thin"
+      },
+      {
+        "code": "1",
+        "label": "She was very thin"
+      }
+    ],
+    "q27_r2": [
+      {
+        "code": "5",
+        "label": "Absorbed too much"
+      },
+      {
+        "code": "4",
+        "label": "Absorbed a bit more"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Absorbed somewhat less"
+      },
+      {
+        "code": "1",
+        "label": "Very little absorbed"
+      }
+    ],
+    "q28_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q29_r2": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q30_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q31_r2": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q32_r2": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q33_r2": [
+      {
+        "code": "5",
+        "label": "Saves a lot of time"
+      },
+      {
+        "code": "4",
+        "label": "Saves some time"
+      },
+      {
+        "code": "3",
+        "label": "Takes about the same amount of time as it normally takes"
+      },
+      {
+        "code": "2",
+        "label": "Takes a bit more time than it usually takes"
+      },
+      {
+        "code": "1",
+        "label": "Takes a lot longer than it usually takes"
+      }
+    ],
+    "q34_r2": [
+      {
+        "code": "1",
+        "label": "5 – 10 minutes"
+      },
+      {
+        "code": "2",
+        "label": "10 -15 minutes"
+      },
+      {
+        "code": "3",
+        "label": "15 – 20 minutes"
+      },
+      {
+        "code": "4",
+        "label": "20 -25 minutes"
+      },
+      {
+        "code": "5",
+        "label": "25 – 30 minutes"
+      },
+      {
+        "code": "6",
+        "label": "More than 30 minutes"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "q35_r2": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ],
+    "q35a_r2": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35b_r2": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35c_r2": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35d_r2": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q36_r2": [
+      {
+        "code": "10",
+        "label": "Would absolutely recommend"
+      },
+      {
+        "code": "9",
+        "label": "9"
+      },
+      {
+        "code": "8",
+        "label": "8"
+      },
+      {
+        "code": "7",
+        "label": "7"
+      },
+      {
+        "code": "6",
+        "label": "6"
+      },
+      {
+        "code": "5",
+        "label": "5"
+      },
+      {
+        "code": "4",
+        "label": "4"
+      },
+      {
+        "code": "3",
+        "label": "3"
+      },
+      {
+        "code": "2",
+        "label": "2"
+      },
+      {
+        "code": "1",
+        "label": "1"
+      },
+      {
+        "code": "0",
+        "label": "Would not recommend at all"
+      }
+    ],
+    "m2_r2": [
+      {
+        "code": "1",
+        "label": "The flour"
+      },
+      {
+        "code": "2",
+        "label": "salt"
+      },
+      {
+        "code": "3",
+        "label": "Black pepper"
+      },
+      {
+        "code": "4",
+        "label": "Red pepper powder"
+      },
+      {
+        "code": "5",
+        "label": "Hot spice"
+      },
+      {
+        "code": "6",
+        "label": "Bread crumbs"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "m3_r2": [
+      {
+        "code": "1",
+        "label": "30 minutes"
+      },
+      {
+        "code": "2",
+        "label": "30 minutes to an hour"
+      },
+      {
+        "code": "3",
+        "label": "1-2 hours"
+      },
+      {
+        "code": "4",
+        "label": "2-3 hours"
+      },
+      {
+        "code": "5",
+        "label": "3-4 hours"
+      },
+      {
+        "code": "6",
+        "label": "More than 4 hours"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "m4_r2": [
+      {
+        "code": "1",
+        "label": "salt"
+      },
+      {
+        "code": "2",
+        "label": "Black pepper"
+      },
+      {
+        "code": "3",
+        "label": "Red pepper powder"
+      },
+      {
+        "code": "4",
+        "label": "Dadri Chilli"
+      },
+      {
+        "code": "5",
+        "label": "Chaat masala"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "p1_r3": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "p2_r3": [
+      {
+        "code": "1",
+        "label": "The whole pack"
+      },
+      {
+        "code": "2",
+        "label": "Three quarters of the pack"
+      },
+      {
+        "code": "3",
+        "label": "Half a pack"
+      },
+      {
+        "code": "4",
+        "label": "A quarter of a pack"
+      },
+      {
+        "code": "5",
+        "label": "Less than a quarter of the pack"
+      }
+    ],
+    "q1_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q2_r3": [
+      {
+        "code": "5",
+        "label": "Seemed too easy"
+      },
+      {
+        "code": "4",
+        "label": "Somewhat easy"
+      },
+      {
+        "code": "3",
+        "label": "It was neither easy nor difficult"
+      },
+      {
+        "code": "2",
+        "label": "Somewhat difficult"
+      },
+      {
+        "code": "1",
+        "label": "It was very difficult"
+      }
+    ],
+    "q3_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q4_r3": [
+      {
+        "code": "5",
+        "label": "Too deep"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Very little deep"
+      }
+    ],
+    "q5_r3": [
+      {
+        "code": "5",
+        "label": "Sticks very well"
+      },
+      {
+        "code": "4",
+        "label": "Sticks somewhat well"
+      },
+      {
+        "code": "3",
+        "label": "Neither well-glued nor badly-glued"
+      },
+      {
+        "code": "2",
+        "label": "Not sticking well at all"
+      },
+      {
+        "code": "1",
+        "label": "Didn't stick well at all"
+      }
+    ],
+    "q6_r3": [
+      {
+        "code": "7",
+        "label": "Liked it a lot"
+      },
+      {
+        "code": "6",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "Not liked enough"
+      },
+      {
+        "code": "1",
+        "label": "Disliked a lot"
+      }
+    ],
+    "q9_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q10_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q11_r3": [
+      {
+        "code": "5",
+        "label": "Too deep"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Very little deep"
+      }
+    ],
+    "q12_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q13_r3": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q14_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q15_r3": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q16_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q17_r3": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q18_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q19_r3": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q20_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q21_r3": [
+      {
+        "code": "5",
+        "label": "Very juicy"
+      },
+      {
+        "code": "4",
+        "label": "A bit more juicy"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "A bit more dry"
+      },
+      {
+        "code": "1",
+        "label": "Very dry"
+      }
+    ],
+    "q22_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q23_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q24_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q25_r3": [
+      {
+        "code": "5",
+        "label": "Sticks very well"
+      },
+      {
+        "code": "4",
+        "label": "Sticks somewhat well"
+      },
+      {
+        "code": "3",
+        "label": "Neither well-glued nor badly-glued"
+      },
+      {
+        "code": "2",
+        "label": "Not sticking well at all"
+      },
+      {
+        "code": "1",
+        "label": "Didn't stick well at all"
+      }
+    ],
+    "q26_r3": [
+      {
+        "code": "5",
+        "label": "It was very thick"
+      },
+      {
+        "code": "4",
+        "label": "It was somewhat thick"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "She was somewhat thin"
+      },
+      {
+        "code": "1",
+        "label": "She was very thin"
+      }
+    ],
+    "q27_r3": [
+      {
+        "code": "5",
+        "label": "Absorbed too much"
+      },
+      {
+        "code": "4",
+        "label": "Absorbed a bit more"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Absorbed somewhat less"
+      },
+      {
+        "code": "1",
+        "label": "Very little absorbed"
+      }
+    ],
+    "q28_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q29_r3": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q30_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q31_r3": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q32_r3": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q33_r3": [
+      {
+        "code": "5",
+        "label": "Saves a lot of time"
+      },
+      {
+        "code": "4",
+        "label": "Saves some time"
+      },
+      {
+        "code": "3",
+        "label": "Takes about the same amount of time as it normally takes"
+      },
+      {
+        "code": "2",
+        "label": "Takes a bit more time than it usually takes"
+      },
+      {
+        "code": "1",
+        "label": "Takes a lot longer than it usually takes"
+      }
+    ],
+    "q34_r3": [
+      {
+        "code": "1",
+        "label": "5 – 10 minutes"
+      },
+      {
+        "code": "2",
+        "label": "10 -15 minutes"
+      },
+      {
+        "code": "3",
+        "label": "15 – 20 minutes"
+      },
+      {
+        "code": "4",
+        "label": "20 -25 minutes"
+      },
+      {
+        "code": "5",
+        "label": "25 – 30 minutes"
+      },
+      {
+        "code": "6",
+        "label": "More than 30 minutes"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "q35_r3": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ],
+    "q35a_r3": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35b_r3": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35c_r3": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35d_r3": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q36_r3": [
+      {
+        "code": "10",
+        "label": "Would absolutely recommend"
+      },
+      {
+        "code": "9",
+        "label": "9"
+      },
+      {
+        "code": "8",
+        "label": "8"
+      },
+      {
+        "code": "7",
+        "label": "7"
+      },
+      {
+        "code": "6",
+        "label": "6"
+      },
+      {
+        "code": "5",
+        "label": "5"
+      },
+      {
+        "code": "4",
+        "label": "4"
+      },
+      {
+        "code": "3",
+        "label": "3"
+      },
+      {
+        "code": "2",
+        "label": "2"
+      },
+      {
+        "code": "1",
+        "label": "1"
+      },
+      {
+        "code": "0",
+        "label": "Would not recommend at all"
+      }
+    ],
+    "m2_r3": [
+      {
+        "code": "1",
+        "label": "The flour"
+      },
+      {
+        "code": "2",
+        "label": "salt"
+      },
+      {
+        "code": "3",
+        "label": "Black pepper"
+      },
+      {
+        "code": "4",
+        "label": "Red pepper powder"
+      },
+      {
+        "code": "5",
+        "label": "Hot spice"
+      },
+      {
+        "code": "6",
+        "label": "Bread crumbs"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "m3_r3": [
+      {
+        "code": "1",
+        "label": "30 minutes"
+      },
+      {
+        "code": "2",
+        "label": "30 minutes to an hour"
+      },
+      {
+        "code": "3",
+        "label": "1-2 hours"
+      },
+      {
+        "code": "4",
+        "label": "2-3 hours"
+      },
+      {
+        "code": "5",
+        "label": "3-4 hours"
+      },
+      {
+        "code": "6",
+        "label": "More than 4 hours"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "m4_r3": [
+      {
+        "code": "1",
+        "label": "salt"
+      },
+      {
+        "code": "2",
+        "label": "Black pepper"
+      },
+      {
+        "code": "3",
+        "label": "Red pepper powder"
+      },
+      {
+        "code": "4",
+        "label": "Dadri Chilli"
+      },
+      {
+        "code": "5",
+        "label": "Chaat masala"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "p1_r4": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "p2_r4": [
+      {
+        "code": "1",
+        "label": "The whole pack"
+      },
+      {
+        "code": "2",
+        "label": "Three quarters of the pack"
+      },
+      {
+        "code": "3",
+        "label": "Half a pack"
+      },
+      {
+        "code": "4",
+        "label": "A quarter of a pack"
+      },
+      {
+        "code": "5",
+        "label": "Less than a quarter of the pack"
+      }
+    ],
+    "q1_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q2_r4": [
+      {
+        "code": "5",
+        "label": "Seemed too easy"
+      },
+      {
+        "code": "4",
+        "label": "Somewhat easy"
+      },
+      {
+        "code": "3",
+        "label": "It was neither easy nor difficult"
+      },
+      {
+        "code": "2",
+        "label": "Somewhat difficult"
+      },
+      {
+        "code": "1",
+        "label": "It was very difficult"
+      }
+    ],
+    "q3_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q4_r4": [
+      {
+        "code": "5",
+        "label": "Too deep"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Very little deep"
+      }
+    ],
+    "q5_r4": [
+      {
+        "code": "5",
+        "label": "Sticks very well"
+      },
+      {
+        "code": "4",
+        "label": "Sticks somewhat well"
+      },
+      {
+        "code": "3",
+        "label": "Neither well-glued nor badly-glued"
+      },
+      {
+        "code": "2",
+        "label": "Not sticking well at all"
+      },
+      {
+        "code": "1",
+        "label": "Didn't stick well at all"
+      }
+    ],
+    "q6_r4": [
+      {
+        "code": "7",
+        "label": "Liked it a lot"
+      },
+      {
+        "code": "6",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "Not liked enough"
+      },
+      {
+        "code": "1",
+        "label": "Disliked a lot"
+      }
+    ],
+    "q9_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q10_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q11_r4": [
+      {
+        "code": "5",
+        "label": "Too deep"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Very little deep"
+      }
+    ],
+    "q12_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q13_r4": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q14_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q15_r4": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q16_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q17_r4": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q18_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q19_r4": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q20_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q21_r4": [
+      {
+        "code": "5",
+        "label": "Very juicy"
+      },
+      {
+        "code": "4",
+        "label": "A bit more juicy"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "A bit more dry"
+      },
+      {
+        "code": "1",
+        "label": "Very dry"
+      }
+    ],
+    "q22_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q23_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q24_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q25_r4": [
+      {
+        "code": "5",
+        "label": "Sticks very well"
+      },
+      {
+        "code": "4",
+        "label": "Sticks somewhat well"
+      },
+      {
+        "code": "3",
+        "label": "Neither well-glued nor badly-glued"
+      },
+      {
+        "code": "2",
+        "label": "Not sticking well at all"
+      },
+      {
+        "code": "1",
+        "label": "Didn't stick well at all"
+      }
+    ],
+    "q26_r4": [
+      {
+        "code": "5",
+        "label": "It was very thick"
+      },
+      {
+        "code": "4",
+        "label": "It was somewhat thick"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "She was somewhat thin"
+      },
+      {
+        "code": "1",
+        "label": "She was very thin"
+      }
+    ],
+    "q27_r4": [
+      {
+        "code": "5",
+        "label": "Absorbed too much"
+      },
+      {
+        "code": "4",
+        "label": "Absorbed a bit more"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Absorbed somewhat less"
+      },
+      {
+        "code": "1",
+        "label": "Very little absorbed"
+      }
+    ],
+    "q28_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q29_r4": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q30_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q31_r4": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q32_r4": [
+      {
+        "code": "5",
+        "label": "Too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a little longer"
+      },
+      {
+        "code": "3",
+        "label": "Just Right"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q33_r4": [
+      {
+        "code": "5",
+        "label": "Saves a lot of time"
+      },
+      {
+        "code": "4",
+        "label": "Saves some time"
+      },
+      {
+        "code": "3",
+        "label": "Takes about the same amount of time as it normally takes"
+      },
+      {
+        "code": "2",
+        "label": "Takes a bit more time than it usually takes"
+      },
+      {
+        "code": "1",
+        "label": "Takes a lot longer than it usually takes"
+      }
+    ],
+    "q34_r4": [
+      {
+        "code": "1",
+        "label": "5 – 10 minutes"
+      },
+      {
+        "code": "2",
+        "label": "10 -15 minutes"
+      },
+      {
+        "code": "3",
+        "label": "15 – 20 minutes"
+      },
+      {
+        "code": "4",
+        "label": "20 -25 minutes"
+      },
+      {
+        "code": "5",
+        "label": "25 – 30 minutes"
+      },
+      {
+        "code": "6",
+        "label": "More than 30 minutes"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "q35_r4": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ],
+    "q35a_r4": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35b_r4": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35c_r4": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q35d_r4": [
+      {
+        "code": "1",
+        "label": "120 -130 Rs"
+      },
+      {
+        "code": "2",
+        "label": "131 -140 Rs"
+      },
+      {
+        "code": "3",
+        "label": "141 -150 Rs"
+      },
+      {
+        "code": "4",
+        "label": "151 -160 Rs"
+      },
+      {
+        "code": "5",
+        "label": "161 -170 Rs"
+      },
+      {
+        "code": "6",
+        "label": "171 -180 Rs"
+      },
+      {
+        "code": "7",
+        "label": "181 -190 Rs"
+      },
+      {
+        "code": "8",
+        "label": "191 -200 Rs"
+      }
+    ],
+    "q36_r4": [
+      {
+        "code": "10",
+        "label": "Would absolutely recommend"
+      },
+      {
+        "code": "9",
+        "label": "9"
+      },
+      {
+        "code": "8",
+        "label": "8"
+      },
+      {
+        "code": "7",
+        "label": "7"
+      },
+      {
+        "code": "6",
+        "label": "6"
+      },
+      {
+        "code": "5",
+        "label": "5"
+      },
+      {
+        "code": "4",
+        "label": "4"
+      },
+      {
+        "code": "3",
+        "label": "3"
+      },
+      {
+        "code": "2",
+        "label": "2"
+      },
+      {
+        "code": "1",
+        "label": "1"
+      },
+      {
+        "code": "0",
+        "label": "Would not recommend at all"
+      }
+    ],
+    "m2_r4": [
+      {
+        "code": "1",
+        "label": "The flour"
+      },
+      {
+        "code": "2",
+        "label": "salt"
+      },
+      {
+        "code": "3",
+        "label": "Black pepper"
+      },
+      {
+        "code": "4",
+        "label": "Red pepper powder"
+      },
+      {
+        "code": "5",
+        "label": "Hot spice"
+      },
+      {
+        "code": "6",
+        "label": "Bread crumbs"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "m3_r4": [
+      {
+        "code": "1",
+        "label": "30 minutes"
+      },
+      {
+        "code": "2",
+        "label": "30 minutes to an hour"
+      },
+      {
+        "code": "3",
+        "label": "1-2 hours"
+      },
+      {
+        "code": "4",
+        "label": "2-3 hours"
+      },
+      {
+        "code": "5",
+        "label": "3-4 hours"
+      },
+      {
+        "code": "6",
+        "label": "More than 4 hours"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ],
+    "m4_r4": [
+      {
+        "code": "1",
+        "label": "salt"
+      },
+      {
+        "code": "2",
+        "label": "Black pepper"
+      },
+      {
+        "code": "3",
+        "label": "Red pepper powder"
+      },
+      {
+        "code": "4",
+        "label": "Dadri Chilli"
+      },
+      {
+        "code": "5",
+        "label": "Chaat masala"
+      },
+      {
+        "code": "786",
+        "label": "Other (specify)"
+      }
+    ]
+  },
+  "banner_cuts": [
+    "city",
+    "s1"
+  ],
+  "preserve_banner_cut_order": false,
+  "tabulation_groups": [],
+  "custom_header_labels": {
+    "serial_no": "Question Paper Serial Number:",
+    "interviewer_name": "Name of Interviewer:",
+    "city": "City",
+    "acknowledge1": "Instructions for Programmer: The general questions portion will be asked only during the first visit when the first product placement is done. From the second visit onwards this portion will not be part of the questionnaire.",
+    "s1": "S1 The interviewer should note the gender of the respondent.",
+    "s2": "S2 Do you or any member of your household work or are associated with any of these places?",
+    "s3": "S3 Have you participated in a research survey regarding a food product such as fried chicken, fried chips, or frozen food in the past 3 months?",
+    "s4": "S4 We are interviewing women of a certain age. Please specify which age group you belong to?",
+    "s5": "S5 Which of the following phrases best describes your involvement when it comes to purchasing groceries and edibles for home use?",
+    "s6": "S6 How often do you usually eat fried chicken in your home?",
+    "s7": "S7 Which method do you use for coating fried chicken at home?",
+    "s7a": "S7A Which method do you use most for coating fried chicken at home?",
+    "s8": "S8 Please state your marital status.",
+    "s8a": "S8A Please state how many children you have.",
+    "s8a_other1": "More than five (specify)",
+    "s8b": "S8B Please state the ages of your children.",
+    "s8c": "S8C Tell me who is the financial head of your household? By head of household I mean the person who contributes the most to the household budget/expenditure",
+    "s8c_other1": "Specify something else",
+    "s9": "S9 Please tell me how much education you have had.",
+    "s10": "S10 Please tell me how much education the economic head of your household has received?",
+    "s11": "S11 Please tell me what is your source of livelihood/occupation?",
+    "s12": "S12 Please tell me what is the income of the economic head of your household?",
+    "s13": "S13 What was the occupation of the financial head of your household before retirement?",
+    "acknowledge2": "Interviewer said: Thank you for your cooperation. We would like you to participate in a research study. In this research you will be given four different samples of micro coating mix in turn. Each sample will be given to you for four days of use, which you have to make according to your own recipe. You will be contacted to get your feedback on these samples.",
+    "s14": "S14 Now I will read to you the names of some products. Tell me which of these products have you eaten at least 1 time in the last 1 month?",
+    "s15": "S15 Do you make your own fried chicken?",
+    "s16": "S16 Which of these different brands of chicken coating mix have you consumed in your home till date?",
+    "s16_other1": "Specify something else",
+    "s17": "S17 Which of these brands of Sachkin coating mix has been consumed the most in your household in the last three to four months?",
+    "s18": "S18 Tell me if you are suffering from cold, flu, cough, allergy or any other illness?",
+    "s19": "S19 Do you",
+    "s20": "S20 Would you like to participate in this survey?",
+    "g1": "G1 Who in your house likes to eat fried chicken?",
+    "g2": "G2 When or what times do you eat fried chicken at home?",
+    "g2_other1": "Other (specify)",
+    "g3": "G3 Has the amount of fried chicken consumed in your family increased, decreased or stayed the same?",
+    "g4": "G4 State the reason for the increase or decrease in the consumption of fried chicken?",
+    "g5": "G5 Tell me what you usually use to make chicken coating mix?",
+    "g5_other1": "Other (specify)",
+    "g6": "G6 On average, how much chicken do you prepare at one time using the coating mix?",
+    "g6_other1": "Other (specify)",
+    "g7": "G7 How many people in your household usually eat fried chicken at one time?",
+    "g7_other1": "Other (specify)",
+    "g8": "G8 Tell us about how much coating mix is ​​used in your home in a month?",
+    "g8_other1": "Other (specify)",
+    "respondent_name": "Name of Respondent:",
+    "address": "Complete Address:",
+    "area": "Area",
+    "mobile_no": "Mobile / Phone Number :",
+    "sample_code_1": "First sample code",
+    "sample_code_2": "The code for the second sample",
+    "sample_code_3": "The code for the third sample",
+    "sample_code_4": "The code for the fourth sample",
+    "acknowledge4_r1": "Interviewer said: Thank you very much for participating in this research study. Today we will take your feedback about the given product.",
+    "first_sample_code_1": "First sample code",
+    "p1_r1": "P1 Indicate whether you have used the given product.",
+    "p1a_r1": "P1A What are the reasons for not using the given product?",
+    "p2_r1": "P2 How much of the given product did you use to make the fried chicken?",
+    "p2_r1_others1": "Give another explanation",
+    "q1_r1": "Q1 Do you like or dislike the graininess of this crispy coating mix? Note: If the respondent says he liked being grainy, ask if he liked or quite liked it, and if he said he didn't like it, ask if he disliked or quite disliked it.",
+    "q2_r1": "Q2 : How easy was it to coat the chicken with the crispy chicken coating mix? Note: If the respondent says it was easy, ask if it was very easy or somewhat easy, and if the respondent says it was difficult, ask if it was somewhat difficult or very difficult.",
+    "q3_r1": "Q3 Do you like or dislike the color of this crispy coating mix? Note: If the respondent says that he liked the color, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q4_r1": "Q4 Did you find the color intensity of this crispy coating mix to be less dark, more dark or just right? Note: If the respondent says the intensity of the color is dark, ask if it feels a bit more dark or very dark, and if the respondent says it is less dark, ask if it feels a bit less dark or a little less dark.",
+    "q5_r1": "Q5 How well does the crispy chicken coating mix adhere to the chicken before frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q6_r1": "Q6 Do you overall like or dislike the fried chicken made with this crispy chicken coating mix? Note: If the respondent says they like it, they should be asked if they liked something, like it a lot or like it a lot and if they say they don't like it, then ask them if they didn't like it, didn't like it or didn't like it enough.",
+    "q7_r1": "Q7: What do you like about this crispy fried chicken? If you like even a small thing, tell them too.",
+    "q8_r1": "Q8 What did you dislike about this crispy fried chicken? If you don't like even a little thing, tell them.",
+    "q9_r1": "Q9 Do you like or dislike the overall appearance of this crispy coating mix? Note: If the respondent says he liked the appearance, then ask if he liked something or liked it enough and if he said he didn't like it, then ask him if he didn't like something or didn't like it enough.",
+    "q10_r1": "Q10 Did you like or dislike the color of the fried chicken you made with Cookspy Coating Mix? Note: If the respondent says that he liked the color, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q11_r1": "Q11 Did the color intensity of the fried chicken you made with Cook Crispy Coating Mix look less dark, more dark or just right? Note: If the respondent says that the intensity of the color is dark, ask if it is a little more dark or very dark, and if the respondent says it is less dark, ask if it is a little less dark or a little less dark.",
+    "q12_r1": "Q12: Did you like or dislike the overall flavor of this fried chicken made with this crispy coating mix? Note: If the respondent says he likes the smell, ask if he likes something, or if he likes it a lot, and if he dislikes it, ask if he dislikes something, or if he dislikes it a lot.",
+    "q13_r1": "Q13 Did you find the flavor intensity of this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the smell is high, ask if it is a bit more or a lot, and if the respondent says that it is less, then ask if it is a little less or a lot.",
+    "q14_r1": "Q14 Do you like or dislike the overall taste of this fried chicken made with this crispy coating mix? Note: If the respondent says they liked the taste overall, ask if they liked something, or liked it enough, and if they say they didn't like it, ask them if they didn't like something, or didn't like it enough.",
+    "q15_r1": "Q15 Overall, did you find the flavor intensity of this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the flavor is high, then ask if it is a bit high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q16_r1": "Q16 Did you like or dislike the chili in this chicken made with this crispy coating mix? Note: If the respondent says that he liked the pepper, then he should be asked if he liked something or liked it enough, and if he says that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q17_r1": "Q17 Did you find this fried chicken made with this crispy coating mix to be less spicy, more spicy or just right? Note: If the respondent says that the intensity of the chili is high, then ask if it is slightly high or very high and if the respondent says that it is low, then ask if it is low or very low.",
+    "q18_r1": "Q18 Do you like or dislike the salt in this chicken made with this crispy coating mix? Note: If the respondent says that he liked the salt, then he should be asked if he liked something or liked it enough, and if he says that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q19_r1": "Q19 Did you find the amount of salt in this fried chicken to be too low, too much or just right? Note: If the respondent says that the intensity of salt is high, then ask if it is a little high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q20_r1": "Q20 Overall, did you like or dislike the crispy texture of this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the performance overall, ask him if he liked something, or if he liked it a lot, and if he disliked it, ask if he disliked something, or if he disliked it a lot.",
+    "q21_r1": "Q21 Did you find the intensity of juiciness in this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the juiciness was high, ask if it tasted a little more juicy or very juicy, and if the respondent says that the juiciness was low, ask if it tasted a little dry or very dry.",
+    "q22_r1": "Q22 Did you like or dislike the tenderness of this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the gentleness, then he should be asked if he liked something or liked it enough and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q23_r1": "Q23 Did you like or dislike the taste left in your mouth after eating this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the taste left in his mouth, then he should be asked if he liked something or if he liked it enough, and if he said that he did not like it, then ask him if he did not like something or if he didn't like it enough.",
+    "acknowledge56_r1": "Interviewer said: Now I'm going to ask you a few questions specifically about the coating on the chicken.",
+    "q24_r1": "Q24 Did you like or dislike the graininess of the coating of this fried chicken made with this crispy coating mix? Note: If the respondent says he liked being grainy, ask if he liked something or quite liked it, and if he said he didn't like it, ask if he didn't like something or didn't like it enough.",
+    "q25_r1": "Q25 How well did the crispy chicken coating mix adhere to the chicken after frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q26_r1": "Q26 How thick was the coating of this fried chicken made with crispy coating mix? Note: If the respondent says she was fat, ask if she was very fat or somewhat fat, and if she says she was thin, ask if she was somewhat thin or very thin.",
+    "q27_r1": "Q27 State how much oil was absorbed by the coating during frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q28_r1": "Q28 Did you like or dislike the chili coating on this fried chicken? Note: If the respondent says that he liked the pepper, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q29_r1": "Q29 Did you find the chilli coating on this fried chicken to be less, more or just right? Note: If the respondent says that the intensity of the chili is high, then ask if it is slightly high or very high and if the respondent says that it is low, then ask if it is low or very low.",
+    "q30_r1": "Q30 Did you like or dislike the salty coating on this fried chicken? Note: If the respondent says that he liked being salty, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q31_r1": "Q31 Did you find the saltiness of the coating on this fried chicken to be less, more or just right? Note: If the respondent says that the intensity of salt is high, then ask if it is a little high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q32_r1": "Q32 Overall, did you find the flavor intensity of this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the flavor is high, then ask if it is a bit high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q33_r1": "Q33 How much does this crispy chicken coating mix help you save time in making fried chicken? Note: If the respondent says that it saves time, ask whether it saves time to some extent or saves a lot of time and if it says that it does not save time, ask whether it takes a little more time than it usually takes or a lot more time than it usually takes.",
+    "q34_r1": "Q34 How much time does Crispy Fried Chicken Coating Mix save you while making fries?",
+    "q34_r1_other1": "Any other (specify)",
+    "q35_r1": "Q35 If this crispy chicken coating mix is ​​available in the market, what is the probability that you will buy it or not? Note: If the respondent says I will buy it, ask her whether she might buy it or definitely buy it, and if she says she won't buy it, ask her probably won't buy it or definitely won't buy it.",
+    "q35a_r1": "Q35A Please state at what price you would consider this product \"too expensive\" and not buy it? (Too Expensive)?",
+    "q35b_r1": "Q35B Please state at what price you would consider this product \"so cheap\" that the quality would be questionable and you would not buy it? (Too Inexpensive)",
+    "q35c_r1": "Q35C Please state at what price you would consider this product \"expensive\" but buy it? (Expensive)?",
+    "q35d_r1": "Q35D Please tell me at what price you would consider this product to be \"fair value for money\" i.e. at what price would you buy this Concept? (Inexpensive)",
+    "q36_r1": "Q36 Please tell if you would recommend your friends and relatives to use this sample? Rate your answer from 0 to 10 where 0 means not at all recommend and 10 means definitely recommend.",
+    "m1_r1": "M1 Tell me what method you used to make fried chicken.",
+    "m2_r1": "M2 What other ingredients did you use when preparing the coating mix?",
+    "m2_r1_other1": "Other (specify)",
+    "m3_r1": "M3 How long did you marinate the chicken?",
+    "m3_r1_other1": "Other (specify)",
+    "m4_r1": "M4 Tell me if you used any additional ingredients for the topping?",
+    "m4_r1_other1": "Other (specify)",
+    "acknowledge4_r2": "Interviewer said: Thank you very much for participating in this research study. Today we will take your feedback about the given product.",
+    "q0_sample_code_r2": "Q0 Code of second sample",
+    "p1_r2": "P1 Indicate whether you have used the given product.",
+    "p1a_r2": "P1A What are the reasons for not using the given product?",
+    "p2_r2": "P2 How much of the given product did you use to make the fried chicken?",
+    "p2_r2_others1": "Give another explanation",
+    "q1_r2": "Q1 Do you like or dislike the graininess of this crispy coating mix? Note: If the respondent says he liked being grainy, ask if he liked or quite liked it, and if he said he didn't like it, ask if he disliked or quite disliked it.",
+    "q2_r2": "Q2 : How easy was it to coat the chicken with the crispy chicken coating mix? Note: If the respondent says it was easy, ask if it was very easy or somewhat easy, and if the respondent says it was difficult, ask if it was somewhat difficult or very difficult.",
+    "q3_r2": "Q3 Do you like or dislike the color of this crispy coating mix? Note: If the respondent says that he liked the color, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q4_r2": "Q4 Did you find the color intensity of this crispy coating mix to be less dark, more dark or just right? Note: If the respondent says the intensity of the color is dark, ask if it feels a bit more dark or very dark, and if the respondent says it is less dark, ask if it feels a bit less dark or a little less dark.",
+    "q5_r2": "Q5 How well does the crispy chicken coating mix adhere to the chicken before frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q6_r2": "Q6 Do you overall like or dislike the fried chicken made with this crispy chicken coating mix? Note: If the respondent says they like it, they should be asked if they liked something, like it a lot or like it a lot and if they say they don't like it, then ask them if they didn't like it, didn't like it or didn't like it enough.",
+    "q7_r2": "Q7: What do you like about this crispy fried chicken? If you like even a small thing, tell them too.",
+    "q8_r2": "Q8 What did you dislike about this crispy fried chicken? If you don't like even a little thing, tell them.",
+    "q9_r2": "Q9 Do you like or dislike the overall appearance of this crispy coating mix? Note: If the respondent says he liked the appearance, then ask if he liked something or liked it enough and if he said he didn't like it, then ask him if he didn't like something or didn't like it enough.",
+    "q10_r2": "Q10 Did you like or dislike the color of the fried chicken you made with Cookspy Coating Mix? Note: If the respondent says that he liked the color, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q11_r2": "Q11 Did the color intensity of the fried chicken you made with Cook Crispy Coating Mix look less dark, more dark or just right? Note: If the respondent says that the intensity of the color is dark, ask if it is a little more dark or very dark, and if the respondent says it is less dark, ask if it is a little less dark or a little less dark.",
+    "q12_r2": "Q12: Did you like or dislike the overall flavor of this fried chicken made with this crispy coating mix? Note: If the respondent says he likes the smell, ask if he likes something, or if he likes it a lot, and if he dislikes it, ask if he dislikes something, or if he dislikes it a lot.",
+    "q13_r2": "Q13 Did you find the flavor intensity of this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the smell is high, ask if it is a bit more or a lot, and if the respondent says that it is less, then ask if it is a little less or a lot.",
+    "q14_r2": "Q14 Do you like or dislike the overall taste of this fried chicken made with this crispy coating mix? Note: If the respondent says they liked the taste overall, ask if they liked something, or liked it enough, and if they say they didn't like it, ask them if they didn't like something, or didn't like it enough.",
+    "q15_r2": "Q15 Overall, did you find the flavor intensity of this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the flavor is high, then ask if it is a bit high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q16_r2": "Q16 Did you like or dislike the chili in this chicken made with this crispy coating mix? Note: If the respondent says that he liked the pepper, then he should be asked if he liked something or liked it enough, and if he says that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q17_r2": "Q17 Did you find this fried chicken made with this crispy coating mix to be less spicy, more spicy or just right? Note: If the respondent says that the intensity of the chili is high, then ask if it is slightly high or very high and if the respondent says that it is low, then ask if it is low or very low.",
+    "q18_r2": "Q18 Do you like or dislike the salt in this chicken made with this crispy coating mix? Note: If the respondent says that he liked the salt, then he should be asked if he liked something or liked it enough, and if he says that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q19_r2": "Q19 Did you find the amount of salt in this fried chicken to be too low, too much or just right? Note: If the respondent says that the intensity of salt is high, then ask if it is a little high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q20_r2": "Q20 Overall, did you like or dislike the crispy texture of this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the performance overall, ask him if he liked something, or if he liked it a lot, and if he disliked it, ask if he disliked something, or if he disliked it a lot.",
+    "q21_r2": "Q21 Did you find the intensity of juiciness in this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the juiciness was high, ask if it tasted a little more juicy or very juicy, and if the respondent says that the juiciness was low, ask if it tasted a little dry or very dry.",
+    "q22_r2": "Q22 Did you like or dislike the tenderness of this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the gentleness, then he should be asked if he liked something or liked it enough and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q23_r2": "Q23 Did you like or dislike the taste left in your mouth after eating this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the taste left in his mouth, then he should be asked if he liked something or if he liked it enough, and if he said that he did not like it, then ask him if he did not like something or if he didn't like it enough.",
+    "acknowledge56_r2": "Interviewer said: Now I'm going to ask you a few questions specifically about the coating on the chicken.",
+    "q24_r2": "Q24 Did you like or dislike the graininess of the coating of this fried chicken made with this crispy coating mix? Note: If the respondent says he liked being grainy, ask if he liked something or quite liked it, and if he said he didn't like it, ask if he didn't like something or didn't like it enough.",
+    "q25_r2": "Q25 How well did the crispy chicken coating mix adhere to the chicken after frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q26_r2": "Q26 How thick was the coating of this fried chicken made with crispy coating mix? Note: If the respondent says she was fat, ask if she was very fat or somewhat fat, and if she says she was thin, ask if she was somewhat thin or very thin.",
+    "q27_r2": "Q27 State how much oil was absorbed by the coating during frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q28_r2": "Q28 Did you like or dislike the chili coating on this fried chicken? Note: If the respondent says that he liked the pepper, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q29_r2": "Q29 Did you find the chilli coating on this fried chicken to be less, more or just right? Note: If the respondent says that the intensity of the chili is high, then ask if it is slightly high or very high and if the respondent says that it is low, then ask if it is low or very low.",
+    "q30_r2": "Q30 Did you like or dislike the salty coating on this fried chicken? Note: If the respondent says that he liked being salty, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q31_r2": "Q31 Did you find the saltiness of the coating on this fried chicken to be less, more or just right? Note: If the respondent says that the intensity of salt is high, then ask if it is a little high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q32_r2": "Q32 Overall, did you find the flavor intensity of this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the flavor is high, then ask if it is a bit high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q33_r2": "Q33 How much does this crispy chicken coating mix help you save time in making fried chicken? Note: If the respondent says that it saves time, ask whether it saves time to some extent or saves a lot of time and if it says that it does not save time, ask whether it takes a little more time than it usually takes or a lot more time than it usually takes.",
+    "q34_r2": "Q34 How much time does Crispy Fried Chicken Coating Mix save you while making fries?",
+    "q34_r2_other1": "Any other (specify)",
+    "q35_r2": "Q35 If this crispy chicken coating mix is ​​available in the market, what is the probability that you will buy it or not? Note: If the respondent says I will buy it, ask her whether she might buy it or definitely buy it, and if she says she won't buy it, ask her probably won't buy it or definitely won't buy it.",
+    "q35a_r2": "Q35A Please state at what price you would consider this product \"too expensive\" and not buy it? (Too Expensive)?",
+    "q35b_r2": "Q35B Please state at what price you would consider this product \"so cheap\" that the quality would be questionable and you would not buy it? (Too Inexpensive)",
+    "q35c_r2": "Q35C Please state at what price you would consider this product \"expensive\" but buy it? (Expensive)?",
+    "q35d_r2": "Q35D Please tell me at what price you would consider this product to be \"fair value for money\" i.e. at what price would you buy this Concept? (Inexpensive)",
+    "q36_r2": "Q36 Please tell if you would recommend your friends and relatives to use this sample? Rate your answer from 0 to 10 where 0 means not at all recommend and 10 means definitely recommend.",
+    "m1_r2": "M1 Tell me what method you used to make fried chicken.",
+    "m2_r2": "M2 What other ingredients did you use when preparing the coating mix?",
+    "m2_r2_other1": "Other (specify)",
+    "m3_r2": "M3 How long did you marinate the chicken?",
+    "m3_r2_other1": "Other (specify)",
+    "m4_r2": "M4 Tell me if you used any additional ingredients for the topping?",
+    "m4_r2_other1": "Other (specify)",
+    "acknowledge4_r3": "Interviewer said: Thank you very much for participating in this research study. Today we will take your feedback about the given product.",
+    "q0_sample_code_r3": "Q0 Code of the third sample",
+    "p1_r3": "P1 Indicate whether you have used the given product.",
+    "p1a_r3": "P1A What are the reasons for not using the given product?",
+    "p2_r3": "P2 How much of the given product did you use to make the fried chicken?",
+    "p2_r3_others1": "Give another explanation",
+    "q1_r3": "Q1 Do you like or dislike the graininess of this crispy coating mix? Note: If the respondent says he liked being grainy, ask if he liked or quite liked it, and if he said he didn't like it, ask if he disliked or quite disliked it.",
+    "q2_r3": "Q2 : How easy was it to coat the chicken with the crispy chicken coating mix? Note: If the respondent says it was easy, ask if it was very easy or somewhat easy, and if the respondent says it was difficult, ask if it was somewhat difficult or very difficult.",
+    "q3_r3": "Q3 Do you like or dislike the color of this crispy coating mix? Note: If the respondent says that he liked the color, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q4_r3": "Q4 Did you find the color intensity of this crispy coating mix to be less dark, more dark or just right? Note: If the respondent says the intensity of the color is dark, ask if it feels a bit more dark or very dark, and if the respondent says it is less dark, ask if it feels a bit less dark or a little less dark.",
+    "q5_r3": "Q5 How well does the crispy chicken coating mix adhere to the chicken before frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q6_r3": "Q6 Do you overall like or dislike the fried chicken made with this crispy chicken coating mix? Note: If the respondent says they like it, they should be asked if they liked something, like it a lot or like it a lot and if they say they don't like it, then ask them if they didn't like it, didn't like it or didn't like it enough.",
+    "q7_r3": "Q7: What do you like about this crispy fried chicken? If you like even a small thing, tell them too.",
+    "q8_r3": "Q8 What did you dislike about this crispy fried chicken? If you don't like even a little thing, tell them.",
+    "q9_r3": "Q9 Do you like or dislike the overall appearance of this crispy coating mix? Note: If the respondent says he liked the appearance, then ask if he liked something or liked it enough and if he said he didn't like it, then ask him if he didn't like something or didn't like it enough.",
+    "q10_r3": "Q10 Did you like or dislike the color of the fried chicken you made with Cookspy Coating Mix? Note: If the respondent says that he liked the color, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q11_r3": "Q11 Did the color intensity of the fried chicken you made with Cook Crispy Coating Mix look less dark, more dark or just right? Note: If the respondent says that the intensity of the color is dark, ask if it is a little more dark or very dark, and if the respondent says it is less dark, ask if it is a little less dark or a little less dark.",
+    "q12_r3": "Q12: Did you like or dislike the overall flavor of this fried chicken made with this crispy coating mix? Note: If the respondent says he likes the smell, ask if he likes something, or if he likes it a lot, and if he dislikes it, ask if he dislikes something, or if he dislikes it a lot.",
+    "q13_r3": "Q13 Did you find the flavor intensity of this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the smell is high, ask if it is a bit more or a lot, and if the respondent says that it is less, then ask if it is a little less or a lot.",
+    "q14_r3": "Q14 Do you like or dislike the overall taste of this fried chicken made with this crispy coating mix? Note: If the respondent says they liked the taste overall, ask if they liked something, or liked it enough, and if they say they didn't like it, ask them if they didn't like something, or didn't like it enough.",
+    "q15_r3": "Q15 Overall, did you find the flavor intensity of this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the flavor is high, then ask if it is a bit high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q16_r3": "Q16 Did you like or dislike the chili in this chicken made with this crispy coating mix? Note: If the respondent says that he liked the pepper, then he should be asked if he liked something or liked it enough, and if he says that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q17_r3": "Q17 Did you find this fried chicken made with this crispy coating mix to be less spicy, more spicy or just right? Note: If the respondent says that the intensity of the chili is high, then ask if it is slightly high or very high and if the respondent says that it is low, then ask if it is low or very low.",
+    "q18_r3": "Q18 Do you like or dislike the salt in this chicken made with this crispy coating mix? Note: If the respondent says that he liked the salt, then he should be asked if he liked something or liked it enough, and if he says that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q19_r3": "Q19 Did you find the amount of salt in this fried chicken to be too low, too much or just right? Note: If the respondent says that the intensity of salt is high, then ask if it is a little high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q20_r3": "Q20 Overall, did you like or dislike the crispy texture of this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the performance overall, ask him if he liked something, or if he liked it a lot, and if he disliked it, ask if he disliked something, or if he disliked it a lot.",
+    "q21_r3": "Q21 Did you find the intensity of juiciness in this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the juiciness was high, ask if it tasted a little more juicy or very juicy, and if the respondent says that the juiciness was low, ask if it tasted a little dry or very dry.",
+    "q22_r3": "Q22 Did you like or dislike the tenderness of this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the gentleness, then he should be asked if he liked something or liked it enough and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q23_r3": "Q23 Did you like or dislike the taste left in your mouth after eating this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the taste left in his mouth, then he should be asked if he liked something or if he liked it enough, and if he said that he did not like it, then ask him if he did not like something or if he didn't like it enough.",
+    "acknowledge56_r3": "Interviewer said: Now I'm going to ask you a few questions specifically about the coating on the chicken.",
+    "q24_r3": "Q24 Did you like or dislike the graininess of the coating of this fried chicken made with this crispy coating mix? Note: If the respondent says he liked being grainy, ask if he liked something or quite liked it, and if he said he didn't like it, ask if he didn't like something or didn't like it enough.",
+    "q25_r3": "Q25 How well did the crispy chicken coating mix adhere to the chicken after frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q26_r3": "Q26 How thick was the coating of this fried chicken made with crispy coating mix? Note: If the respondent says she was fat, ask if she was very fat or somewhat fat, and if she says she was thin, ask if she was somewhat thin or very thin.",
+    "q27_r3": "Q27 State how much oil was absorbed by the coating during frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q28_r3": "Q28 Did you like or dislike the chili coating on this fried chicken? Note: If the respondent says that he liked the pepper, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q29_r3": "Q29 Did you find the chilli coating on this fried chicken to be less, more or just right? Note: If the respondent says that the intensity of the chili is high, then ask if it is slightly high or very high and if the respondent says that it is low, then ask if it is low or very low.",
+    "q30_r3": "Q30 Did you like or dislike the salty coating on this fried chicken? Note: If the respondent says that he liked being salty, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q31_r3": "Q31 Did you find the saltiness of the coating on this fried chicken to be less, more or just right? Note: If the respondent says that the intensity of salt is high, then ask if it is a little high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q32_r3": "Q32 Overall, did you find the flavor intensity of this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the flavor is high, then ask if it is a bit high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q33_r3": "Q33 How much does this crispy chicken coating mix help you save time in making fried chicken? Note: If the respondent says that it saves time, ask whether it saves time to some extent or saves a lot of time and if it says that it does not save time, ask whether it takes a little more time than it usually takes or a lot more time than it usually takes.",
+    "q34_r3": "Q34 How much time does Crispy Fried Chicken Coating Mix save you while making fries?",
+    "q34_r3_other1": "Any other (specify)",
+    "q35_r3": "Q35 If this crispy chicken coating mix is ​​available in the market, what is the probability that you will buy it or not? Note: If the respondent says I will buy it, ask her whether she might buy it or definitely buy it, and if she says she won't buy it, ask her probably won't buy it or definitely won't buy it.",
+    "q35a_r3": "Q35A Please state at what price you would consider this product \"too expensive\" and not buy it? (Too Expensive)?",
+    "q35b_r3": "Q35B Please state at what price you would consider this product \"so cheap\" that the quality would be questionable and you would not buy it? (Too Inexpensive)",
+    "q35c_r3": "Q35C Please state at what price you would consider this product \"expensive\" but buy it? (Expensive)?",
+    "q35d_r3": "Q35D Please tell me at what price you would consider this product to be \"fair value for money\" i.e. at what price would you buy this Concept? (Inexpensive)",
+    "q36_r3": "Q36 Please tell if you would recommend your friends and relatives to use this sample? Rate your answer from 0 to 10 where 0 means not at all recommend and 10 means definitely recommend.",
+    "m1_r3": "M1 Tell me what method you used to make fried chicken.",
+    "m2_r3": "M2 What other ingredients did you use when preparing the coating mix?",
+    "m2_r3_other1": "Other (specify)",
+    "m3_r3": "M3 How long did you marinate the chicken?",
+    "m3_r3_other1": "Other (specify)",
+    "m4_r3": "M4 Tell me if you used any additional ingredients for the topping?",
+    "m4_r3_other1": "Other (specify)",
+    "acknowledge4_r4": "Interviewer said: Thank you very much for participating in this research study. Today we will take your feedback about the given product.",
+    "q0_sample_code_r4": "Q0 Code of the fourth sample",
+    "p1_r4": "P1 Indicate whether you have used the given product.",
+    "p1a_r4": "P1A What are the reasons for not using the given product?",
+    "p2_r4": "P2 How much of the given product did you use to make the fried chicken?",
+    "p2_r4_others1": "Give another explanation",
+    "q1_r4": "Q1 Do you like or dislike the graininess of this crispy coating mix? Note: If the respondent says he liked being grainy, ask if he liked or quite liked it, and if he said he didn't like it, ask if he disliked or quite disliked it.",
+    "q2_r4": "Q2 : How easy was it to coat the chicken with the crispy chicken coating mix? Note: If the respondent says it was easy, ask if it was very easy or somewhat easy, and if the respondent says it was difficult, ask if it was somewhat difficult or very difficult.",
+    "q3_r4": "Q3 Do you like or dislike the color of this crispy coating mix? Note: If the respondent says that he liked the color, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q4_r4": "Q4 Did you find the color intensity of this crispy coating mix to be less dark, more dark or just right? Note: If the respondent says the intensity of the color is dark, ask if it feels a bit more dark or very dark, and if the respondent says it is less dark, ask if it feels a bit less dark or a little less dark.",
+    "q5_r4": "Q5 How well does the crispy chicken coating mix adhere to the chicken before frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q6_r4": "Q6 Do you overall like or dislike the fried chicken made with this crispy chicken coating mix? Note: If the respondent says they like it, they should be asked if they liked something, like it a lot or like it a lot and if they say they don't like it, then ask them if they didn't like it, didn't like it or didn't like it enough.",
+    "q7_r4": "Q7: What do you like about this crispy fried chicken? If you like even a small thing, tell them too.",
+    "q8_r4": "Q8 What did you dislike about this crispy fried chicken? If you don't like even a little thing, tell them.",
+    "q9_r4": "Q9 Do you like or dislike the overall appearance of this crispy coating mix? Note: If the respondent says he liked the appearance, then ask if he liked something or liked it enough and if he said he didn't like it, then ask him if he didn't like something or didn't like it enough.",
+    "q10_r4": "Q10 Did you like or dislike the color of the fried chicken you made with Cookspy Coating Mix? Note: If the respondent says that he liked the color, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q11_r4": "Q11 Did the color intensity of the fried chicken you made with Cook Crispy Coating Mix look less dark, more dark or just right? Note: If the respondent says that the intensity of the color is dark, ask if it is a little more dark or very dark, and if the respondent says it is less dark, ask if it is a little less dark or a little less dark.",
+    "q12_r4": "Q12: Did you like or dislike the overall flavor of this fried chicken made with this crispy coating mix? Note: If the respondent says he likes the smell, ask if he likes something, or if he likes it a lot, and if he dislikes it, ask if he dislikes something, or if he dislikes it a lot.",
+    "q13_r4": "Q13 Did you find the flavor intensity of this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the smell is high, ask if it is a bit more or a lot, and if the respondent says that it is less, then ask if it is a little less or a lot.",
+    "q14_r4": "Q14 Do you like or dislike the overall taste of this fried chicken made with this crispy coating mix? Note: If the respondent says they liked the taste overall, ask if they liked something, or liked it enough, and if they say they didn't like it, ask them if they didn't like something, or didn't like it enough.",
+    "q15_r4": "Q15 Overall, did you find the flavor intensity of this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the flavor is high, then ask if it is a bit high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q16_r4": "Q16 Did you like or dislike the chili in this chicken made with this crispy coating mix? Note: If the respondent says that he liked the pepper, then he should be asked if he liked something or liked it enough, and if he says that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q17_r4": "Q17 Did you find this fried chicken made with this crispy coating mix to be less spicy, more spicy or just right? Note: If the respondent says that the intensity of the chili is high, then ask if it is slightly high or very high and if the respondent says that it is low, then ask if it is low or very low.",
+    "q18_r4": "Q18 Do you like or dislike the salt in this chicken made with this crispy coating mix? Note: If the respondent says that he liked the salt, then he should be asked if he liked something or liked it enough, and if he says that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q19_r4": "Q19 Did you find the amount of salt in this fried chicken to be too low, too much or just right? Note: If the respondent says that the intensity of salt is high, then ask if it is a little high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q20_r4": "Q20 Overall, did you like or dislike the crispy texture of this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the performance overall, ask him if he liked something, or if he liked it a lot, and if he disliked it, ask if he disliked something, or if he disliked it a lot.",
+    "q21_r4": "Q21 Did you find the intensity of juiciness in this fried chicken made with this crispy coating mix to be less, more or just right? Note: If the respondent says that the juiciness was high, ask if it tasted a little more juicy or very juicy, and if the respondent says that the juiciness was low, ask if it tasted a little dry or very dry.",
+    "q22_r4": "Q22 Did you like or dislike the tenderness of this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the gentleness, then he should be asked if he liked something or liked it enough and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q23_r4": "Q23 Did you like or dislike the taste left in your mouth after eating this fried chicken made with this crispy coating mix? Note: If the respondent says that he liked the taste left in his mouth, then he should be asked if he liked something or if he liked it enough, and if he said that he did not like it, then ask him if he did not like something or if he didn't like it enough.",
+    "acknowledge56_r4": "Interviewer said: Now I'm going to ask you a few questions specifically about the coating on the chicken.",
+    "q24_r4": "Q24 Did you like or dislike the graininess of the coating of this fried chicken made with this crispy coating mix? Note: If the respondent says he liked being grainy, ask if he liked something or quite liked it, and if he said he didn't like it, ask if he didn't like something or didn't like it enough.",
+    "q25_r4": "Q25 How well did the crispy chicken coating mix adhere to the chicken after frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q26_r4": "Q26 How thick was the coating of this fried chicken made with crispy coating mix? Note: If the respondent says she was fat, ask if she was very fat or somewhat fat, and if she says she was thin, ask if she was somewhat thin or very thin.",
+    "q27_r4": "Q27 State how much oil was absorbed by the coating during frying? Note: If the respondent says it sticks well, ask if it sticks very well or sticks somewhat well, and if the respondent says it doesn't stick well, ask if it sticks somewhat well or not at all well.",
+    "q28_r4": "Q28 Did you like or dislike the chili coating on this fried chicken? Note: If the respondent says that he liked the pepper, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q29_r4": "Q29 Did you find the chilli coating on this fried chicken to be less, more or just right? Note: If the respondent says that the intensity of the chili is high, then ask if it is slightly high or very high and if the respondent says that it is low, then ask if it is low or very low.",
+    "q30_r4": "Q30 Did you like or dislike the salty coating on this fried chicken? Note: If the respondent says that he liked being salty, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q31_r4": "Q31 Did you find the saltiness of the coating on this fried chicken to be less, more or just right? Note: If the respondent says that the intensity of salt is high, then ask if it is a little high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q32_r4": "Q32 Overall, did you find the flavor intensity of this crispy coating mix to be less, more or just right? Note: If the respondent says that the intensity of the flavor is high, then ask if it is a bit high or very high, and if the respondent says that it is low, then ask if it is low or very low.",
+    "q33_r4": "Q33 How much does this crispy chicken coating mix help you save time in making fried chicken? Note: If the respondent says that it saves time, ask whether it saves time to some extent or saves a lot of time and if it says that it does not save time, ask whether it takes a little more time than it usually takes or a lot more time than it usually takes.",
+    "q34_r4": "Q34 How much time does Crispy Fried Chicken Coating Mix save you while making fries?",
+    "q34_r4_other1": "Any other (specify)",
+    "q35_r4": "Q35 If this crispy chicken coating mix is ​​available in the market, what is the probability that you will buy it or not? Note: If the respondent says I will buy it, ask her whether she might buy it or definitely buy it, and if she says she won't buy it, ask her probably won't buy it or definitely won't buy it.",
+    "q35a_r4": "Q35A Please state at what price you would consider this product \"too expensive\" and not buy it? (Too Expensive)?",
+    "q35b_r4": "Q35B Please state at what price you would consider this product \"so cheap\" that the quality would be questionable and you would not buy it? (Too Inexpensive)",
+    "q35c_r4": "Q35C Please state at what price you would consider this product \"expensive\" but buy it? (Expensive)?",
+    "q35d_r4": "Q35D Please tell me at what price you would consider this product to be \"fair value for money\" i.e. at what price would you buy this Concept? (Inexpensive)",
+    "q36_r4": "Q36 Please tell if you would recommend your friends and relatives to use this sample? Rate your answer from 0 to 10 where 0 means not at all recommend and 10 means definitely recommend.",
+    "m1_r4": "M1 Tell me what method you used to make fried chicken.",
+    "m2_r4": "M2 What other ingredients did you use when preparing the coating mix?",
+    "m2_r4_other1": "Other (specify)",
+    "m3_r4": "M3 How long did you marinate the chicken?",
+    "m3_r4_other1": "Other (specify)",
+    "m4_r4": "M4 Tell me if you used any additional ingredients for the topping?",
+    "m4_r4_other1": "Other (specify)",
+    "acknowledge45": "Q37 Now that you have sampled all four crispy chicken coating mixes, tell us which of these crispy chicken coating mixes you liked best overall?",
+    "q37_1": "Most Preferred Coating Mix (Code)____________",
+    "q37_2": "Second preferred coating mix (code)____________",
+    "q37_3": "Third most preferred coating mix (code) is _____________",
+    "q37_4": "Fourth most preferred coating mix (code) is _____________",
+    "q38": "Q38 Explain that"
+  },
+  "question_metrics": {},
+  "suggest_english_for_urdu": true,
+  "excel_styling": {
+    "coloringDirection": "column_wise",
+    "theme": "classic_pastel",
+    "customPrimaryColor": "#1E3A8A",
+    "customSecondaryColor": "#DBEAFE",
+    "customStripeColor": "#F0F7FF",
+    "borderStyle": "thin",
+    "borderColor": "default",
+    "applyToBothSheets": true,
+    "styleSheet1": true,
+    "styleSheet2": true
+  }
+}

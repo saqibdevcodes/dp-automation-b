@@ -1,0 +1,2838 @@
+{
+  "selected_entity_list": "askari",
+  "comparison_mode": "no_comparison",
+  "source_a": "submissions",
+  "source_b": "uploaded_file",
+  "match_key_a": "hint/city",
+  "match_key_b": "submitter_name",
+  "sub_entity_match_key": "__id",
+  "entity_sub_match_key": "",
+  "selected_outsource_cuts": [
+    "department",
+    "cert_tier",
+    "experience_level",
+    "region"
+  ],
+  "banner_cuts": [
+    "department",
+    "region",
+    "experience_level",
+    "cert_tier"
+  ],
+  "custom_codebook": {
+    "q1": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q2": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q3": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q4": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q5": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q6": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q7": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q8": [
+      {
+        "code": 5,
+        "label": "Always"
+      },
+      {
+        "code": 4,
+        "label": "Often"
+      },
+      {
+        "code": 3,
+        "label": "Sometimes"
+      },
+      {
+        "code": 2,
+        "label": "Rarely"
+      },
+      {
+        "code": 1,
+        "label": "Never"
+      }
+    ],
+    "q9": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q10": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q11": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q12": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q13": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q14": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q15": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q16": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q17": [
+      {
+        "code": 4,
+        "label": "Weekly or more"
+      },
+      {
+        "code": 3,
+        "label": "Two or three times"
+      },
+      {
+        "code": 2,
+        "label": "Once"
+      },
+      {
+        "code": 1,
+        "label": "Not at all"
+      }
+    ],
+    "q18": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q19": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q20": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q21": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q22": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q23": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q24": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q25": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q26": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q27": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q28": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q29": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q30": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q31": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q32": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q33": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q34": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q35": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q36": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q37": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q38": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q39": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q40": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q41": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q42": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q43": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q44": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q45": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q46": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q47": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q48": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q49": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q50": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q51": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q52": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q53": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q54": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q55": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q56": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q57": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q58": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q59": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q60": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q61": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q62": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q63": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q64": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q65": [
+      {
+        "code": 5,
+        "label": "Always"
+      },
+      {
+        "code": 4,
+        "label": "Often"
+      },
+      {
+        "code": 3,
+        "label": "Sometimes"
+      },
+      {
+        "code": 2,
+        "label": "Rarely"
+      },
+      {
+        "code": 1,
+        "label": "Never"
+      }
+    ],
+    "q66": [
+      {
+        "code": 5,
+        "label": "Always"
+      },
+      {
+        "code": 4,
+        "label": "Often"
+      },
+      {
+        "code": 3,
+        "label": "Sometimes"
+      },
+      {
+        "code": 2,
+        "label": "Rarely"
+      },
+      {
+        "code": 1,
+        "label": "Never"
+      }
+    ],
+    "q67": [
+      {
+        "code": 5,
+        "label": "Highly Satisfied"
+      },
+      {
+        "code": 4,
+        "label": "Somewhat Satisfied"
+      },
+      {
+        "code": 3,
+        "label": "Neither Satisfied or Nor Dissatisfied"
+      },
+      {
+        "code": 2,
+        "label": "Somewhat Dissatisfied"
+      },
+      {
+        "code": 1,
+        "label": "Highly Dissatisfied"
+      }
+    ],
+    "q68": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "q69": [
+      {
+        "code": 10,
+        "label": "10. I will definitely recommend it"
+      },
+      {
+        "code": 9,
+        "label": "9"
+      },
+      {
+        "code": 8,
+        "label": "8"
+      },
+      {
+        "code": 7,
+        "label": "7"
+      },
+      {
+        "code": 6,
+        "label": "6"
+      },
+      {
+        "code": 5,
+        "label": "5"
+      },
+      {
+        "code": 4,
+        "label": "4"
+      },
+      {
+        "code": 3,
+        "label": "3"
+      },
+      {
+        "code": 2,
+        "label": "2"
+      },
+      {
+        "code": 1,
+        "label": "1"
+      },
+      {
+        "code": 0,
+        "label": "0. I will definitely not recommend it"
+      }
+    ],
+    "q70": [
+      {
+        "code": 1,
+        "label": "Yes"
+      },
+      {
+        "code": 2,
+        "label": "No"
+      }
+    ],
+    "option": [
+      {
+        "code": 5,
+        "label": "Strongly Agree"
+      },
+      {
+        "code": 4,
+        "label": "Agree"
+      },
+      {
+        "code": 3,
+        "label": "Neutral"
+      },
+      {
+        "code": 2,
+        "label": "Disagree"
+      },
+      {
+        "code": 1,
+        "label": "Strongly Disagree"
+      }
+    ],
+    "status": [
+      {
+        "code": "1",
+        "raw_value": "unused",
+        "label": "unused"
+      },
+      {
+        "code": "2",
+        "raw_value": "used",
+        "label": "used"
+      }
+    ],
+    "Gender": [
+      {
+        "code": "1",
+        "raw_value": "1. Male",
+        "label": "Male"
+      },
+      {
+        "code": "2",
+        "raw_value": "2. Female",
+        "label": "Female"
+      }
+    ],
+    "Business Unit": [
+      {
+        "code": "1",
+        "raw_value": "Branch Banking Group",
+        "label": "Branch Banking Group"
+      },
+      {
+        "code": "2",
+        "raw_value": "Bus Dev & Coord Armed Forces",
+        "label": "Bus Dev & Coord Armed Forces"
+      },
+      {
+        "code": "3",
+        "raw_value": "China Desk",
+        "label": "China Desk"
+      },
+      {
+        "code": "4",
+        "raw_value": "Commercial Banking Division",
+        "label": "Commercial Banking Division"
+      },
+      {
+        "code": "5",
+        "raw_value": "Comp Sec Office & Legal Affair",
+        "label": "Comp Sec Office & Legal Affair"
+      },
+      {
+        "code": "6",
+        "raw_value": "Compliance Division",
+        "label": "Compliance Division"
+      },
+      {
+        "code": "7",
+        "raw_value": "Consumer Banking Division",
+        "label": "Consumer Banking Division"
+      },
+      {
+        "code": "8",
+        "raw_value": "Corporate & Invest Banking Grp",
+        "label": "Corporate & Invest Banking Grp"
+      },
+      {
+        "code": "9",
+        "raw_value": "Customer Exp & Service Quality",
+        "label": "Customer Exp & Service Quality"
+      },
+      {
+        "code": "10",
+        "raw_value": "Digital Banking Division",
+        "label": "Digital Banking Division"
+      },
+      {
+        "code": "11",
+        "raw_value": "Finance Division",
+        "label": "Finance Division"
+      },
+      {
+        "code": "12",
+        "raw_value": "General Services Division",
+        "label": "General Services Division"
+      },
+      {
+        "code": "13",
+        "raw_value": "Group Executive Office",
+        "label": "Group Executive Office"
+      },
+      {
+        "code": "14",
+        "raw_value": "Group Financial Services",
+        "label": "Group Financial Services"
+      },
+      {
+        "code": "15",
+        "raw_value": "Human Resource Division",
+        "label": "Human Resource Division"
+      },
+      {
+        "code": "16",
+        "raw_value": "Information Technology Group",
+        "label": "Information Technology Group"
+      },
+      {
+        "code": "17",
+        "raw_value": "Internal Audit Division",
+        "label": "Internal Audit Division"
+      },
+      {
+        "code": "18",
+        "raw_value": "Islamic Banking Services Div",
+        "label": "Islamic Banking Services Div"
+      },
+      {
+        "code": "19",
+        "raw_value": "Marketing & Corp Communication",
+        "label": "Marketing & Corp Communication"
+      },
+      {
+        "code": "20",
+        "raw_value": "Operations Group",
+        "label": "Operations Group"
+      },
+      {
+        "code": "21",
+        "raw_value": "Operations Transformation & IT",
+        "label": "Operations Transformation & IT"
+      },
+      {
+        "code": "22",
+        "raw_value": "President's Office",
+        "label": "President's Office"
+      },
+      {
+        "code": "23",
+        "raw_value": "Retail Banking Group",
+        "label": "Retail Banking Group"
+      },
+      {
+        "code": "24",
+        "raw_value": "Risk Management Group",
+        "label": "Risk Management Group"
+      },
+      {
+        "code": "25",
+        "raw_value": "SME Banking Division",
+        "label": "SME Banking Division"
+      },
+      {
+        "code": "26",
+        "raw_value": "Secondment",
+        "label": "Secondment"
+      },
+      {
+        "code": "27",
+        "raw_value": "Special Asset Management Div",
+        "label": "Special Asset Management Div"
+      },
+      {
+        "code": "28",
+        "raw_value": "Treasury Division",
+        "label": "Treasury Division"
+      }
+    ],
+    "Region 1": [
+      {
+        "code": "1",
+        "raw_value": "BALOCHISTAN",
+        "label": "BALOCHISTAN"
+      },
+      {
+        "code": "2",
+        "raw_value": "CPC",
+        "label": "CPC"
+      },
+      {
+        "code": "3",
+        "raw_value": "FAISALABAD",
+        "label": "FAISALABAD"
+      },
+      {
+        "code": "4",
+        "raw_value": "GFS",
+        "label": "GFS"
+      },
+      {
+        "code": "5",
+        "raw_value": "GUJRANWALA",
+        "label": "GUJRANWALA"
+      },
+      {
+        "code": "6",
+        "raw_value": "HAZARA & GB",
+        "label": "HAZARA & GB"
+      },
+      {
+        "code": "7",
+        "raw_value": "INTER SINDH",
+        "label": "INTER SINDH"
+      },
+      {
+        "code": "8",
+        "raw_value": "ISLAMABAD",
+        "label": "ISLAMABAD"
+      },
+      {
+        "code": "9",
+        "raw_value": "JHELUM",
+        "label": "JHELUM"
+      },
+      {
+        "code": "10",
+        "raw_value": "JHELUM & AJK",
+        "label": "JHELUM & AJK"
+      },
+      {
+        "code": "11",
+        "raw_value": "KHI NORTH",
+        "label": "KHI NORTH"
+      },
+      {
+        "code": "12",
+        "raw_value": "KHI SOUTH",
+        "label": "KHI SOUTH"
+      },
+      {
+        "code": "13",
+        "raw_value": "KPK",
+        "label": "KPK"
+      },
+      {
+        "code": "14",
+        "raw_value": "Karachi North",
+        "label": "Karachi North"
+      },
+      {
+        "code": "15",
+        "raw_value": "Karachi South",
+        "label": "Karachi South"
+      },
+      {
+        "code": "16",
+        "raw_value": "LAHORE NORTH",
+        "label": "LAHORE NORTH"
+      },
+      {
+        "code": "17",
+        "raw_value": "LAHORE SOUTH",
+        "label": "LAHORE SOUTH"
+      },
+      {
+        "code": "18",
+        "raw_value": "MULTAN",
+        "label": "MULTAN"
+      },
+      {
+        "code": "19",
+        "raw_value": "RAWALPINDI",
+        "label": "RAWALPINDI"
+      },
+      {
+        "code": "20",
+        "raw_value": "SAHIWAL",
+        "label": "SAHIWAL"
+      }
+    ],
+    "Region 2": [
+      {
+        "code": "1",
+        "raw_value": "Central",
+        "label": "Central"
+      },
+      {
+        "code": "2",
+        "raw_value": "North",
+        "label": "North"
+      },
+      {
+        "code": "3",
+        "raw_value": "South",
+        "label": "South"
+      }
+    ],
+    "Age": [
+      {
+        "code": "41.88055555555555",
+        "raw_value": "41.88055555555555",
+        "label": "Option 41.88055555555555"
+      },
+      {
+        "code": "43.96944444444444",
+        "raw_value": "43.96944444444444",
+        "label": "Option 43.96944444444444"
+      },
+      {
+        "code": "45.59722222222222",
+        "raw_value": "45.59722222222222",
+        "label": "Option 45.59722222222222"
+      },
+      {
+        "code": "45.833333333333336",
+        "raw_value": "45.833333333333336",
+        "label": "Option 45.833333333333336"
+      },
+      {
+        "code": "45.897222222222226",
+        "raw_value": "45.897222222222226",
+        "label": "Option 45.897222222222226"
+      },
+      {
+        "code": "46.46944444444444",
+        "raw_value": "46.46944444444444",
+        "label": "Option 46.46944444444444"
+      },
+      {
+        "code": "49.425",
+        "raw_value": "49.425",
+        "label": "Option 49.425"
+      },
+      {
+        "code": "51.6",
+        "raw_value": "51.6",
+        "label": "Option 51.6"
+      },
+      {
+        "code": "51.708333333333336",
+        "raw_value": "51.708333333333336",
+        "label": "Option 51.708333333333336"
+      },
+      {
+        "code": "51.791666666666664",
+        "raw_value": "51.791666666666664",
+        "label": "Option 51.791666666666664"
+      },
+      {
+        "code": "52.1",
+        "raw_value": "52.1",
+        "label": "Option 52.1"
+      },
+      {
+        "code": "52.830555555555556",
+        "raw_value": "52.830555555555556",
+        "label": "Option 52.830555555555556"
+      },
+      {
+        "code": "53.725",
+        "raw_value": "53.725",
+        "label": "Option 53.725"
+      },
+      {
+        "code": "54.50277777777778",
+        "raw_value": "54.50277777777778",
+        "label": "Option 54.50277777777778"
+      },
+      {
+        "code": "55.07222222222222",
+        "raw_value": "55.07222222222222",
+        "label": "Option 55.07222222222222"
+      },
+      {
+        "code": "55.15",
+        "raw_value": "55.15",
+        "label": "Option 55.15"
+      },
+      {
+        "code": "55.266666666666666",
+        "raw_value": "55.266666666666666",
+        "label": "Option 55.266666666666666"
+      },
+      {
+        "code": "55.27777777777778",
+        "raw_value": "55.27777777777778",
+        "label": "Option 55.27777777777778"
+      },
+      {
+        "code": "55.725",
+        "raw_value": "55.725",
+        "label": "Option 55.725"
+      },
+      {
+        "code": "56.172222222222224",
+        "raw_value": "56.172222222222224",
+        "label": "Option 56.172222222222224"
+      },
+      {
+        "code": "56.44444444444444",
+        "raw_value": "56.44444444444444",
+        "label": "Option 56.44444444444444"
+      },
+      {
+        "code": "56.45",
+        "raw_value": "56.45",
+        "label": "Option 56.45"
+      },
+      {
+        "code": "57.025",
+        "raw_value": "57.025",
+        "label": "Option 57.025"
+      },
+      {
+        "code": "57.02777777777778",
+        "raw_value": "57.02777777777778",
+        "label": "Option 57.02777777777778"
+      },
+      {
+        "code": "57.74166666666667",
+        "raw_value": "57.74166666666667",
+        "label": "Option 57.74166666666667"
+      },
+      {
+        "code": "58.15555555555556",
+        "raw_value": "58.15555555555556",
+        "label": "Option 58.15555555555556"
+      },
+      {
+        "code": "58.391666666666666",
+        "raw_value": "58.391666666666666",
+        "label": "Option 58.391666666666666"
+      },
+      {
+        "code": "59.31388888888889",
+        "raw_value": "59.31388888888889",
+        "label": "Option 59.31388888888889"
+      },
+      {
+        "code": "59.919444444444444",
+        "raw_value": "59.919444444444444",
+        "label": "Option 59.919444444444444"
+      },
+      {
+        "code": "60.547222222222224",
+        "raw_value": "60.547222222222224",
+        "label": "Option 60.547222222222224"
+      }
+    ],
+    "Tenure": [
+      {
+        "code": "0.2638888888888889",
+        "raw_value": "0.2638888888888889",
+        "label": "Option 0.2638888888888889"
+      },
+      {
+        "code": "0.5527777777777778",
+        "raw_value": "0.5527777777777778",
+        "label": "Option 0.5527777777777778"
+      },
+      {
+        "code": "0.975",
+        "raw_value": "0.975",
+        "label": "Option 0.975"
+      },
+      {
+        "code": "0.9861111111111112",
+        "raw_value": "0.9861111111111112",
+        "label": "Option 0.9861111111111112"
+      },
+      {
+        "code": "1.2361111111111112",
+        "raw_value": "1.2361111111111112",
+        "label": "Option 1.2361111111111112"
+      },
+      {
+        "code": "1.2638888888888888",
+        "raw_value": "1.2638888888888888",
+        "label": "Option 1.2638888888888888"
+      },
+      {
+        "code": "1.3388888888888888",
+        "raw_value": "1.3388888888888888",
+        "label": "Option 1.3388888888888888"
+      },
+      {
+        "code": "1.511111111111111",
+        "raw_value": "1.511111111111111",
+        "label": "Option 1.511111111111111"
+      },
+      {
+        "code": "1.55",
+        "raw_value": "1.55",
+        "label": "Option 1.55"
+      },
+      {
+        "code": "1.5944444444444446",
+        "raw_value": "1.5944444444444446",
+        "label": "Option 1.5944444444444446"
+      },
+      {
+        "code": "3.2916666666666665",
+        "raw_value": "3.2916666666666665",
+        "label": "Option 3.2916666666666665"
+      },
+      {
+        "code": "3.577777777777778",
+        "raw_value": "3.577777777777778",
+        "label": "Option 3.577777777777778"
+      },
+      {
+        "code": "3.852777777777778",
+        "raw_value": "3.852777777777778",
+        "label": "Option 3.852777777777778"
+      },
+      {
+        "code": "4.272222222222222",
+        "raw_value": "4.272222222222222",
+        "label": "Option 4.272222222222222"
+      },
+      {
+        "code": "4.594444444444444",
+        "raw_value": "4.594444444444444",
+        "label": "Option 4.594444444444444"
+      },
+      {
+        "code": "4.8",
+        "raw_value": "4.8",
+        "label": "Option 4.8"
+      },
+      {
+        "code": "7.05",
+        "raw_value": "7.05",
+        "label": "Option 7.05"
+      },
+      {
+        "code": "7.536111111111111",
+        "raw_value": "7.536111111111111",
+        "label": "Option 7.536111111111111"
+      },
+      {
+        "code": "7.655555555555556",
+        "raw_value": "7.655555555555556",
+        "label": "Option 7.655555555555556"
+      },
+      {
+        "code": "7.983333333333333",
+        "raw_value": "7.983333333333333",
+        "label": "Option 7.983333333333333"
+      },
+      {
+        "code": "13.069444444444445",
+        "raw_value": "13.069444444444445",
+        "label": "Option 13.069444444444445"
+      },
+      {
+        "code": "16.55",
+        "raw_value": "16.55",
+        "label": "Option 16.55"
+      },
+      {
+        "code": "17.552777777777777",
+        "raw_value": "17.552777777777777",
+        "label": "Option 17.552777777777777"
+      },
+      {
+        "code": "17.883333333333333",
+        "raw_value": "17.883333333333333",
+        "label": "Option 17.883333333333333"
+      },
+      {
+        "code": "22.822222222222223",
+        "raw_value": "22.822222222222223",
+        "label": "Option 22.822222222222223"
+      },
+      {
+        "code": "23.708333333333332",
+        "raw_value": "23.708333333333332",
+        "label": "Option 23.708333333333332"
+      },
+      {
+        "code": "24.269444444444446",
+        "raw_value": "24.269444444444446",
+        "label": "Option 24.269444444444446"
+      },
+      {
+        "code": "24.275",
+        "raw_value": "24.275",
+        "label": "Option 24.275"
+      },
+      {
+        "code": "27.991666666666667",
+        "raw_value": "27.991666666666667",
+        "label": "Option 27.991666666666667"
+      },
+      {
+        "code": "32.888888888888886",
+        "raw_value": "32.888888888888886",
+        "label": "Option 32.888888888888886"
+      }
+    ],
+    "Region": [
+      {
+        "code": "1",
+        "raw_value": "HAZARA & GB",
+        "label": "HAZARA & GB"
+      },
+      {
+        "code": "2",
+        "raw_value": "HO",
+        "label": "HO"
+      },
+      {
+        "code": "3",
+        "raw_value": "HO_ARBD_CENT",
+        "label": "HO_ARBD_CENT"
+      },
+      {
+        "code": "4",
+        "raw_value": "HO_CAD",
+        "label": "HO_CAD"
+      },
+      {
+        "code": "5",
+        "raw_value": "HO_CBD_NORTH",
+        "label": "HO_CBD_NORTH"
+      },
+      {
+        "code": "6",
+        "raw_value": "HO_CD",
+        "label": "HO_CD"
+      },
+      {
+        "code": "7",
+        "raw_value": "HO_CE&SQ",
+        "label": "HO_CE&SQ"
+      },
+      {
+        "code": "8",
+        "raw_value": "HO_CIB",
+        "label": "HO_CIB"
+      },
+      {
+        "code": "9",
+        "raw_value": "HO_COMB",
+        "label": "HO_COMB"
+      },
+      {
+        "code": "10",
+        "raw_value": "HO_COMP_SEC",
+        "label": "HO_COMP_SEC"
+      },
+      {
+        "code": "11",
+        "raw_value": "HO_DBD",
+        "label": "HO_DBD"
+      },
+      {
+        "code": "12",
+        "raw_value": "HO_FND",
+        "label": "HO_FND"
+      },
+      {
+        "code": "13",
+        "raw_value": "HO_GEOFF",
+        "label": "HO_GEOFF"
+      },
+      {
+        "code": "14",
+        "raw_value": "HO_GSD",
+        "label": "HO_GSD"
+      },
+      {
+        "code": "15",
+        "raw_value": "HO_HRD",
+        "label": "HO_HRD"
+      },
+      {
+        "code": "16",
+        "raw_value": "HO_IAD",
+        "label": "HO_IAD"
+      },
+      {
+        "code": "17",
+        "raw_value": "HO_IBSD",
+        "label": "HO_IBSD"
+      },
+      {
+        "code": "18",
+        "raw_value": "HO_ITG",
+        "label": "HO_ITG"
+      },
+      {
+        "code": "19",
+        "raw_value": "HO_MARCOM",
+        "label": "HO_MARCOM"
+      },
+      {
+        "code": "20",
+        "raw_value": "HO_OPS",
+        "label": "HO_OPS"
+      },
+      {
+        "code": "21",
+        "raw_value": "HO_P_OFFICE",
+        "label": "HO_P_OFFICE"
+      },
+      {
+        "code": "22",
+        "raw_value": "HO_RBG",
+        "label": "HO_RBG"
+      },
+      {
+        "code": "23",
+        "raw_value": "HO_RMD",
+        "label": "HO_RMD"
+      },
+      {
+        "code": "24",
+        "raw_value": "HO_SAM",
+        "label": "HO_SAM"
+      },
+      {
+        "code": "25",
+        "raw_value": "HO_SMEB",
+        "label": "HO_SMEB"
+      },
+      {
+        "code": "26",
+        "raw_value": "HO_TRSY_SOUT",
+        "label": "HO_TRSY_SOUT"
+      },
+      {
+        "code": "27",
+        "raw_value": "INTER SINDH",
+        "label": "INTER SINDH"
+      },
+      {
+        "code": "28",
+        "raw_value": "KHI SOUTH",
+        "label": "KHI SOUTH"
+      },
+      {
+        "code": "29",
+        "raw_value": "LAHORE NORTH",
+        "label": "LAHORE NORTH"
+      },
+      {
+        "code": "30",
+        "raw_value": "RAWALPINDI",
+        "label": "RAWALPINDI"
+      }
+    ],
+    "Department": [
+      {
+        "code": "1",
+        "raw_value": "BBG Sales Channel",
+        "label": "BBG Sales Channel"
+      },
+      {
+        "code": "2",
+        "raw_value": "Branch Banking",
+        "label": "Branch Banking"
+      },
+      {
+        "code": "3",
+        "raw_value": "Branch Operations",
+        "label": "Branch Operations"
+      },
+      {
+        "code": "4",
+        "raw_value": "Bus Dev & Coord Armed Forces",
+        "label": "Bus Dev & Coord Armed Forces"
+      },
+      {
+        "code": "5",
+        "raw_value": "COMPLIANCE DIVISION",
+        "label": "COMPLIANCE DIVISION"
+      },
+      {
+        "code": "6",
+        "raw_value": "CREDIT ADMINISTRATION DIV",
+        "label": "CREDIT ADMINISTRATION DIV"
+      },
+      {
+        "code": "7",
+        "raw_value": "Commercial Banking Division",
+        "label": "Commercial Banking Division"
+      },
+      {
+        "code": "8",
+        "raw_value": "Company Secretary Office",
+        "label": "Company Secretary Office"
+      },
+      {
+        "code": "9",
+        "raw_value": "Consumer Banking Division",
+        "label": "Consumer Banking Division"
+      },
+      {
+        "code": "10",
+        "raw_value": "Consumer Credit Risk",
+        "label": "Consumer Credit Risk"
+      },
+      {
+        "code": "11",
+        "raw_value": "Corporate & FI Risk",
+        "label": "Corporate & FI Risk"
+      },
+      {
+        "code": "12",
+        "raw_value": "Customer Exp & Service Quality",
+        "label": "Customer Exp & Service Quality"
+      },
+      {
+        "code": "13",
+        "raw_value": "Digital Banking Division",
+        "label": "Digital Banking Division"
+      },
+      {
+        "code": "14",
+        "raw_value": "Finance Division",
+        "label": "Finance Division"
+      },
+      {
+        "code": "15",
+        "raw_value": "GROUP OFFICE - CIB",
+        "label": "GROUP OFFICE - CIB"
+      },
+      {
+        "code": "16",
+        "raw_value": "General Services Division",
+        "label": "General Services Division"
+      },
+      {
+        "code": "17",
+        "raw_value": "Group Executive Office",
+        "label": "Group Executive Office"
+      },
+      {
+        "code": "18",
+        "raw_value": "Human Resource Division",
+        "label": "Human Resource Division"
+      },
+      {
+        "code": "19",
+        "raw_value": "IBSD Head Office",
+        "label": "IBSD Head Office"
+      },
+      {
+        "code": "20",
+        "raw_value": "Information Security",
+        "label": "Information Security"
+      },
+      {
+        "code": "21",
+        "raw_value": "Information Technology Group",
+        "label": "Information Technology Group"
+      },
+      {
+        "code": "22",
+        "raw_value": "Internal Audit Division",
+        "label": "Internal Audit Division"
+      },
+      {
+        "code": "23",
+        "raw_value": "Operations Group",
+        "label": "Operations Group"
+      },
+      {
+        "code": "24",
+        "raw_value": "Operations Transformation & IT",
+        "label": "Operations Transformation & IT"
+      },
+      {
+        "code": "25",
+        "raw_value": "President's Office",
+        "label": "President's Office"
+      },
+      {
+        "code": "26",
+        "raw_value": "Retail Banking Group",
+        "label": "Retail Banking Group"
+      },
+      {
+        "code": "27",
+        "raw_value": "Risk Management Group",
+        "label": "Risk Management Group"
+      },
+      {
+        "code": "28",
+        "raw_value": "SME Banking Division",
+        "label": "SME Banking Division"
+      },
+      {
+        "code": "29",
+        "raw_value": "Special Asset Management Divis",
+        "label": "Special Asset Management Divis"
+      },
+      {
+        "code": "30",
+        "raw_value": "TREASURY DIVISION",
+        "label": "TREASURY DIVISION"
+      }
+    ],
+    "Designation": [
+      {
+        "code": "1",
+        "raw_value": "CH - LiabSales&PriorityBanking",
+        "label": "CH - LiabSales&PriorityBanking"
+      },
+      {
+        "code": "2",
+        "raw_value": "CH Branch Banking Operations",
+        "label": "CH Branch Banking Operations"
+      },
+      {
+        "code": "3",
+        "raw_value": "Chief Compliance Officer",
+        "label": "Chief Compliance Officer"
+      },
+      {
+        "code": "4",
+        "raw_value": "Chief Digital Officer",
+        "label": "Chief Digital Officer"
+      },
+      {
+        "code": "5",
+        "raw_value": "Chief Human Resource Officer",
+        "label": "Chief Human Resource Officer"
+      },
+      {
+        "code": "6",
+        "raw_value": "Chief Information Officer",
+        "label": "Chief Information Officer"
+      },
+      {
+        "code": "7",
+        "raw_value": "Chief Information Security Off",
+        "label": "Chief Information Security Off"
+      },
+      {
+        "code": "8",
+        "raw_value": "Chief Internal Auditor",
+        "label": "Chief Internal Auditor"
+      },
+      {
+        "code": "9",
+        "raw_value": "Chief Risk Officer",
+        "label": "Chief Risk Officer"
+      },
+      {
+        "code": "10",
+        "raw_value": "Company Secretary",
+        "label": "Company Secretary"
+      },
+      {
+        "code": "11",
+        "raw_value": "Country Head - CBD",
+        "label": "Country Head - CBD"
+      },
+      {
+        "code": "12",
+        "raw_value": "Country Head - GSD",
+        "label": "Country Head - GSD"
+      },
+      {
+        "code": "13",
+        "raw_value": "Country Head CAD",
+        "label": "Country Head CAD"
+      },
+      {
+        "code": "14",
+        "raw_value": "Country Head CE&SQ",
+        "label": "Country Head CE&SQ"
+      },
+      {
+        "code": "15",
+        "raw_value": "Country Head Commercial Bankng",
+        "label": "Country Head Commercial Bankng"
+      },
+      {
+        "code": "16",
+        "raw_value": "Country Head Corp & FI Risk",
+        "label": "Country Head Corp & FI Risk"
+      },
+      {
+        "code": "17",
+        "raw_value": "Country Head SME Banking",
+        "label": "Country Head SME Banking"
+      },
+      {
+        "code": "18",
+        "raw_value": "General Manager",
+        "label": "General Manager"
+      },
+      {
+        "code": "19",
+        "raw_value": "Global Treasurer",
+        "label": "Global Treasurer"
+      },
+      {
+        "code": "20",
+        "raw_value": "Group Executive",
+        "label": "Group Executive"
+      },
+      {
+        "code": "21",
+        "raw_value": "Group Head - CIBG",
+        "label": "Group Head - CIBG"
+      },
+      {
+        "code": "22",
+        "raw_value": "Group Head - Operations",
+        "label": "Group Head - Operations"
+      },
+      {
+        "code": "23",
+        "raw_value": "Group Head - Retail Banking",
+        "label": "Group Head - Retail Banking"
+      },
+      {
+        "code": "24",
+        "raw_value": "Group Head SAM",
+        "label": "Group Head SAM"
+      },
+      {
+        "code": "25",
+        "raw_value": "Group Head-IB,Comm,SME & Trade",
+        "label": "Group Head-IB,Comm,SME & Trade"
+      },
+      {
+        "code": "26",
+        "raw_value": "Head Bus Dev&Coord ArmedForces",
+        "label": "Head Bus Dev&Coord ArmedForces"
+      },
+      {
+        "code": "27",
+        "raw_value": "MIS & Analytics",
+        "label": "MIS & Analytics"
+      },
+      {
+        "code": "28",
+        "raw_value": "President & CEO",
+        "label": "President & CEO"
+      },
+      {
+        "code": "29",
+        "raw_value": "Regional Operations Manager",
+        "label": "Regional Operations Manager"
+      },
+      {
+        "code": "30",
+        "raw_value": "Senior Group Executive & CFO",
+        "label": "Senior Group Executive & CFO"
+      }
+    ],
+    "survey_progress_pct": [
+      {
+        "code": "0",
+        "label": "Option 0"
+      },
+      {
+        "code": "100",
+        "label": "Option 100"
+      }
+    ],
+    "hint/login_group/credential_match_count": [
+      {
+        "code": "0",
+        "label": "Option 0"
+      },
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "credential_match_count": [
+      {
+        "code": "0",
+        "label": "Option 0"
+      },
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "submitterId": [
+      {
+        "code": "580",
+        "label": "Option 580"
+      }
+    ],
+    "attachmentsPresent": [
+      {
+        "code": "0",
+        "label": "Option 0"
+      }
+    ],
+    "attachmentsExpected": [
+      {
+        "code": "0",
+        "label": "Option 0"
+      }
+    ],
+    "edits": [
+      {
+        "code": "0",
+        "label": "Option 0"
+      }
+    ],
+    "formVersion": [
+      {
+        "code": "0.39",
+        "label": "Option 0.39"
+      },
+      {
+        "code": "0.40",
+        "label": "Option 0.40"
+      }
+    ]
+  },
+  "cut_ranges": {
+    "Age": [
+      {
+        "id": "rg_age_1",
+        "operator": "less_than",
+        "min": "",
+        "max": "18",
+        "label": "Less than 18",
+        "code": "1"
+      },
+      {
+        "id": "rg_age_2",
+        "operator": "between",
+        "min": "18",
+        "max": "25",
+        "label": "18 - 25",
+        "code": "2"
+      },
+      {
+        "id": "rg_age_3",
+        "operator": "between",
+        "min": "26",
+        "max": "35",
+        "label": "26 - 35",
+        "code": "3"
+      },
+      {
+        "id": "rg_age_4",
+        "operator": "between",
+        "min": "36",
+        "max": "50",
+        "label": "36 - 50",
+        "code": "4"
+      },
+      {
+        "id": "rg_age_5",
+        "operator": "greater_than_equal",
+        "min": "51",
+        "max": "",
+        "label": "51 and above",
+        "code": "5"
+      }
+    ],
+    "Tenure": [
+      {
+        "id": "rg_3b_1",
+        "operator": "between",
+        "min": "0",
+        "max": "1",
+        "label": "0 - 1",
+        "code": "1"
+      },
+      {
+        "id": "rg_3b_2",
+        "operator": "between",
+        "min": "1",
+        "max": "5",
+        "label": "1 - 5",
+        "code": "2"
+      },
+      {
+        "id": "rg_3b_3",
+        "operator": "between",
+        "min": "6",
+        "max": "10",
+        "label": "6 - 10",
+        "code": "3"
+      },
+      {
+        "id": "rg_1793691213759_k5w4",
+        "operator": "between",
+        "min": "11",
+        "max": "15",
+        "label": "11 - 15",
+        "code": "4"
+      },
+      {
+        "id": "rg_1793691230853_pwtw",
+        "operator": "between",
+        "min": "16",
+        "max": "20",
+        "label": "16 - 20",
+        "code": "5"
+      },
+      {
+        "id": "rg_1793691256460_jsnu",
+        "operator": "greater_than",
+        "min": "20",
+        "max": "30",
+        "label": "Greater than 20",
+        "code": "6"
+      }
+    ]
+  },
+  "outsource_column_placement": "start",
+  "ordered_header_keys": [
+    "department",
+    "region",
+    "experience_level",
+    "cert_tier",
+    "__id",
+    "city",
+    "s1",
+    "s4",
+    "sec_a1",
+    "sec_a2",
+    "sec_b",
+    "sec_c",
+    "sec_d",
+    "sec_e1",
+    "sec_e2",
+    "sec",
+    "s15",
+    "s16",
+    "q1_r1",
+    "q2_r1",
+    "q3_r1",
+    "q4_r1",
+    "q5_r1",
+    "q6_r1",
+    "acknowledge26"
+  ],
+  "tabulation_groups": [],
+  "custom_header_labels": {},
+  "suggest_english_for_urdu": true,
+  "preserve_banner_cut_order": false,
+  "question_metrics": {}
+}

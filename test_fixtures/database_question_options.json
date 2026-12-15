@@ -1,0 +1,34 @@
+{
+  "headers": [{"key":"city","label":"City"},{"key":"s14","label":"S14. Dishes consumed in the past 2–3 months?"}],
+  "groups": [{
+    "type":"question_options", "key":"s14", "label":"S14. Dishes consumed in the past 2–3 months?", "format":"codes", "keep_sources":false,
+    "options":[
+      {"value":1,"code":1,"label":"Quorma"},
+      {"value":2,"code":2,"label":"Karahi Gosht"},
+      {"value":3,"code":3,"label":"Biryani"},
+      {"value":4,"code":4,"label":"Achaar Gosht"},
+      {"value":5,"code":5,"label":"Nihari"},
+      {"value":6,"code":6,"label":"Haleem"},
+      {"value":7,"code":7,"label":"None of these"}
+    ]
+  }],
+  "rows":[
+    {"city":"K","s14":"6 1 3"},
+    {"city":"L","s14":"1 2 3 6 5"},
+    {"city":"K","s14":"7"},
+    {"city":"L","s14":" 1, 6; 3 | 3 "},
+    {"city":"K","s14":[2,4]},
+    {"city":"L","s14":"[1, 5]"},
+    {"city":"K","s14":null}
+  ],
+  "expected_headers":["City","Quorma","Karahi Gosht","Biryani","Achaar Gosht","Nihari","Haleem","None of these"],
+  "expected_rows":[
+    ["K",1,null,3,null,null,6,null],
+    ["L",1,2,3,null,5,6,null],
+    ["K",null,null,null,null,null,null,7],
+    ["L",1,null,3,null,null,6,null],
+    ["K",null,2,null,4,null,null,null],
+    ["L",1,null,null,null,5,null,null],
+    ["K",null,null,null,null,null,null,null]
+  ]
+}

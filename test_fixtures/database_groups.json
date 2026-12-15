@@ -1,0 +1,32 @@
+{
+  "headers": [{"key":"city","label":"City"},{"key":"sec_a1","label":"SEC"},{"key":"sec_a2","label":"SEC"},{"key":"sec_b","label":"SEC"},{"key":"sec_c","label":"SEC"}],
+  "rows": [
+    {"city":"K","sec_a1":1},
+    {"city":"K","sec_a2":"1.0"},
+    {"city":"L","sec_a1":1,"sec_a2":1,"sec_b":1},
+    {"city":"L","sec_c":1},
+    {"city":"K","sec_a1":0},
+    {"city":"L"}
+  ],
+  "groups": [{
+    "label":"SEC","multiple":"all","separator":"; ","keep_sources":false,
+    "outputs":[{"name":"SEC","format":"codes"},{"name":"SEC words","format":"labels"},{"name":"SEC combined","format":"both"}],
+    "members":[
+      {"label":"Upper","code":1,"outputs":[{"name":"SEC detail","format":"codes"}],"members":[
+        {"key":"sec_a1","label":"A1","code":10,"value":1},
+        {"key":"sec_a2","label":"A2","code":11,"value":1}
+      ]},
+      {"key":"sec_b","label":"Middle","code":2,"value":1},
+      {"key":"sec_c","label":"Lower","code":"C","value":1}
+    ]
+  }],
+  "expected_headers":["City","SEC","SEC words","SEC combined","SEC detail"],
+  "expected_rows":[
+    ["K",1,"Upper","1 (Upper)",10],
+    ["K",1,"Upper","1 (Upper)",11],
+    ["L","1; 2","Upper; Middle","1 (Upper); 2 (Middle)","10; 11"],
+    ["L","C","Lower","C (Lower)",null],
+    ["K",null,null,null,null],
+    ["L",null,null,null,null]
+  ]
+}

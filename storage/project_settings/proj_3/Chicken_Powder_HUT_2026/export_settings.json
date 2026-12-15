@@ -1,0 +1,3641 @@
+{
+  "selected_entity_list": "",
+  "comparison_mode": "no_comparison",
+  "source_a": "submissions",
+  "source_b": "uploaded_file",
+  "match_key_a": "",
+  "match_key_b": "",
+  "sub_entity_match_key": "",
+  "entity_sub_match_key": "",
+  "selected_outsource_cuts": [],
+  "outsource_column_placement": "start",
+  "ordered_header_keys": [
+    "serial_no",
+    "interviewer_name",
+    "city",
+    "acknowledge1",
+    "s1",
+    "acknowledge2",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "acknowledge3",
+    "s7_1",
+    "s7_1_other1",
+    "s7_2",
+    "s7_2_other1",
+    "s8",
+    "s9",
+    "s9_other1",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "sec_a1",
+    "sec_a2",
+    "sec_b",
+    "sec_c",
+    "sec_d",
+    "sec_e1",
+    "sec_e2",
+    "acknowledge4",
+    "s16",
+    "s17",
+    "acknowledge5",
+    "g1_cp",
+    "g1_cp_others1",
+    "g2_cp",
+    "g2_cp_others1",
+    "g3_cp",
+    "g3_cp_others1",
+    "g1_cc",
+    "g1_cc_others1",
+    "g2_cc",
+    "g2_cc_others1",
+    "g3_cc",
+    "g3_cc_others1",
+    "respondent_name",
+    "address",
+    "area",
+    "mobile_no",
+    "panel",
+    "sample_code_1",
+    "sample_code_2",
+    "sample_code_3",
+    "sample_code_4",
+    "start_phase_1",
+    "acknowledge4_r1",
+    "q0_sample_code_r1",
+    "p1_r1",
+    "p1a_r1",
+    "p2_r1",
+    "p2_r1_others1",
+    "p3_r1",
+    "acknowledge5_r1",
+    "q1_r1",
+    "q2_r1",
+    "q3_r1",
+    "q4_r1",
+    "q5_r1",
+    "q6_r1",
+    "q7_r1",
+    "q8_r1",
+    "q9_r1",
+    "q10_r1",
+    "q11_r1",
+    "q12_r1",
+    "q13_r1",
+    "q14_r1",
+    "q15_r1",
+    "q16_r1",
+    "q17_r1",
+    "q18_r1",
+    "start_phase_2",
+    "q0_r2",
+    "p1_r2",
+    "p1a_r2",
+    "p2_r2",
+    "p2_r2_others1",
+    "p3_r2",
+    "acknowledge5_r2",
+    "q1_r2",
+    "q2_r2",
+    "q3_r2",
+    "q4_r2",
+    "q5_r2",
+    "q6_r2",
+    "q7_r2",
+    "q8_r2",
+    "q9_r2",
+    "q10_r2",
+    "q11_r2",
+    "q12_r2",
+    "q13_r2",
+    "q14_r2",
+    "q15_r2",
+    "q16_r2",
+    "q17_r2",
+    "q18_r2",
+    "start_phase_3",
+    "q0_r3",
+    "p1_r3",
+    "p1a_r3",
+    "p2_r3",
+    "p2_r3_others1",
+    "p3_r3",
+    "acknowledge5_r3",
+    "q1_r3",
+    "q2_r3",
+    "q3_r3",
+    "q4_r3",
+    "q5_r3",
+    "q6_r3",
+    "q7_r3",
+    "q8_r3",
+    "q9_r3",
+    "q10_r3",
+    "q11_r3",
+    "q12_r3",
+    "q13_r3",
+    "q14_r3",
+    "q15_r3",
+    "q16_r3",
+    "q17_r3",
+    "q18_r3",
+    "start_phase_4",
+    "q0_r4",
+    "p1_r4",
+    "p1a_r4",
+    "p2_r4",
+    "p2_r4_others1",
+    "p3_r4",
+    "acknowledge5_r4",
+    "q1_r4",
+    "q2_r4",
+    "q3_r4",
+    "q4_r4",
+    "q5_r4",
+    "q6_r4",
+    "q7_r4",
+    "q8_r4",
+    "q9_r4",
+    "q10_r4",
+    "q11_r4",
+    "q12_r4",
+    "q13_r4",
+    "q14_r4",
+    "q15_r4",
+    "q16_r4",
+    "q17_r4",
+    "q18_r4",
+    "acknowledge100",
+    "q19_1",
+    "q19_2",
+    "q19_3",
+    "q19_5",
+    "q20",
+    "acknowledge26",
+    "acknowledge46",
+    "claim_1",
+    "hint_claim_1",
+    "claim_2",
+    "hint_claim_2",
+    "claim_3",
+    "hint_claim_3",
+    "claim_4",
+    "hint_claim_4",
+    "first_claim",
+    "q21_c1",
+    "q22_c1",
+    "q23_c1",
+    "q24_c1",
+    "q25_c1",
+    "q26_c1",
+    "q27_c1",
+    "second_claim",
+    "q21_c2",
+    "q22_c2",
+    "q23_c2",
+    "q24_c2",
+    "q25_c2",
+    "q26_c2",
+    "q27_c2",
+    "third_claim",
+    "q21_c3",
+    "q22_c3",
+    "q23_c3",
+    "q24_c3",
+    "q25_c3",
+    "q26_c3",
+    "q27_c3",
+    "fourth_claim",
+    "q21_c4",
+    "q22_c4",
+    "q23_c4",
+    "q24_c4",
+    "q25_c4",
+    "q26_c4",
+    "q27_c4"
+  ],
+  "cut_ranges": {},
+  "custom_codebook": {
+    "city": [
+      {
+        "code": "1",
+        "label": "Karachi"
+      },
+      {
+        "code": "2",
+        "label": "Lahore"
+      },
+      {
+        "code": "3",
+        "label": "Rawalpindi - Islamabad"
+      }
+    ],
+    "s1": [
+      {
+        "code": "1",
+        "label": "Chicken cubes"
+      },
+      {
+        "code": "2",
+        "label": "Chicken powder"
+      },
+      {
+        "code": "99",
+        "label": "do not use"
+      }
+    ],
+    "s2": [
+      {
+        "code": "1",
+        "label": "Male"
+      },
+      {
+        "code": "2",
+        "label": "Female"
+      }
+    ],
+    "s3": [
+      {
+        "code": "1",
+        "label": "Advertising Agency / Advertising Production Company"
+      },
+      {
+        "code": "2",
+        "label": "Newspapers/Magazines/TV/Radio"
+      },
+      {
+        "code": "3",
+        "label": "A market research company (a company that does surveys like ours)"
+      },
+      {
+        "code": "4",
+        "label": "Condiments Manufacturers / Sellers / Suppliers"
+      },
+      {
+        "code": "5",
+        "label": "General Store / Grocery Store / Self Service Store"
+      },
+      {
+        "code": "786",
+        "label": "Other"
+      }
+    ],
+    "s4": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "s5": [
+      {
+        "code": "1",
+        "label": "Less than 25 years"
+      },
+      {
+        "code": "2",
+        "label": "25 years to 35 years"
+      },
+      {
+        "code": "3",
+        "label": "36 years to 45 years"
+      },
+      {
+        "code": "4",
+        "label": "More than 45 years"
+      }
+    ],
+    "s6": [
+      {
+        "code": "1",
+        "label": "The final decision is mine"
+      },
+      {
+        "code": "2",
+        "label": "I take decisions together with my family"
+      },
+      {
+        "code": "3",
+        "label": "I don't judge"
+      }
+    ],
+    "s7_1": [
+      {
+        "code": "1",
+        "label": "Kannur"
+      },
+      {
+        "code": "2",
+        "label": "K&N"
+      },
+      {
+        "code": "3",
+        "label": "Italy"
+      },
+      {
+        "code": "4",
+        "label": "Oh real"
+      },
+      {
+        "code": "5",
+        "label": "SAC"
+      },
+      {
+        "code": "786",
+        "label": "other___________"
+      }
+    ],
+    "s7_2": [
+      {
+        "code": "1",
+        "label": "Kannur"
+      },
+      {
+        "code": "2",
+        "label": "Dashi"
+      },
+      {
+        "code": "3",
+        "label": "Italy"
+      },
+      {
+        "code": "4",
+        "label": "Oh real"
+      },
+      {
+        "code": "5",
+        "label": "Flak"
+      },
+      {
+        "code": "6",
+        "label": "SAC"
+      },
+      {
+        "code": "786",
+        "label": "other ___________"
+      }
+    ],
+    "s8": [
+      {
+        "code": "1",
+        "label": "Daily"
+      },
+      {
+        "code": "2",
+        "label": "2-3 times a week"
+      },
+      {
+        "code": "3",
+        "label": "At least once a week"
+      },
+      {
+        "code": "4",
+        "label": "2-3 times in two weeks"
+      },
+      {
+        "code": "5",
+        "label": "1 time in a month"
+      },
+      {
+        "code": "6",
+        "label": "1 time in 2 months"
+      },
+      {
+        "code": "7",
+        "label": "1 time in 3 months"
+      },
+      {
+        "code": "8",
+        "label": "Sometimes"
+      }
+    ],
+    "s9": [
+      {
+        "code": "1",
+        "label": "Chicken Kadhahi"
+      },
+      {
+        "code": "2",
+        "label": "Chicken Pulau"
+      },
+      {
+        "code": "3",
+        "label": "Chicken biryani"
+      },
+      {
+        "code": "4",
+        "label": "Dal"
+      },
+      {
+        "code": "5",
+        "label": "In vegetables like (potatoes, peas, carrots, etc.)"
+      },
+      {
+        "code": "786",
+        "label": "Any other (specify) ________"
+      }
+    ],
+    "s10": [
+      {
+        "code": "1",
+        "label": "Chicken Kadhahi"
+      },
+      {
+        "code": "2",
+        "label": "Chicken Pulau"
+      },
+      {
+        "code": "3",
+        "label": "Chicken biryani"
+      },
+      {
+        "code": "4",
+        "label": "Dal"
+      },
+      {
+        "code": "5",
+        "label": "In vegetables like (potatoes, peas, carrots, etc.)"
+      },
+      {
+        "code": "786",
+        "label": "786"
+      }
+    ],
+    "s11": [
+      {
+        "code": "1",
+        "label": "Uneducated/Illiterate"
+      },
+      {
+        "code": "2",
+        "label": "Less than primary"
+      },
+      {
+        "code": "3",
+        "label": "5th to 8th grade"
+      },
+      {
+        "code": "4",
+        "label": "Matric/ O Level"
+      },
+      {
+        "code": "5",
+        "label": "Intermediate/ A Level"
+      },
+      {
+        "code": "6",
+        "label": "Graduate"
+      },
+      {
+        "code": "7",
+        "label": "Post graduate"
+      }
+    ],
+    "s12": [
+      {
+        "code": "1",
+        "label": "Uneducated/Illiterate"
+      },
+      {
+        "code": "2",
+        "label": "Less than primary"
+      },
+      {
+        "code": "3",
+        "label": "5th to 8th grade"
+      },
+      {
+        "code": "4",
+        "label": "Matric/ O Level"
+      },
+      {
+        "code": "5",
+        "label": "Intermediate/ A Level"
+      },
+      {
+        "code": "6",
+        "label": "Graduate"
+      },
+      {
+        "code": "7",
+        "label": "Post graduate"
+      }
+    ],
+    "s13": [
+      {
+        "code": "1",
+        "label": "Unskilled labour"
+      },
+      {
+        "code": "2",
+        "label": "Petty Trader"
+      },
+      {
+        "code": "3",
+        "label": "Skilled workers"
+      },
+      {
+        "code": "4",
+        "label": "Non-Executive Staff (Clerk/Salesman)"
+      },
+      {
+        "code": "5",
+        "label": "Supervisor level"
+      },
+      {
+        "code": "6",
+        "label": "Small shopkeepers"
+      },
+      {
+        "code": "7",
+        "label": "Lower/Middle Officer/Executive"
+      },
+      {
+        "code": "8",
+        "label": "Self-Employed/Providers of Professional Services (Doctors/Lawyers)"
+      },
+      {
+        "code": "9",
+        "label": "Medium-sized business"
+      },
+      {
+        "code": "10",
+        "label": "Senior Executive/Officer"
+      },
+      {
+        "code": "11",
+        "label": "Large Business/Factory Owner"
+      },
+      {
+        "code": "12",
+        "label": "Retired"
+      },
+      {
+        "code": "13",
+        "label": "housewife"
+      },
+      {
+        "code": "14",
+        "label": "The student"
+      }
+    ],
+    "s14": [
+      {
+        "code": "1",
+        "label": "Unskilled labour"
+      },
+      {
+        "code": "2",
+        "label": "Petty Trader"
+      },
+      {
+        "code": "3",
+        "label": "Skilled workers"
+      },
+      {
+        "code": "4",
+        "label": "Non-Executive Staff (Clerk/Salesman)"
+      },
+      {
+        "code": "5",
+        "label": "Supervisor level"
+      },
+      {
+        "code": "6",
+        "label": "Small shopkeepers"
+      },
+      {
+        "code": "7",
+        "label": "Lower/Middle Officer/Executive"
+      },
+      {
+        "code": "8",
+        "label": "Self-Employed/Providers of Professional Services (Doctors/Lawyers)"
+      },
+      {
+        "code": "9",
+        "label": "Medium-sized business"
+      },
+      {
+        "code": "10",
+        "label": "Senior Executive/Officer"
+      },
+      {
+        "code": "11",
+        "label": "Large Business/Factory Owner"
+      },
+      {
+        "code": "12",
+        "label": "Retired"
+      }
+    ],
+    "s15": [
+      {
+        "code": "1",
+        "label": "Unskilled labour"
+      },
+      {
+        "code": "2",
+        "label": "Petty Trader"
+      },
+      {
+        "code": "3",
+        "label": "Skilled workers"
+      },
+      {
+        "code": "4",
+        "label": "Non-Executive Staff (Clerk/Salesman)"
+      },
+      {
+        "code": "5",
+        "label": "Supervisor level"
+      },
+      {
+        "code": "6",
+        "label": "Small shopkeepers"
+      },
+      {
+        "code": "7",
+        "label": "Lower/Middle Officer/Executive"
+      },
+      {
+        "code": "8",
+        "label": "Self-Employed/Providers of Professional Services (Doctors/Lawyers)"
+      },
+      {
+        "code": "9",
+        "label": "Medium-sized business"
+      },
+      {
+        "code": "10",
+        "label": "Senior Executive/Officer"
+      },
+      {
+        "code": "11",
+        "label": "Large Business/Factory Owner"
+      }
+    ],
+    "s16": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "s17": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "g1_cp": [
+      {
+        "code": "1",
+        "label": "Adds rich flavor"
+      },
+      {
+        "code": "2",
+        "label": "Enhances overall flavor"
+      },
+      {
+        "code": "3",
+        "label": "The family likes it"
+      },
+      {
+        "code": "4",
+        "label": "Quick and easy to use"
+      },
+      {
+        "code": "5",
+        "label": "Can be kept on the shelf for a long time"
+      },
+      {
+        "code": "6",
+        "label": "Ease of use in food preparation"
+      },
+      {
+        "code": "7",
+        "label": "The food has a uniform flavor"
+      },
+      {
+        "code": "8",
+        "label": "Saves time compared to making broth from scratch"
+      },
+      {
+        "code": "9",
+        "label": "Can be used in more than one way and in different recipes"
+      },
+      {
+        "code": "10",
+        "label": "Cost is less compared to fresh ingredients"
+      },
+      {
+        "code": "11",
+        "label": "Recommended by a culinary professional or chef"
+      },
+      {
+        "code": "12",
+        "label": "Buy on seller's recommendation"
+      },
+      {
+        "code": "786",
+        "label": "Any other (specify) ________"
+      }
+    ],
+    "g2_cp": [
+      {
+        "code": "1",
+        "label": "A quarter spoon of chicken powder"
+      },
+      {
+        "code": "2",
+        "label": "Half spoon of chicken powder"
+      },
+      {
+        "code": "3",
+        "label": "A teaspoon of chicken powder"
+      },
+      {
+        "code": "786",
+        "label": "Any other (specify) ________"
+      }
+    ],
+    "g3_cp": [
+      {
+        "code": "1",
+        "label": "At the beginning of cooking"
+      },
+      {
+        "code": "2",
+        "label": "While cooking, stir"
+      },
+      {
+        "code": "3",
+        "label": "While cooking, dissolve in a little water"
+      },
+      {
+        "code": "4",
+        "label": "While cooking, along with other spices"
+      },
+      {
+        "code": "5",
+        "label": "After the food is cooked, at the very end"
+      },
+      {
+        "code": "786",
+        "label": "Any other (specify) ________"
+      }
+    ],
+    "g1_cc": [
+      {
+        "code": "1",
+        "label": "Adds rich flavor"
+      },
+      {
+        "code": "2",
+        "label": "Enhances overall flavor"
+      },
+      {
+        "code": "3",
+        "label": "The family likes it"
+      },
+      {
+        "code": "4",
+        "label": "Quick and easy to use"
+      },
+      {
+        "code": "5",
+        "label": "Can be kept on the shelf for a long time"
+      },
+      {
+        "code": "6",
+        "label": "Ease of use in food preparation"
+      },
+      {
+        "code": "7",
+        "label": "The food has a uniform flavor"
+      },
+      {
+        "code": "8",
+        "label": "Saves time compared to making broth from scratch"
+      },
+      {
+        "code": "9",
+        "label": "Can be used in more than one way and in different recipes"
+      },
+      {
+        "code": "10",
+        "label": "Cost is less compared to fresh ingredients"
+      },
+      {
+        "code": "11",
+        "label": "Recommended by a culinary professional or chef"
+      },
+      {
+        "code": "12",
+        "label": "Buy on seller's recommendation"
+      },
+      {
+        "code": "786",
+        "label": "Any other (specify) ________"
+      }
+    ],
+    "g2_cc": [
+      {
+        "code": "1",
+        "label": "Half a chicken cube"
+      },
+      {
+        "code": "2",
+        "label": "A whole chicken cube"
+      },
+      {
+        "code": "3",
+        "label": "Half chicken cubes"
+      },
+      {
+        "code": "786",
+        "label": "Any other (specify) ________"
+      }
+    ],
+    "g3_cc": [
+      {
+        "code": "1",
+        "label": "At the beginning of cooking"
+      },
+      {
+        "code": "2",
+        "label": "While cooking, dissolve in a little water"
+      },
+      {
+        "code": "3",
+        "label": "While cooking, along with other spices"
+      },
+      {
+        "code": "4",
+        "label": "After the food is cooked, at the very end"
+      },
+      {
+        "code": "786",
+        "label": "Any other (specify) ________"
+      }
+    ],
+    "panel": [
+      {
+        "code": "MV",
+        "label": "Mix Vegetables (potatoes, peas & carrots)"
+      },
+      {
+        "code": "MD",
+        "label": "Mix Daal"
+      }
+    ],
+    "p1_r1": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "p2_r1": [
+      {
+        "code": "1",
+        "label": "Whole pack/cube"
+      },
+      {
+        "code": "2",
+        "label": "Three quarters of a pack/cube"
+      },
+      {
+        "code": "3",
+        "label": "Half pack/cube"
+      },
+      {
+        "code": "4",
+        "label": "One-fourth of a pack/cube"
+      },
+      {
+        "code": "5",
+        "label": "Less than a quarter of a pack/cube"
+      }
+    ],
+    "p3_r1": [
+      {
+        "code": "1",
+        "label": "Up to 50 grams"
+      },
+      {
+        "code": "2",
+        "label": "51 - 100 grams"
+      },
+      {
+        "code": "3",
+        "label": "101 - 200 grams"
+      },
+      {
+        "code": "4",
+        "label": "201 - 250 grams"
+      },
+      {
+        "code": "5",
+        "label": "More than 250 grams"
+      }
+    ],
+    "q1_r1": [
+      {
+        "code": "7",
+        "label": "Liked it a lot"
+      },
+      {
+        "code": "6",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "Not liked enough"
+      },
+      {
+        "code": "1",
+        "label": "Disliked a lot"
+      }
+    ],
+    "q4_r1": [
+      {
+        "code": "7",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "6",
+        "label": "I liked it"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like it"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q5_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q6_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q7_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q8_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "I didn't like it enough"
+      }
+    ],
+    "q9_r1": [
+      {
+        "code": "5",
+        "label": "Too Much"
+      },
+      {
+        "code": "4",
+        "label": "A little more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "A little less"
+      },
+      {
+        "code": "1",
+        "label": "Too Little"
+      }
+    ],
+    "q10_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q11_r1": [
+      {
+        "code": "5",
+        "label": "Too Much"
+      },
+      {
+        "code": "4",
+        "label": "A little more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "A little less"
+      },
+      {
+        "code": "1",
+        "label": "Too Little"
+      }
+    ],
+    "q12_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q13_r1": [
+      {
+        "code": "5",
+        "label": "Much deeper"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Substantially less profound"
+      }
+    ],
+    "q14_r1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q15_r1": [
+      {
+        "code": "5",
+        "label": "It seemed too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a bit more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q16_r1": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ],
+    "q17_r1": [
+      {
+        "code": "3",
+        "label": "Liked it"
+      },
+      {
+        "code": "2",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "1",
+        "label": "did not like"
+      }
+    ],
+    "q18_r1": [
+      {
+        "code": "3",
+        "label": "It tastes just like chicken"
+      },
+      {
+        "code": "2",
+        "label": "Well, it didn't taste like chicken, but it went well with this dish"
+      },
+      {
+        "code": "1",
+        "label": "It didn't taste like chicken at all, very artificial taste"
+      }
+    ],
+    "p1_r2": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "p2_r2": [
+      {
+        "code": "1",
+        "label": "Whole pack/cube"
+      },
+      {
+        "code": "2",
+        "label": "Three quarters of a pack/cube"
+      },
+      {
+        "code": "3",
+        "label": "Half pack/cube"
+      },
+      {
+        "code": "4",
+        "label": "One-fourth of a pack/cube"
+      },
+      {
+        "code": "5",
+        "label": "Less than a quarter of a pack/cube"
+      }
+    ],
+    "p3_r2": [
+      {
+        "code": "1",
+        "label": "Up to 50 grams"
+      },
+      {
+        "code": "2",
+        "label": "51 - 100 grams"
+      },
+      {
+        "code": "3",
+        "label": "101 - 200 grams"
+      },
+      {
+        "code": "4",
+        "label": "201 - 250 grams"
+      },
+      {
+        "code": "5",
+        "label": "More than 250 grams"
+      }
+    ],
+    "q1_r2": [
+      {
+        "code": "7",
+        "label": "Liked it a lot"
+      },
+      {
+        "code": "6",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "Not liked enough"
+      },
+      {
+        "code": "1",
+        "label": "Disliked a lot"
+      }
+    ],
+    "q4_r2": [
+      {
+        "code": "7",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "6",
+        "label": "I liked it"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like it"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q5_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q6_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q7_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q8_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "I didn't like it enough"
+      }
+    ],
+    "q9_r2": [
+      {
+        "code": "5",
+        "label": "Too Much"
+      },
+      {
+        "code": "4",
+        "label": "A little more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "A little less"
+      },
+      {
+        "code": "1",
+        "label": "Too Little"
+      }
+    ],
+    "q10_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q11_r2": [
+      {
+        "code": "5",
+        "label": "Too Much"
+      },
+      {
+        "code": "4",
+        "label": "A little more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "A little less"
+      },
+      {
+        "code": "1",
+        "label": "Too Little"
+      }
+    ],
+    "q12_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q13_r2": [
+      {
+        "code": "5",
+        "label": "Much deeper"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Substantially less profound"
+      }
+    ],
+    "q14_r2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q15_r2": [
+      {
+        "code": "5",
+        "label": "It seemed too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a bit more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q16_r2": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ],
+    "q17_r2": [
+      {
+        "code": "3",
+        "label": "Liked it"
+      },
+      {
+        "code": "2",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "1",
+        "label": "did not like"
+      }
+    ],
+    "q18_r2": [
+      {
+        "code": "3",
+        "label": "It tastes just like chicken"
+      },
+      {
+        "code": "2",
+        "label": "Well, it didn't taste like chicken, but it went well with this dish"
+      },
+      {
+        "code": "1",
+        "label": "It didn't taste like chicken at all, very artificial taste"
+      }
+    ],
+    "p1_r3": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "p2_r3": [
+      {
+        "code": "1",
+        "label": "Whole pack/cube"
+      },
+      {
+        "code": "2",
+        "label": "Three quarters of a pack/cube"
+      },
+      {
+        "code": "3",
+        "label": "Half pack/cube"
+      },
+      {
+        "code": "4",
+        "label": "One-fourth of a pack/cube"
+      },
+      {
+        "code": "5",
+        "label": "Less than a quarter of a pack/cube"
+      }
+    ],
+    "p3_r3": [
+      {
+        "code": "1",
+        "label": "Up to 50 grams"
+      },
+      {
+        "code": "2",
+        "label": "51 - 100 grams"
+      },
+      {
+        "code": "3",
+        "label": "101 - 200 grams"
+      },
+      {
+        "code": "4",
+        "label": "201 - 250 grams"
+      },
+      {
+        "code": "5",
+        "label": "More than 250 grams"
+      }
+    ],
+    "q1_r3": [
+      {
+        "code": "7",
+        "label": "Liked it a lot"
+      },
+      {
+        "code": "6",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "Not liked enough"
+      },
+      {
+        "code": "1",
+        "label": "Disliked a lot"
+      }
+    ],
+    "q4_r3": [
+      {
+        "code": "7",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "6",
+        "label": "I liked it"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like it"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q5_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q6_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q7_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q8_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "I didn't like it enough"
+      }
+    ],
+    "q9_r3": [
+      {
+        "code": "5",
+        "label": "Too Much"
+      },
+      {
+        "code": "4",
+        "label": "A little more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "A little less"
+      },
+      {
+        "code": "1",
+        "label": "Too Little"
+      }
+    ],
+    "q10_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q11_r3": [
+      {
+        "code": "5",
+        "label": "Too Much"
+      },
+      {
+        "code": "4",
+        "label": "A little more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "A little less"
+      },
+      {
+        "code": "1",
+        "label": "Too Little"
+      }
+    ],
+    "q12_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q13_r3": [
+      {
+        "code": "5",
+        "label": "Much deeper"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Substantially less profound"
+      }
+    ],
+    "q14_r3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q15_r3": [
+      {
+        "code": "5",
+        "label": "It seemed too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a bit more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q16_r3": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ],
+    "q17_r3": [
+      {
+        "code": "3",
+        "label": "Liked it"
+      },
+      {
+        "code": "2",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "1",
+        "label": "did not like"
+      }
+    ],
+    "q18_r3": [
+      {
+        "code": "3",
+        "label": "It tastes just like chicken"
+      },
+      {
+        "code": "2",
+        "label": "Well, it didn't taste like chicken, but it went well with this dish"
+      },
+      {
+        "code": "1",
+        "label": "It didn't taste like chicken at all, very artificial taste"
+      }
+    ],
+    "p1_r4": [
+      {
+        "code": "1",
+        "label": "Yes"
+      },
+      {
+        "code": "2",
+        "label": "No"
+      }
+    ],
+    "p2_r4": [
+      {
+        "code": "1",
+        "label": "Whole pack/cube"
+      },
+      {
+        "code": "2",
+        "label": "Three quarters of a pack/cube"
+      },
+      {
+        "code": "3",
+        "label": "Half pack/cube"
+      },
+      {
+        "code": "4",
+        "label": "One-fourth of a pack/cube"
+      },
+      {
+        "code": "5",
+        "label": "Less than a quarter of a pack/cube"
+      }
+    ],
+    "p3_r4": [
+      {
+        "code": "1",
+        "label": "Up to 50 grams"
+      },
+      {
+        "code": "2",
+        "label": "51 - 100 grams"
+      },
+      {
+        "code": "3",
+        "label": "101 - 200 grams"
+      },
+      {
+        "code": "4",
+        "label": "201 - 250 grams"
+      },
+      {
+        "code": "5",
+        "label": "More than 250 grams"
+      }
+    ],
+    "q1_r4": [
+      {
+        "code": "7",
+        "label": "Liked it a lot"
+      },
+      {
+        "code": "6",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "Not liked enough"
+      },
+      {
+        "code": "1",
+        "label": "Disliked a lot"
+      }
+    ],
+    "q4_r4": [
+      {
+        "code": "7",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "6",
+        "label": "I liked it"
+      },
+      {
+        "code": "5",
+        "label": "I liked something"
+      },
+      {
+        "code": "4",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "3",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like it"
+      },
+      {
+        "code": "1",
+        "label": "Not liked enough"
+      }
+    ],
+    "q5_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q6_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q7_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q8_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "I liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "I didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "I didn't like it enough"
+      }
+    ],
+    "q9_r4": [
+      {
+        "code": "5",
+        "label": "Too Much"
+      },
+      {
+        "code": "4",
+        "label": "A little more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "A little less"
+      },
+      {
+        "code": "1",
+        "label": "Too Little"
+      }
+    ],
+    "q10_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q11_r4": [
+      {
+        "code": "5",
+        "label": "Too Much"
+      },
+      {
+        "code": "4",
+        "label": "A little more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "A little less"
+      },
+      {
+        "code": "1",
+        "label": "Too Little"
+      }
+    ],
+    "q12_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q13_r4": [
+      {
+        "code": "5",
+        "label": "Much deeper"
+      },
+      {
+        "code": "4",
+        "label": "Something deeper"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "Something less profound"
+      },
+      {
+        "code": "1",
+        "label": "Substantially less profound"
+      }
+    ],
+    "q14_r4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q15_r4": [
+      {
+        "code": "5",
+        "label": "It seemed too much"
+      },
+      {
+        "code": "4",
+        "label": "It took a bit more"
+      },
+      {
+        "code": "3",
+        "label": "Perfectly fit (no more or less)"
+      },
+      {
+        "code": "2",
+        "label": "Something less"
+      },
+      {
+        "code": "1",
+        "label": "It took very little"
+      }
+    ],
+    "q16_r4": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ],
+    "q17_r4": [
+      {
+        "code": "3",
+        "label": "Liked it"
+      },
+      {
+        "code": "2",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "1",
+        "label": "did not like"
+      }
+    ],
+    "q18_r4": [
+      {
+        "code": "3",
+        "label": "It tastes just like chicken"
+      },
+      {
+        "code": "2",
+        "label": "Well, it didn't taste like chicken, but it went well with this dish"
+      },
+      {
+        "code": "1",
+        "label": "It didn't taste like chicken at all, very artificial taste"
+      }
+    ],
+    "claim_1": [
+      {
+        "code": "1",
+        "label": "Better than other powders and cubes, real chicken taste"
+      },
+      {
+        "code": "2",
+        "label": "Better than cubes, more delicious and real chicken taste"
+      },
+      {
+        "code": "3",
+        "label": "Real chicken taste, awesome from the rest of the powder"
+      },
+      {
+        "code": "4",
+        "label": "Real chicken taste, better than other powders"
+      }
+    ],
+    "hint_claim_1": [
+      {
+        "code": "باقی پاؤڈر اور کیوب سے بہتر، چکن کا اصلی ذائقہ,",
+        "label": "Better than other powders and cubes, real chicken taste",
+        "raw_value": "باقی پاؤڈر اور کیوب سے بہتر، چکن کا اصلی ذائقہ,"
+      },
+      {
+        "code": "کیوب سے بہتر، زیادہ مزیدار اور اصلی چکن کا ذائقہ,",
+        "label": "Better than cubes, more delicious and real chicken taste",
+        "raw_value": "کیوب سے بہتر، زیادہ مزیدار اور اصلی چکن کا ذائقہ,"
+      },
+      {
+        "code": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے بہتر,",
+        "label": "Real chicken taste, better than other powders",
+        "raw_value": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے بہتر,"
+      },
+      {
+        "code": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے لاجواب,",
+        "label": "Real chicken taste, awesome from the rest of the powder",
+        "raw_value": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے لاجواب,"
+      }
+    ],
+    "claim_2": [
+      {
+        "code": "1",
+        "label": "Better than other powders and cubes, real chicken taste"
+      },
+      {
+        "code": "2",
+        "label": "Better than cubes, more delicious and real chicken taste"
+      },
+      {
+        "code": "3",
+        "label": "Real chicken taste, awesome from the rest of the powder"
+      },
+      {
+        "code": "4",
+        "label": "Real chicken taste, better than other powders"
+      }
+    ],
+    "hint_claim_2": [
+      {
+        "code": "کیوب سے بہتر، زیادہ مزیدار اور اصلی چکن کا ذائقہ,",
+        "label": "Better than cubes, more delicious and real chicken taste",
+        "raw_value": "کیوب سے بہتر، زیادہ مزیدار اور اصلی چکن کا ذائقہ,"
+      },
+      {
+        "code": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے لاجواب,",
+        "label": "Real chicken taste, awesome from the rest of the powder",
+        "raw_value": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے لاجواب,"
+      },
+      {
+        "code": "باقی پاؤڈر اور کیوب سے بہتر، چکن کا اصلی ذائقہ,",
+        "label": "Better than other powders and cubes, real chicken taste",
+        "raw_value": "باقی پاؤڈر اور کیوب سے بہتر، چکن کا اصلی ذائقہ,"
+      },
+      {
+        "code": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے بہتر,",
+        "label": "Real chicken taste, better than other powders",
+        "raw_value": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے بہتر,"
+      }
+    ],
+    "claim_3": [
+      {
+        "code": "1",
+        "label": "Better than other powders and cubes, real chicken taste"
+      },
+      {
+        "code": "2",
+        "label": "Better than cubes, more delicious and real chicken taste"
+      },
+      {
+        "code": "3",
+        "label": "Real chicken taste, awesome from the rest of the powder"
+      },
+      {
+        "code": "4",
+        "label": "Real chicken taste, better than other powders"
+      }
+    ],
+    "hint_claim_3": [
+      {
+        "code": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے لاجواب,",
+        "label": "Real chicken taste, awesome from the rest of the powder",
+        "raw_value": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے لاجواب,"
+      },
+      {
+        "code": "کیوب سے بہتر، زیادہ مزیدار اور اصلی چکن کا ذائقہ,",
+        "label": "Better than cubes, more delicious and real chicken taste",
+        "raw_value": "کیوب سے بہتر، زیادہ مزیدار اور اصلی چکن کا ذائقہ,"
+      },
+      {
+        "code": "باقی پاؤڈر اور کیوب سے بہتر، چکن کا اصلی ذائقہ,",
+        "label": "Better than other powders and cubes, real chicken taste",
+        "raw_value": "باقی پاؤڈر اور کیوب سے بہتر، چکن کا اصلی ذائقہ,"
+      },
+      {
+        "code": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے بہتر,",
+        "label": "Real chicken taste, better than other powders",
+        "raw_value": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے بہتر,"
+      }
+    ],
+    "claim_4": [
+      {
+        "code": "1",
+        "label": "Better than other powders and cubes, real chicken taste"
+      },
+      {
+        "code": "2",
+        "label": "Better than cubes, more delicious and real chicken taste"
+      },
+      {
+        "code": "3",
+        "label": "Real chicken taste, awesome from the rest of the powder"
+      },
+      {
+        "code": "4",
+        "label": "Real chicken taste, better than other powders"
+      }
+    ],
+    "hint_claim_4": [
+      {
+        "code": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے بہتر,",
+        "label": "Real chicken taste, better than other powders",
+        "raw_value": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے بہتر,"
+      },
+      {
+        "code": "باقی پاؤڈر اور کیوب سے بہتر، چکن کا اصلی ذائقہ,",
+        "label": "Better than other powders and cubes, real chicken taste",
+        "raw_value": "باقی پاؤڈر اور کیوب سے بہتر، چکن کا اصلی ذائقہ,"
+      },
+      {
+        "code": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے لاجواب,",
+        "label": "Real chicken taste, awesome from the rest of the powder",
+        "raw_value": "اصلی چکن کا ذائقہ، باقی پاؤڈر سے لاجواب,"
+      },
+      {
+        "code": "کیوب سے بہتر، زیادہ مزیدار اور اصلی چکن کا ذائقہ,",
+        "label": "Better than cubes, more delicious and real chicken taste",
+        "raw_value": "کیوب سے بہتر، زیادہ مزیدار اور اصلی چکن کا ذائقہ,"
+      }
+    ],
+    "first_claim": [
+      {
+        "code": "1",
+        "label": "Better than other powders and cubes, real chicken taste"
+      },
+      {
+        "code": "2",
+        "label": "Better than cubes, more delicious and real chicken taste"
+      },
+      {
+        "code": "3",
+        "label": "Real chicken taste, awesome from the rest of the powder"
+      },
+      {
+        "code": "4",
+        "label": "Real chicken taste, better than other powders"
+      }
+    ],
+    "q21_c1": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q24_c1": [
+      {
+        "code": "5",
+        "label": "Felt quite unique"
+      },
+      {
+        "code": "4",
+        "label": "Something unique"
+      },
+      {
+        "code": "3",
+        "label": "Neither felt unique nor non-unique"
+      },
+      {
+        "code": "2",
+        "label": "Something seemed unusual"
+      },
+      {
+        "code": "1",
+        "label": "Felt quite un-unique"
+      }
+    ],
+    "q25_c1": [
+      {
+        "code": "5",
+        "label": "Totally believable"
+      },
+      {
+        "code": "4",
+        "label": "Somewhat believable"
+      },
+      {
+        "code": "3",
+        "label": "Neither felt believable nor unbelievable"
+      },
+      {
+        "code": "2",
+        "label": "It felt somewhat unbelievable"
+      },
+      {
+        "code": "1",
+        "label": "Totally unbelievable"
+      }
+    ],
+    "q26_c1": [
+      {
+        "code": "5",
+        "label": "Quite consistent"
+      },
+      {
+        "code": "4",
+        "label": "Something is relevant"
+      },
+      {
+        "code": "3",
+        "label": "Neither consistent nor inconsistent"
+      },
+      {
+        "code": "2",
+        "label": "Something is inconsistent"
+      },
+      {
+        "code": "1",
+        "label": "Quite inconsistent"
+      }
+    ],
+    "q27_c1": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ],
+    "second_claim": [
+      {
+        "code": "1",
+        "label": "Better than other powders and cubes, real chicken taste"
+      },
+      {
+        "code": "2",
+        "label": "Better than cubes, more delicious and real chicken taste"
+      },
+      {
+        "code": "3",
+        "label": "Real chicken taste, awesome from the rest of the powder"
+      },
+      {
+        "code": "4",
+        "label": "Real chicken taste, better than other powders"
+      }
+    ],
+    "q21_c2": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q24_c2": [
+      {
+        "code": "5",
+        "label": "Felt quite unique"
+      },
+      {
+        "code": "4",
+        "label": "Something unique"
+      },
+      {
+        "code": "3",
+        "label": "Neither felt unique nor non-unique"
+      },
+      {
+        "code": "2",
+        "label": "Something seemed unusual"
+      },
+      {
+        "code": "1",
+        "label": "Felt quite un-unique"
+      }
+    ],
+    "q25_c2": [
+      {
+        "code": "5",
+        "label": "Totally believable"
+      },
+      {
+        "code": "4",
+        "label": "Somewhat believable"
+      },
+      {
+        "code": "3",
+        "label": "Neither felt believable nor unbelievable"
+      },
+      {
+        "code": "2",
+        "label": "It felt somewhat unbelievable"
+      },
+      {
+        "code": "1",
+        "label": "Totally unbelievable"
+      }
+    ],
+    "q26_c2": [
+      {
+        "code": "5",
+        "label": "Quite consistent"
+      },
+      {
+        "code": "4",
+        "label": "Something is relevant"
+      },
+      {
+        "code": "3",
+        "label": "Neither consistent nor inconsistent"
+      },
+      {
+        "code": "2",
+        "label": "Something is inconsistent"
+      },
+      {
+        "code": "1",
+        "label": "Quite inconsistent"
+      }
+    ],
+    "q27_c2": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ],
+    "third_claim": [
+      {
+        "code": "1",
+        "label": "Better than other powders and cubes, real chicken taste"
+      },
+      {
+        "code": "2",
+        "label": "Better than cubes, more delicious and real chicken taste"
+      },
+      {
+        "code": "3",
+        "label": "Real chicken taste, awesome from the rest of the powder"
+      },
+      {
+        "code": "4",
+        "label": "Real chicken taste, better than other powders"
+      }
+    ],
+    "q21_c3": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q24_c3": [
+      {
+        "code": "5",
+        "label": "Felt quite unique"
+      },
+      {
+        "code": "4",
+        "label": "Something unique"
+      },
+      {
+        "code": "3",
+        "label": "Neither felt unique nor non-unique"
+      },
+      {
+        "code": "2",
+        "label": "Something seemed unusual"
+      },
+      {
+        "code": "1",
+        "label": "Felt quite un-unique"
+      }
+    ],
+    "q25_c3": [
+      {
+        "code": "5",
+        "label": "Totally believable"
+      },
+      {
+        "code": "4",
+        "label": "Somewhat believable"
+      },
+      {
+        "code": "3",
+        "label": "Neither felt believable nor unbelievable"
+      },
+      {
+        "code": "2",
+        "label": "It felt somewhat unbelievable"
+      },
+      {
+        "code": "1",
+        "label": "Totally unbelievable"
+      }
+    ],
+    "q26_c3": [
+      {
+        "code": "5",
+        "label": "Quite consistent"
+      },
+      {
+        "code": "4",
+        "label": "Something is relevant"
+      },
+      {
+        "code": "3",
+        "label": "Neither consistent nor inconsistent"
+      },
+      {
+        "code": "2",
+        "label": "Something is inconsistent"
+      },
+      {
+        "code": "1",
+        "label": "Quite inconsistent"
+      }
+    ],
+    "q27_c3": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ],
+    "fourth_claim": [
+      {
+        "code": "1",
+        "label": "Better than other powders and cubes, real chicken taste"
+      },
+      {
+        "code": "2",
+        "label": "Better than cubes, more delicious and real chicken taste"
+      },
+      {
+        "code": "3",
+        "label": "Real chicken taste, awesome from the rest of the powder"
+      },
+      {
+        "code": "4",
+        "label": "Real chicken taste, better than other powders"
+      }
+    ],
+    "q21_c4": [
+      {
+        "code": "5",
+        "label": "Liked it quite a bit"
+      },
+      {
+        "code": "4",
+        "label": "Liked something"
+      },
+      {
+        "code": "3",
+        "label": "Neither liked nor disliked"
+      },
+      {
+        "code": "2",
+        "label": "Didn't like something"
+      },
+      {
+        "code": "1",
+        "label": "Didn't like it enough"
+      }
+    ],
+    "q24_c4": [
+      {
+        "code": "5",
+        "label": "Felt quite unique"
+      },
+      {
+        "code": "4",
+        "label": "Something unique"
+      },
+      {
+        "code": "3",
+        "label": "Neither felt unique nor non-unique"
+      },
+      {
+        "code": "2",
+        "label": "Something seemed unusual"
+      },
+      {
+        "code": "1",
+        "label": "Felt quite un-unique"
+      }
+    ],
+    "q25_c4": [
+      {
+        "code": "5",
+        "label": "Totally believable"
+      },
+      {
+        "code": "4",
+        "label": "Somewhat believable"
+      },
+      {
+        "code": "3",
+        "label": "Neither felt believable nor unbelievable"
+      },
+      {
+        "code": "2",
+        "label": "It felt somewhat unbelievable"
+      },
+      {
+        "code": "1",
+        "label": "Totally unbelievable"
+      }
+    ],
+    "q26_c4": [
+      {
+        "code": "5",
+        "label": "Quite consistent"
+      },
+      {
+        "code": "4",
+        "label": "Something is relevant"
+      },
+      {
+        "code": "3",
+        "label": "Neither consistent nor inconsistent"
+      },
+      {
+        "code": "2",
+        "label": "Something is inconsistent"
+      },
+      {
+        "code": "1",
+        "label": "Quite inconsistent"
+      }
+    ],
+    "q27_c4": [
+      {
+        "code": "5",
+        "label": "Will definitely buy"
+      },
+      {
+        "code": "4",
+        "label": "Maybe buy it"
+      },
+      {
+        "code": "3",
+        "label": "Maybe buy, maybe not"
+      },
+      {
+        "code": "2",
+        "label": "Probably won't buy"
+      },
+      {
+        "code": "1",
+        "label": "Definitely not going to buy"
+      }
+    ]
+  },
+  "banner_cuts": [
+    "s2",
+    "city",
+    "area"
+  ],
+  "preserve_banner_cut_order": true,
+  "tabulation_groups": [
+    {
+      "heading": "SEC",
+      "label": "SEC",
+      "members": [
+        {
+          "key": "sec_a1",
+          "label": "A1",
+          "code": "1",
+          "value": "1"
+        },
+        {
+          "key": "sec_a2",
+          "label": "A2",
+          "code": "2",
+          "value": "1"
+        },
+        {
+          "key": "sec_b",
+          "label": "B",
+          "code": "3",
+          "value": "1"
+        },
+        {
+          "key": "sec_c",
+          "label": "C",
+          "code": "4",
+          "value": "1"
+        },
+        {
+          "key": "sec_d",
+          "label": "D",
+          "code": "5",
+          "value": "1"
+        },
+        {
+          "key": "sec_e1",
+          "label": "E1",
+          "code": "6",
+          "value": "1"
+        },
+        {
+          "key": "sec_e2",
+          "label": "E2",
+          "code": "7",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "custom_header_labels": {
+    "serial_no": "Question Paper Serial Number:",
+    "interviewer_name": "Name of Interviewer:",
+    "city": "City",
+    "acknowledge1": "Introduction: Aslam Wa Alaikum! My name is ________. I am from iris communications, a leading marketing research company in Pakistan. Iris communications conducts various research surveys regarding various products and services in Pakistan. The results of these surveys are provided to the respective company, which improves the quality of the products and services in the light of these results. Nowadays, we are conducting a research with people about their eating and drinking habits. I hope you will spare a few minutes of your valuable time to answer some of my questions.",
+    "s1": "S1 Have you been using chicken cubes or chicken powder in your daily meals in the last one to two months?",
+    "acknowledge2": "Interviewer said: Thank you for your cooperation. In this research study we will give you a sample of one chicken cube and three samples of chicken powder, which you will prepare in a mung masoor dal / mixed vegetable (potato, pea, carrot - depending on the panel). (Remember that 1 tablespoon is enough for 250 grams of raw dal and 1500 grams of cooked dal) These samples will be given to you at the end of this visit. During this time we will ask you some screening questions and ask for your consent as to whether or not you want to participate in this study. In the remaining visits of this study, you will be given more samples one by one.",
+    "s2": "Note the gender of S2 respondents?",
+    "s3": "S3 Do you or any member of your family or a close relative or friend work in any of these places?",
+    "s4": "S4 During the past six months, have you given any interview to a market research company related to a product in the market or are you a member of a panel of a research agency? Or have you been a member of any online panel of a research agency?",
+    "s5": "S5 We are interviewing women of a certain age. Please specify which age group you belong to?",
+    "s6": "S6 When it comes to choosing a brand of chicken cube / powder for home use, which of these sentences best describes your involvement?",
+    "acknowledge3": "S7 Which of the following brands of chicken cubes or chicken powder have you been using most regularly in the past 3 months?",
+    "s7_1": "S7 Chicken Cube",
+    "s7_1_other1": "other___________",
+    "s7_2": "S7 Chicken Powder",
+    "s7_2_other1": "other___________",
+    "s8": "S8 How often is this chicken cube or powder used in your home?",
+    "s9": "S9 In which dishes do you use this chicken cube or powder in your home?",
+    "s9_other1": "Any other (specify) ________",
+    "s10": "S10 In which dishes do you mostly use this chicken cube or powder in your home?",
+    "s11": "S11 Please tell me how much education you have had.",
+    "s12": "S12 Please tell me how much education the economic head of your household has received?",
+    "s13": "S13 Please tell me what is your source of livelihood/occupation?",
+    "s14": "S14 Please tell me what is the livelihood/occupation of the economic head of your household?",
+    "s15": "S15 What was the occupation of the financial head of your household before retirement?",
+    "acknowledge4": "Note: Recruit SEC-C, SEC-B, SEC-A and SEC-D respondents as per quota.",
+    "s16": "S16 Tell me if you are suffering from cold, flu, cough, allergy or any other illness?",
+    "s17": "S17 Would you like to participate in this survey?",
+    "acknowledge5": "Instructions for Programmer: The general questions portion will be asked only during the first visit when the first product placement is done. After the second visit, this section will not be part of the questionnaire. It will be asked according to the answers selected in Section S1.",
+    "g1_cp": "G1_CP Why do you use chicken powder in your food?",
+    "g1_cp_others1": "Besides",
+    "g2_cp": "G2_CP How much chicken powder do you use in your food when cooking for one time?",
+    "g2_cp_others1": "Besides",
+    "g3_cp": "G3_CP At what stage during cooking do you add the chicken powder?",
+    "g3_cp_others1": "Besides",
+    "g1_cc": "G1_CC Why do you use chicken cubes in your food?",
+    "g1_cc_others1": "Besides",
+    "g2_cc": "G2_CC How much chicken cubes do you use in your meal when you cook for one time?",
+    "g2_cc_others1": "Besides",
+    "g3_cc": "G3_CC At what stage do you add the chicken cubes while cooking?",
+    "g3_cc_others1": "Besides",
+    "respondent_name": "Name of Respondent:",
+    "address": "Complete Address:",
+    "area": "Area",
+    "mobile_no": "Mobile / Phone Number :",
+    "sample_code_1": "First sample code",
+    "sample_code_2": "The code for the second sample",
+    "sample_code_3": "The code for the third sample",
+    "sample_code_4": "The code for the fourth sample",
+    "acknowledge4_r1": "Interviewer said: Thank you very much for participating in this research study. Today we will take your feedback about the given product.",
+    "q0_sample_code_r1": "Q0 Note the code for the first sample.",
+    "p1_r1": "P1 Indicate whether you have used the given product.",
+    "p1a_r1": "P1A What are the reasons for not using the given product?",
+    "p2_r1": "P2 How much of the given product did you use to make this dish?",
+    "p2_r1_others1": "Give another explanation",
+    "p3_r1": "P3 How much dal did you use to make this dish?",
+    "acknowledge5_r1": "Speak Interviewer: Now you will answer some of my questions keeping in mind the dish made from the given sample.",
+    "q1_r1": "Q1 Tell me whether you like or dislike this dish overall? Note: If the respondent says they like it, ask if they like it, like it a lot, or like it a lot, and if they say they don't like it, ask them if they don't like it, don't like it enough, or don't like it a lot.",
+    "q2_r1": "Q2 What did you like about this dish? If you like even a small thing, tell them too.",
+    "q3_r1": "Q3 What did you like or dislike about this dish? If you don't like even a little thing, tell them.",
+    "q4_r1": "Q4 Do you like or dislike the overall appearance of this dish? Note: If the respondent says he likes the appearance, ask if he likes something, likes a lot, or likes a lot, and if he says he doesn't like it, ask if he doesn't like something, doesn't like it a lot, or doesn't like it a lot.",
+    "q5_r1": "Q5 Tell whether you liked or disliked the taste of this dish. Note: If the respondent says that he liked the taste, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q6_r1": "Q6 Tell me whether you liked or disliked the flavor of this dish. Note: If the respondent says they liked being full of flavor, then ask them if they liked or quite liked it, and if they say they did not like it, ask them if they disliked or quite disliked it.",
+    "q7_r1": "Q7 Tell me whether you liked or disliked the taste left in your mouth after eating this dish. Note: If the respondent says that he liked the taste in his mouth after eating, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q8_r1": "Q8 Tell me whether you liked or disliked the smell of this dish. Note: If the respondent says that he liked the smell, then he should be asked if he liked or quite liked it, and if he said that he did not like it, then ask him if he did not like or quite like it.",
+    "q9_r1": "Q9 Tell me whether you liked the flavor of this dish less, more or just right (neither less nor more)? Note: If the respondent says that the smell is more, ask a little more or a lot and if he says less, ask a little less or very little.",
+    "q10_r1": "Q10 Tell whether you liked or disliked the chicken flavor in this dish. Note: If the respondent says that he liked the chicken flavor in the dish, then he should be asked if he liked or liked anything and if he said that he did not like, then ask him if he did not like or did not like.",
+    "q11_r1": "Q11 Tell me whether you found the intensity of chicken flavor in this dish to be low, high or just right (not too much or too little) Note: If the respondent says that the intensity of chicken flavor is too much, ask for more or too much and if the respondent says that it is less, then ask for less or too little.",
+    "q12_r1": "Q12 Tell me whether you like or dislike the color of this dish. Note: If the respondent says that he liked the color of the dish, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q13_r1": "Q13 Tell me whether you liked the color of this dish less dark, more dark or just right (neither less nor more)? Note: If the respondent says that the color is too dark, ask for something darker or much darker and if the respondent says it is less dark, ask for something less dark or much less dark.",
+    "q14_r1": "Q14 Tell me if you like the salt in this dish? Note: If the respondent says that he liked the salt in the dish, then he should be asked if he liked something or liked the coffee, and if he said that he did not like it, then ask him if he did not like something or the coffee.",
+    "q15_r1": "Q15 Tell me whether you liked the salt in this dish less, more or just right (neither too much nor too little)? Note: If the respondent says that the salt was too much, then ask if it was a little more or quite a lot, and if the respondent says that it was less, then ask if it was a little less or a lot less.",
+    "q16_r1": "Q16 The chicken cube / powder sample we gave to make this dish. State if, this chicken cube / powder is available at the same shop where you usually buy chicken cube / powder, what is the probability that you will buy this chicken cube / powder or not? Note: If the respondent says I will buy it, ask her maybe I will buy it or definitely I will buy it and if she says she won't buy it, ask her maybe I won't buy it or definitely I won't buy it.",
+    "q17_r1": "Q17 Tell me whether you liked or disliked the combination of the taste of this dish and the chicken.",
+    "q18_r1": "Q18 Tell me how close you felt the taste of the chicken in this dish to the original taste?",
+    "q0_r2": "Q0 Note the code for the second sample.",
+    "p1_r2": "P1 Indicate whether you have used the given product.",
+    "p1a_r2": "P1A What are the reasons for not using the given product?",
+    "p2_r2": "P2 How much of the given product did you use to make this dish?",
+    "p2_r2_others1": "Give another explanation",
+    "p3_r2": "P3 How much dal did you use to make this dish?",
+    "acknowledge5_r2": "Speak Interviewer: Now you will answer some of my questions keeping in mind the dish made from the given sample.",
+    "q1_r2": "Q1 Tell me whether you like or dislike this dish overall? Note: If the respondent says they like it, ask if they like it, like it a lot, or like it a lot, and if they say they don't like it, ask them if they don't like it, don't like it enough, or don't like it a lot.",
+    "q2_r2": "Q2 What did you like about this dish? If you like even a small thing, tell them too.",
+    "q3_r2": "Q3 What did you like or dislike about this dish? If you don't like even a little thing, tell them.",
+    "q4_r2": "Q4 Do you like or dislike the overall appearance of this dish? Note: If the respondent says he likes the appearance, ask if he likes something, likes a lot, or likes a lot, and if he says he doesn't like it, ask if he doesn't like something, doesn't like it a lot, or doesn't like it a lot.",
+    "q5_r2": "Q5 Tell whether you liked or disliked the taste of this dish. Note: If the respondent says that he liked the taste, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q6_r2": "Q6 Tell me whether you liked or disliked the flavor of this dish. Note: If the respondent says they liked being full of flavor, then ask them if they liked or quite liked it, and if they say they did not like it, ask them if they disliked or quite disliked it.",
+    "q7_r2": "Q7 Tell me whether you liked or disliked the taste left in your mouth after eating this dish. Note: If the respondent says that he liked the taste in his mouth after eating, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q8_r2": "Q8 Tell me whether you liked or disliked the smell of this dish. Note: If the respondent says that he liked the smell, then he should be asked if he liked or quite liked it, and if he said that he did not like it, then ask him if he did not like or quite like it.",
+    "q9_r2": "Q9 Tell me whether you liked the flavor of this dish less, more or just right (neither less nor more)? Note: If the respondent says that the smell is more, ask a little more or a lot and if he says less, ask a little less or very little.",
+    "q10_r2": "Q10 Tell whether you liked or disliked the chicken flavor in this dish. Note: If the respondent says that he liked the chicken flavor in the dish, then he should be asked if he liked or liked anything and if he said that he did not like, then ask him if he did not like or did not like.",
+    "q11_r2": "Q11 Tell me whether you found the intensity of chicken flavor in this dish to be low, high or just right (not too much or too little) Note: If the respondent says that the intensity of chicken flavor is too much, ask for more or too much and if the respondent says that it is less, then ask for less or too little.",
+    "q12_r2": "Q12 Tell me whether you like or dislike the color of this dish. Note: If the respondent says that he liked the color of the dish, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q13_r2": "Q13 Tell me whether you liked the color of this dish less dark, more dark or just right (neither less nor more)? Note: If the respondent says that the color is too dark, ask for something darker or much darker and if the respondent says it is less dark, ask for something less dark or much less dark.",
+    "q14_r2": "Q14 Tell me if you like the salt in this dish? Note: If the respondent says that he liked the salt in the dish, then he should be asked if he liked something or liked the coffee, and if he said that he did not like it, then ask him if he did not like something or the coffee.",
+    "q15_r2": "Q15 Tell me whether you liked the salt in this dish less, more or just right (neither too much nor too little)? Note: If the respondent says that the salt was too much, then ask if it was a little more or quite a lot, and if the respondent says that it was less, then ask if it was a little less or a lot less.",
+    "q16_r2": "Q16 The chicken cube / powder sample we gave to make this dish. State if, this chicken cube / powder is available at the same shop where you usually buy chicken cube / powder, what is the probability that you will buy this chicken cube / powder or not? Note: If the respondent says I will buy it, ask her maybe I will buy it or definitely I will buy it and if she says she won't buy it, ask her maybe I won't buy it or definitely I won't buy it.",
+    "q17_r2": "Q17 Tell me whether you liked or disliked the combination of the taste of this dish and the chicken.",
+    "q18_r2": "Q18 Tell me how close you felt the taste of the chicken in this dish to the original taste?",
+    "q0_r3": "Q0 Note the code for the third sample.",
+    "p1_r3": "P1 Indicate whether you have used the given product.",
+    "p1a_r3": "P1A What are the reasons for not using the given product?",
+    "p2_r3": "P2 How much of the given product did you use to make this dish?",
+    "p2_r3_others1": "Give another explanation",
+    "p3_r3": "P3 How much dal did you use to make this dish?",
+    "acknowledge5_r3": "Speak Interviewer: Now you will answer some of my questions keeping in mind the dish made from the given sample.",
+    "q1_r3": "Q1 Tell me whether you like or dislike this dish overall? Note: If the respondent says they like it, ask if they like it, like it a lot, or like it a lot, and if they say they don't like it, ask them if they don't like it, don't like it enough, or don't like it a lot.",
+    "q2_r3": "Q2 What did you like about this dish? If you like even a small thing, tell them too.",
+    "q3_r3": "Q3 What did you like or dislike about this dish? If you don't like even a little thing, tell them.",
+    "q4_r3": "Q4 Do you like or dislike the overall appearance of this dish? Note: If the respondent says he likes the appearance, ask if he likes something, likes a lot, or likes a lot, and if he says he doesn't like it, ask if he doesn't like something, doesn't like it a lot, or doesn't like it a lot.",
+    "q5_r3": "Q5 Tell whether you liked or disliked the taste of this dish. Note: If the respondent says that he liked the taste, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q6_r3": "Q6 Tell me whether you liked or disliked the flavor of this dish. Note: If the respondent says they liked being full of flavor, then ask them if they liked or quite liked it, and if they say they did not like it, ask them if they disliked or quite disliked it.",
+    "q7_r3": "Q7 Tell me whether you liked or disliked the taste left in your mouth after eating this dish. Note: If the respondent says that he liked the taste in his mouth after eating, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q8_r3": "Q8 Tell me whether you liked or disliked the smell of this dish. Note: If the respondent says that he liked the smell, then he should be asked if he liked or quite liked it, and if he said that he did not like it, then ask him if he did not like or quite like it.",
+    "q9_r3": "Q9 Tell me whether you liked the flavor of this dish less, more or just right (neither less nor more)? Note: If the respondent says that the smell is more, ask a little more or a lot and if he says less, ask a little less or very little.",
+    "q10_r3": "Q10 Tell whether you liked or disliked the chicken flavor in this dish. Note: If the respondent says that he liked the chicken flavor in the dish, then he should be asked if he liked or liked anything and if he said that he did not like, then ask him if he did not like or did not like.",
+    "q11_r3": "Q11 Tell me whether you found the intensity of chicken flavor in this dish to be low, high or just right (not too much or too little) Note: If the respondent says that the intensity of chicken flavor is too much, ask for more or too much and if the respondent says that it is less, then ask for less or too little.",
+    "q12_r3": "Q12 Tell me whether you like or dislike the color of this dish. Note: If the respondent says that he liked the color of the dish, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q13_r3": "Q13 Tell me whether you liked the color of this dish less dark, more dark or just right (neither less nor more)? Note: If the respondent says that the color is too dark, ask for something darker or much darker and if the respondent says it is less dark, ask for something less dark or much less dark.",
+    "q14_r3": "Q14 Tell me if you like the salt in this dish? Note: If the respondent says that he liked the salt in the dish, then he should be asked if he liked something or liked the coffee, and if he said that he did not like it, then ask him if he did not like something or the coffee.",
+    "q15_r3": "Q15 Tell me whether you liked the salt in this dish less, more or just right (neither too much nor too little)? Note: If the respondent says that the salt was too much, then ask if it was a little more or quite a lot, and if the respondent says that it was less, then ask if it was a little less or a lot less.",
+    "q16_r3": "Q16 The chicken cube / powder sample we gave to make this dish. State if, this chicken cube / powder is available at the same shop where you usually buy chicken cube / powder, what is the probability that you will buy this chicken cube / powder or not? Note: If the respondent says I will buy it, ask her maybe I will buy it or definitely I will buy it and if she says she won't buy it, ask her maybe I won't buy it or definitely I won't buy it.",
+    "q17_r3": "Q17 Tell me whether you liked or disliked the combination of the taste of this dish and the chicken.",
+    "q18_r3": "Q18 Tell me how close you felt the taste of the chicken in this dish to the original taste?",
+    "q0_r4": "Q0 Note the code for the fourth sample.",
+    "p1_r4": "P1 Indicate whether you have used the given product.",
+    "p1a_r4": "P1A What are the reasons for not using the given product?",
+    "p2_r4": "P2 How much of the given product did you use to make this dish?",
+    "p2_r4_others1": "Give another explanation",
+    "p3_r4": "P3 How much dal did you use to make this dish?",
+    "acknowledge5_r4": "Speak Interviewer: Now you will answer some of my questions keeping in mind the dish made from the given sample.",
+    "q1_r4": "Q1 Tell me whether you like or dislike this dish overall? Note: If the respondent says they like it, ask if they like it, like it a lot, or like it a lot, and if they say they don't like it, ask them if they don't like it, don't like it enough, or don't like it a lot.",
+    "q2_r4": "Q2 What did you like about this dish? If you like even a small thing, tell them too.",
+    "q3_r4": "Q3 What did you like or dislike about this dish? If you don't like even a little thing, tell them.",
+    "q4_r4": "Q4 Do you like or dislike the overall appearance of this dish? Note: If the respondent says he likes the appearance, ask if he likes something, likes a lot, or likes a lot, and if he says he doesn't like it, ask if he doesn't like something, doesn't like it a lot, or doesn't like it a lot.",
+    "q5_r4": "Q5 Tell whether you liked or disliked the taste of this dish. Note: If the respondent says that he liked the taste, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q6_r4": "Q6 Tell me whether you liked or disliked the flavor of this dish. Note: If the respondent says they liked being full of flavor, then ask them if they liked or quite liked it, and if they say they did not like it, ask them if they disliked or quite disliked it.",
+    "q7_r4": "Q7 Tell me whether you liked or disliked the taste left in your mouth after eating this dish. Note: If the respondent says that he liked the taste in his mouth after eating, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q8_r4": "Q8 Tell me whether you liked or disliked the smell of this dish. Note: If the respondent says that he liked the smell, then he should be asked if he liked or quite liked it, and if he said that he did not like it, then ask him if he did not like or quite like it.",
+    "q9_r4": "Q9 Tell me whether you liked the flavor of this dish less, more or just right (neither less nor more)? Note: If the respondent says that the smell is more, ask a little more or a lot and if he says less, ask a little less or very little.",
+    "q10_r4": "Q10 Tell whether you liked or disliked the chicken flavor in this dish. Note: If the respondent says that he liked the chicken flavor in the dish, then he should be asked if he liked or liked anything and if he said that he did not like, then ask him if he did not like or did not like.",
+    "q11_r4": "Q11 Tell me whether you found the intensity of chicken flavor in this dish to be low, high or just right (not too much or too little) Note: If the respondent says that the intensity of chicken flavor is too much, ask for more or too much and if the respondent says that it is less, then ask for less or too little.",
+    "q12_r4": "Q12 Tell me whether you like or dislike the color of this dish. Note: If the respondent says that he liked the color of the dish, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q13_r4": "Q13 Tell me whether you liked the color of this dish less dark, more dark or just right (neither less nor more)? Note: If the respondent says that the color is too dark, ask for something darker or much darker and if the respondent says it is less dark, ask for something less dark or much less dark.",
+    "q14_r4": "Q14 Tell me if you like the salt in this dish? Note: If the respondent says that he liked the salt in the dish, then he should be asked if he liked something or liked the coffee, and if he said that he did not like it, then ask him if he did not like something or the coffee.",
+    "q15_r4": "Q15 Tell me whether you liked the salt in this dish less, more or just right (neither too much nor too little)? Note: If the respondent says that the salt was too much, then ask if it was a little more or quite a lot, and if the respondent says that it was less, then ask if it was a little less or a lot less.",
+    "q16_r4": "Q16 The chicken cube / powder sample we gave to make this dish. State if, this chicken cube / powder is available at the same shop where you usually buy chicken cube / powder, what is the probability that you will buy this chicken cube / powder or not? Note: If the respondent says I will buy it, ask her maybe I will buy it or definitely I will buy it and if she says she won't buy it, ask her maybe I won't buy it or definitely I won't buy it.",
+    "q17_r4": "Q17 Tell me whether you liked or disliked the combination of the taste of this dish and the chicken.",
+    "q18_r4": "Q18 Tell me how close you felt the taste of the chicken in this dish to the original taste?",
+    "acknowledge100": "Q19 Out of these four, which chicken cube / powder do you like the most?",
+    "acknowledge26": "Interviewer said: Now I will ask you some more questions related to claims. These questions will be about the same test products that you have used in this study.",
+    "acknowledge46": "The interviewer shows the claims to the respondent in turn.",
+    "q21_c1": "Q21 Overall did you like or dislike this product test claim? Note: If the respondent says that he liked the claim, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q22_c1": "Q22 Tell us what you liked about this product test claim? If you like even a small thing, tell them too. Claim:",
+    "q23_c1": "Q23 Tell us what you did not like about this product test claim? If you don't like even a small thing, tell them. Claim:",
+    "q24_c1": "Q24 How unique or non-unique did you find this product test claim? Note: If the respondent says the claim felt unique, ask if the claim felt unique enough, and if the respondent says it felt non-unique, ask them if the claim felt unique enough. Claim:",
+    "q25_c1": "Q25 How believable or unbelievable do you find this product test claim? Note: If the respondent says that the claim seems believable, ask if they find something believable enough, and if they say that they find it unbelievable, ask them if they find something unbelievable enough. Claim:",
+    "q26_c1": "Q26 How consistent or inconsistent is this product test claim with you? Note: If the respondent says the claim is consistent, ask if something is consistent or fairly consistent, and if the respondent says inconsistent, ask them if anything is inconsistent or fairly inconsistent. Claim:",
+    "q27_c1": "Q27 If this product is introduced in the market, will you buy this product because of this product test claim or not? Note: If the respondent says that she will buy because of the claim, then ask whether she will probably buy or definitely will buy and if she says she will not buy, then ask whether she will probably not buy or definitely won't buy. Claim:",
+    "q21_c2": "Q21 Overall did you like or dislike this product test claim? Note: If the respondent says that he liked the claim, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q22_c2": "Q22 Tell us what you liked about this product test claim? If you like even a small thing, tell them too. Claim:",
+    "q23_c2": "Q23 Tell us what you did not like about this product test claim? If you don't like even a small thing, tell them. Claim:",
+    "q24_c2": "Q24 How unique or non-unique did you find this product test claim? Note: If the respondent says the claim felt unique, ask if the claim felt unique enough, and if the respondent says it felt non-unique, ask them if the claim felt unique enough. Claim:",
+    "q25_c2": "Q25 How believable or unbelievable do you find this product test claim? Note: If the respondent says that the claim seems believable, ask if they find something believable enough, and if they say that they find it unbelievable, ask them if they find something unbelievable enough. Claim:",
+    "q26_c2": "Q26 How consistent or inconsistent is this product test claim with you? Note: If the respondent says the claim is consistent, ask if something is consistent or fairly consistent, and if the respondent says inconsistent, ask them if anything is inconsistent or fairly inconsistent. Claim:",
+    "q27_c2": "Q27 If this product is introduced in the market, will you buy this product because of this product test claim or not? Note: If the respondent says that she will buy because of the claim, then ask whether she will probably buy or definitely will buy and if she says she will not buy, then ask whether she will probably not buy or definitely won't buy. Claim:",
+    "q21_c3": "Q21 Overall did you like or dislike this product test claim? Note: If the respondent says that he liked the claim, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q22_c3": "Q22 Tell us what you liked about this product test claim? If you like even a small thing, tell them too. Claim:",
+    "q23_c3": "Q23 Tell us what you did not like about this product test claim? If you don't like even a small thing, tell them. Claim:",
+    "q24_c3": "Q24 How unique or non-unique did you find this product test claim? Note: If the respondent says the claim felt unique, ask if the claim felt unique enough, and if the respondent says it felt non-unique, ask them if the claim felt unique enough. Claim:",
+    "q25_c3": "Q25 How believable or unbelievable do you find this product test claim? Note: If the respondent says that the claim seems believable, ask if they find something believable enough, and if they say that they find it unbelievable, ask them if they find something unbelievable enough. Claim:",
+    "q26_c3": "Q26 How consistent or inconsistent is this product test claim with you? Note: If the respondent says the claim is consistent, ask if something is consistent or fairly consistent, and if the respondent says inconsistent, ask them if anything is inconsistent or fairly inconsistent. Claim:",
+    "q27_c3": "Q27 If this product is introduced in the market, will you buy this product because of this product test claim or not? Note: If the respondent says that she will buy because of the claim, then ask whether she will probably buy or definitely will buy and if she says she will not buy, then ask whether she will probably not buy or definitely won't buy. Claim:",
+    "q21_c4": "Q21 Overall did you like or dislike this product test claim? Note: If the respondent says that he liked the claim, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "q22_c4": "Q22 Tell us what you liked about this product test claim? If you like even a small thing, tell them too. Claim:",
+    "q23_c4": "Q23 Tell us what you did not like about this product test claim? If you don't like even a small thing, tell them. Claim:",
+    "q24_c4": "Q24 How unique or non-unique did you find this product test claim? Note: If the respondent says the claim felt unique, ask if the claim felt unique enough, and if the respondent says it felt non-unique, ask them if the claim felt unique enough. Claim:",
+    "q25_c4": "Q25 How believable or unbelievable do you find this product test claim? Note: If the respondent says that the claim seems believable, ask if they find something believable enough, and if they say that they find it unbelievable, ask them if they find something unbelievable enough. Claim:",
+    "q26_c4": "Q26 How consistent or inconsistent is this product test claim with you? Note: If the respondent says the claim is consistent, ask if something is consistent or fairly consistent, and if the respondent says inconsistent, ask them if anything is inconsistent or fairly inconsistent. Claim:",
+    "q27_c4": "Q27 If this product is introduced in the market, will you buy this product because of this product test claim or not? Note: If the respondent says that she will buy because of the claim, then ask whether she will probably buy or definitely will buy and if she says she will not buy, then ask whether she will probably not buy or definitely won't buy. Claim:",
+    "hint/serial_no": "Question Paper Serial Number:",
+    "hint/interviewer_name": "Name of Interviewer:",
+    "hint/city": "City",
+    "hint/acknowledge1": "Introduction: Aslam Wa Alaikum! My name is ________. I am from iris communications, a leading marketing research company in Pakistan. Iris communications conducts various research surveys regarding various products and services in Pakistan. The results of these surveys are provided to the respective company, which improves the quality of the products and services in the light of these results. Nowadays, we are conducting a research with people about their eating and drinking habits. I hope you will spare a few minutes of your valuable time to answer some of my questions.",
+    "hint/s1": "S1 Have you been using chicken cubes or chicken powder in your daily meals in the last one to two months?",
+    "hint/terminate1/acknowledge2": "Interviewer said: Thank you for your cooperation. In this research study we will give you a sample of one chicken cube and three samples of chicken powder, which you will prepare in a mung masoor dal / mixed vegetable (potato, pea, carrot - depending on the panel). (Remember that 1 tablespoon is enough for 250 grams of raw dal and 1500 grams of cooked dal) These samples will be given to you at the end of this visit. During this time we will ask you some screening questions and ask for your consent as to whether or not you want to participate in this study. In the remaining visits of this study, you will be given more samples one by one.",
+    "hint/terminate1/s2": "Note the gender of S2 respondents?",
+    "hint/terminate1/terminate2/s3": "S3 Do you or any member of your family or a close relative or friend work in any of these places?",
+    "hint/terminate1/terminate2/terminate3/s4": "S4 During the past six months, have you given any interview to a market research company related to a product in the market or are you a member of a panel of a research agency? Or have you been a member of any online panel of a research agency?",
+    "hint/terminate1/terminate2/terminate3/terminate4/s5": "S5 We are interviewing women of a certain age. Please specify which age group you belong to?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/s6": "S6 When it comes to choosing a brand of chicken cube / powder for home use, which of these sentences best describes your involvement?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/acknowledge3": "S7 Which of the following brands of chicken cubes or chicken powder have you been using most regularly in the past 3 months?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/s7_1": "S7 Chicken Cube",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/s7_1_other1": "other___________",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/s7_2": "S7 Chicken Powder",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/s7_2_other1": "other___________",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/s8": "S8 How often is this chicken cube or powder used in your home?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/s9": "S9 In which dishes do you use this chicken cube or powder in your home?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/s9_other1": "Any other (specify) ________",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/s10": "S10 In which dishes do you mostly use this chicken cube or powder in your home?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/s11": "S11 Please tell me how much education you have had.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/s12": "S12 Please tell me how much education the economic head of your household has received?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/s13": "S13 Please tell me what is your source of livelihood/occupation?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/s14": "S14 Please tell me what is the livelihood/occupation of the economic head of your household?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/s15": "S15 What was the occupation of the financial head of your household before retirement?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/acknowledge4": "Note: Recruit SEC-C, SEC-B, SEC-A and SEC-D respondents as per quota.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/s16": "S16 Tell me if you are suffering from cold, flu, cough, allergy or any other illness?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/s17": "S17 Would you like to participate in this survey?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/acknowledge5": "Instructions for Programmer: The general questions portion will be asked only during the first visit when the first product placement is done. After the second visit, this section will not be part of the questionnaire. It will be asked according to the answers selected in Section S1.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cp/g1_cp": "G1_CP Why do you use chicken powder in your food?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cp/g1_cp_others1": "Besides",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cp/g2_cp": "G2_CP How much chicken powder do you use in your food when cooking for one time?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cp/g2_cp_others1": "Besides",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cp/g3_cp": "G3_CP At what stage during cooking do you add the chicken powder?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cp/g3_cp_others1": "Besides",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cc/g1_cc": "G1_CC Why do you use chicken cubes in your food?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cc/g1_cc_others1": "Besides",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cc/g2_cc": "G2_CC How much chicken cubes do you use in your meal when you cook for one time?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cc/g2_cc_others1": "Besides",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cc/g3_cc": "G3_CC At what stage do you add the chicken cubes while cooking?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/dependency_group_cc/g3_cc_others1": "Besides",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/respondent_name": "Name of Respondent:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/address": "Complete Address:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/area": "Area",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/mobile_no": "Mobile / Phone Number :",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/sample_code_1": "First sample code",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/sample_code_2": "The code for the second sample",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/sample_code_3": "The code for the third sample",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/sample_code_4": "The code for the fourth sample",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/acknowledge4_r1": "Interviewer said: Thank you very much for participating in this research study. Today we will take your feedback about the given product.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/q0_sample_code_r1": "Q0 Note the code for the first sample.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/p1_r1": "P1 Indicate whether you have used the given product.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/p1a_r1": "P1A What are the reasons for not using the given product?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/p2_r1": "P2 How much of the given product did you use to make this dish?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/p2_r1_others1": "Give another explanation",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/p3_r1": "P3 How much dal did you use to make this dish?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/acknowledge5_r1": "Speak Interviewer: Now you will answer some of my questions keeping in mind the dish made from the given sample.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q1_r1": "Q1 Tell me whether you like or dislike this dish overall? Note: If the respondent says they like it, ask if they like it, like it a lot, or like it a lot, and if they say they don't like it, ask them if they don't like it, don't like it enough, or don't like it a lot.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q2_r1": "Q2 What did you like about this dish? If you like even a small thing, tell them too.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q3_r1": "Q3 What did you like or dislike about this dish? If you don't like even a little thing, tell them.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q4_r1": "Q4 Do you like or dislike the overall appearance of this dish? Note: If the respondent says he likes the appearance, ask if he likes something, likes a lot, or likes a lot, and if he says he doesn't like it, ask if he doesn't like something, doesn't like it a lot, or doesn't like it a lot.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q5_r1": "Q5 Tell whether you liked or disliked the taste of this dish. Note: If the respondent says that he liked the taste, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q6_r1": "Q6 Tell me whether you liked or disliked the flavor of this dish. Note: If the respondent says they liked being full of flavor, then ask them if they liked or quite liked it, and if they say they did not like it, ask them if they disliked or quite disliked it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q7_r1": "Q7 Tell me whether you liked or disliked the taste left in your mouth after eating this dish. Note: If the respondent says that he liked the taste in his mouth after eating, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q8_r1": "Q8 Tell me whether you liked or disliked the smell of this dish. Note: If the respondent says that he liked the smell, then he should be asked if he liked or quite liked it, and if he said that he did not like it, then ask him if he did not like or quite like it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q9_r1": "Q9 Tell me whether you liked the flavor of this dish less, more or just right (neither less nor more)? Note: If the respondent says that the smell is more, ask a little more or a lot and if he says less, ask a little less or very little.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q10_r1": "Q10 Tell whether you liked or disliked the chicken flavor in this dish. Note: If the respondent says that he liked the chicken flavor in the dish, then he should be asked if he liked or liked anything and if he said that he did not like, then ask him if he did not like or did not like.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q11_r1": "Q11 Tell me whether you found the intensity of chicken flavor in this dish to be low, high or just right (not too much or too little) Note: If the respondent says that the intensity of chicken flavor is too much, ask for more or too much and if the respondent says that it is less, then ask for less or too little.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q12_r1": "Q12 Tell me whether you like or dislike the color of this dish. Note: If the respondent says that he liked the color of the dish, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q13_r1": "Q13 Tell me whether you liked the color of this dish less dark, more dark or just right (neither less nor more)? Note: If the respondent says that the color is too dark, ask for something darker or much darker and if the respondent says it is less dark, ask for something less dark or much less dark.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q14_r1": "Q14 Tell me if you like the salt in this dish? Note: If the respondent says that he liked the salt in the dish, then he should be asked if he liked something or liked the coffee, and if he said that he did not like it, then ask him if he did not like something or the coffee.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q15_r1": "Q15 Tell me whether you liked the salt in this dish less, more or just right (neither too much nor too little)? Note: If the respondent says that the salt was too much, then ask if it was a little more or quite a lot, and if the respondent says that it was less, then ask if it was a little less or a lot less.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q16_r1": "Q16 The chicken cube / powder sample we gave to make this dish. State if, this chicken cube / powder is available at the same shop where you usually buy chicken cube / powder, what is the probability that you will buy this chicken cube / powder or not? Note: If the respondent says I will buy it, ask her maybe I will buy it or definitely I will buy it and if she says she won't buy it, ask her maybe I won't buy it or definitely I won't buy it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q17_r1": "Q17 Tell me whether you liked or disliked the combination of the taste of this dish and the chicken.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/q18_r1": "Q18 Tell me how close you felt the taste of the chicken in this dish to the original taste?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/q0_r2": "Q0 Note the code for the second sample.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/p1_r2": "P1 Indicate whether you have used the given product.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/p1a_r2": "P1A What are the reasons for not using the given product?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/p2_r2": "P2 How much of the given product did you use to make this dish?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/p2_r2_others1": "Give another explanation",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/p3_r2": "P3 How much dal did you use to make this dish?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/acknowledge5_r2": "Speak Interviewer: Now you will answer some of my questions keeping in mind the dish made from the given sample.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q1_r2": "Q1 Tell me whether you like or dislike this dish overall? Note: If the respondent says they like it, ask if they like it, like it a lot, or like it a lot, and if they say they don't like it, ask them if they don't like it, don't like it enough, or don't like it a lot.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q2_r2": "Q2 What did you like about this dish? If you like even a small thing, tell them too.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q3_r2": "Q3 What did you like or dislike about this dish? If you don't like even a little thing, tell them.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q4_r2": "Q4 Do you like or dislike the overall appearance of this dish? Note: If the respondent says he likes the appearance, ask if he likes something, likes a lot, or likes a lot, and if he says he doesn't like it, ask if he doesn't like something, doesn't like it a lot, or doesn't like it a lot.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q5_r2": "Q5 Tell whether you liked or disliked the taste of this dish. Note: If the respondent says that he liked the taste, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q6_r2": "Q6 Tell me whether you liked or disliked the flavor of this dish. Note: If the respondent says they liked being full of flavor, then ask them if they liked or quite liked it, and if they say they did not like it, ask them if they disliked or quite disliked it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q7_r2": "Q7 Tell me whether you liked or disliked the taste left in your mouth after eating this dish. Note: If the respondent says that he liked the taste in his mouth after eating, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q8_r2": "Q8 Tell me whether you liked or disliked the smell of this dish. Note: If the respondent says that he liked the smell, then he should be asked if he liked or quite liked it, and if he said that he did not like it, then ask him if he did not like or quite like it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q9_r2": "Q9 Tell me whether you liked the flavor of this dish less, more or just right (neither less nor more)? Note: If the respondent says that the smell is more, ask a little more or a lot and if he says less, ask a little less or very little.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q10_r2": "Q10 Tell whether you liked or disliked the chicken flavor in this dish. Note: If the respondent says that he liked the chicken flavor in the dish, then he should be asked if he liked or liked anything and if he said that he did not like, then ask him if he did not like or did not like.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q11_r2": "Q11 Tell me whether you found the intensity of chicken flavor in this dish to be low, high or just right (not too much or too little) Note: If the respondent says that the intensity of chicken flavor is too much, ask for more or too much and if the respondent says that it is less, then ask for less or too little.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q12_r2": "Q12 Tell me whether you like or dislike the color of this dish. Note: If the respondent says that he liked the color of the dish, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q13_r2": "Q13 Tell me whether you liked the color of this dish less dark, more dark or just right (neither less nor more)? Note: If the respondent says that the color is too dark, ask for something darker or much darker and if the respondent says it is less dark, ask for something less dark or much less dark.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q14_r2": "Q14 Tell me if you like the salt in this dish? Note: If the respondent says that he liked the salt in the dish, then he should be asked if he liked something or liked the coffee, and if he said that he did not like it, then ask him if he did not like something or the coffee.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q15_r2": "Q15 Tell me whether you liked the salt in this dish less, more or just right (neither too much nor too little)? Note: If the respondent says that the salt was too much, then ask if it was a little more or quite a lot, and if the respondent says that it was less, then ask if it was a little less or a lot less.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q16_r2": "Q16 The chicken cube / powder sample we gave to make this dish. State if, this chicken cube / powder is available at the same shop where you usually buy chicken cube / powder, what is the probability that you will buy this chicken cube / powder or not? Note: If the respondent says I will buy it, ask her maybe I will buy it or definitely I will buy it and if she says she won't buy it, ask her maybe I won't buy it or definitely I won't buy it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q17_r2": "Q17 Tell me whether you liked or disliked the combination of the taste of this dish and the chicken.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/q18_r2": "Q18 Tell me how close you felt the taste of the chicken in this dish to the original taste?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/q0_r3": "Q0 Note the code for the third sample.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/p1_r3": "P1 Indicate whether you have used the given product.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/p1a_r3": "P1A What are the reasons for not using the given product?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/p2_r3": "P2 How much of the given product did you use to make this dish?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/p2_r3_others1": "Give another explanation",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/p3_r3": "P3 How much dal did you use to make this dish?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/acknowledge5_r3": "Speak Interviewer: Now you will answer some of my questions keeping in mind the dish made from the given sample.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q1_r3": "Q1 Tell me whether you like or dislike this dish overall? Note: If the respondent says they like it, ask if they like it, like it a lot, or like it a lot, and if they say they don't like it, ask them if they don't like it, don't like it enough, or don't like it a lot.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q2_r3": "Q2 What did you like about this dish? If you like even a small thing, tell them too.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q3_r3": "Q3 What did you like or dislike about this dish? If you don't like even a little thing, tell them.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q4_r3": "Q4 Do you like or dislike the overall appearance of this dish? Note: If the respondent says he likes the appearance, ask if he likes something, likes a lot, or likes a lot, and if he says he doesn't like it, ask if he doesn't like something, doesn't like it a lot, or doesn't like it a lot.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q5_r3": "Q5 Tell whether you liked or disliked the taste of this dish. Note: If the respondent says that he liked the taste, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q6_r3": "Q6 Tell me whether you liked or disliked the flavor of this dish. Note: If the respondent says they liked being full of flavor, then ask them if they liked or quite liked it, and if they say they did not like it, ask them if they disliked or quite disliked it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q7_r3": "Q7 Tell me whether you liked or disliked the taste left in your mouth after eating this dish. Note: If the respondent says that he liked the taste in his mouth after eating, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q8_r3": "Q8 Tell me whether you liked or disliked the smell of this dish. Note: If the respondent says that he liked the smell, then he should be asked if he liked or quite liked it, and if he said that he did not like it, then ask him if he did not like or quite like it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q9_r3": "Q9 Tell me whether you liked the flavor of this dish less, more or just right (neither less nor more)? Note: If the respondent says that the smell is more, ask a little more or a lot and if he says less, ask a little less or very little.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q10_r3": "Q10 Tell whether you liked or disliked the chicken flavor in this dish. Note: If the respondent says that he liked the chicken flavor in the dish, then he should be asked if he liked or liked anything and if he said that he did not like, then ask him if he did not like or did not like.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q11_r3": "Q11 Tell me whether you found the intensity of chicken flavor in this dish to be low, high or just right (not too much or too little) Note: If the respondent says that the intensity of chicken flavor is too much, ask for more or too much and if the respondent says that it is less, then ask for less or too little.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q12_r3": "Q12 Tell me whether you like or dislike the color of this dish. Note: If the respondent says that he liked the color of the dish, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q13_r3": "Q13 Tell me whether you liked the color of this dish less dark, more dark or just right (neither less nor more)? Note: If the respondent says that the color is too dark, ask for something darker or much darker and if the respondent says it is less dark, ask for something less dark or much less dark.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q14_r3": "Q14 Tell me if you like the salt in this dish? Note: If the respondent says that he liked the salt in the dish, then he should be asked if he liked something or liked the coffee, and if he said that he did not like it, then ask him if he did not like something or the coffee.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q15_r3": "Q15 Tell me whether you liked the salt in this dish less, more or just right (neither too much nor too little)? Note: If the respondent says that the salt was too much, then ask if it was a little more or quite a lot, and if the respondent says that it was less, then ask if it was a little less or a lot less.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q16_r3": "Q16 The chicken cube / powder sample we gave to make this dish. State if, this chicken cube / powder is available at the same shop where you usually buy chicken cube / powder, what is the probability that you will buy this chicken cube / powder or not? Note: If the respondent says I will buy it, ask her maybe I will buy it or definitely I will buy it and if she says she won't buy it, ask her maybe I won't buy it or definitely I won't buy it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q17_r3": "Q17 Tell me whether you liked or disliked the combination of the taste of this dish and the chicken.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/q18_r3": "Q18 Tell me how close you felt the taste of the chicken in this dish to the original taste?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/q0_r4": "Q0 Note the code for the fourth sample.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/p1_r4": "P1 Indicate whether you have used the given product.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/p1a_r4": "P1A What are the reasons for not using the given product?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/p2_r4": "P2 How much of the given product did you use to make this dish?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/p2_r4_others1": "Give another explanation",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/p3_r4": "P3 How much dal did you use to make this dish?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/acknowledge5_r4": "Speak Interviewer: Now you will answer some of my questions keeping in mind the dish made from the given sample.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q1_r4": "Q1 Tell me whether you like or dislike this dish overall? Note: If the respondent says they like it, ask if they like it, like it a lot, or like it a lot, and if they say they don't like it, ask them if they don't like it, don't like it enough, or don't like it a lot.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q2_r4": "Q2 What did you like about this dish? If you like even a small thing, tell them too.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q3_r4": "Q3 What did you like or dislike about this dish? If you don't like even a little thing, tell them.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q4_r4": "Q4 Do you like or dislike the overall appearance of this dish? Note: If the respondent says he likes the appearance, ask if he likes something, likes a lot, or likes a lot, and if he says he doesn't like it, ask if he doesn't like something, doesn't like it a lot, or doesn't like it a lot.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q5_r4": "Q5 Tell whether you liked or disliked the taste of this dish. Note: If the respondent says that he liked the taste, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q6_r4": "Q6 Tell me whether you liked or disliked the flavor of this dish. Note: If the respondent says they liked being full of flavor, then ask them if they liked or quite liked it, and if they say they did not like it, ask them if they disliked or quite disliked it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q7_r4": "Q7 Tell me whether you liked or disliked the taste left in your mouth after eating this dish. Note: If the respondent says that he liked the taste in his mouth after eating, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q8_r4": "Q8 Tell me whether you liked or disliked the smell of this dish. Note: If the respondent says that he liked the smell, then he should be asked if he liked or quite liked it, and if he said that he did not like it, then ask him if he did not like or quite like it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q9_r4": "Q9 Tell me whether you liked the flavor of this dish less, more or just right (neither less nor more)? Note: If the respondent says that the smell is more, ask a little more or a lot and if he says less, ask a little less or very little.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q10_r4": "Q10 Tell whether you liked or disliked the chicken flavor in this dish. Note: If the respondent says that he liked the chicken flavor in the dish, then he should be asked if he liked or liked anything and if he said that he did not like, then ask him if he did not like or did not like.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q11_r4": "Q11 Tell me whether you found the intensity of chicken flavor in this dish to be low, high or just right (not too much or too little) Note: If the respondent says that the intensity of chicken flavor is too much, ask for more or too much and if the respondent says that it is less, then ask for less or too little.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q12_r4": "Q12 Tell me whether you like or dislike the color of this dish. Note: If the respondent says that he liked the color of the dish, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q13_r4": "Q13 Tell me whether you liked the color of this dish less dark, more dark or just right (neither less nor more)? Note: If the respondent says that the color is too dark, ask for something darker or much darker and if the respondent says it is less dark, ask for something less dark or much less dark.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q14_r4": "Q14 Tell me if you like the salt in this dish? Note: If the respondent says that he liked the salt in the dish, then he should be asked if he liked something or liked the coffee, and if he said that he did not like it, then ask him if he did not like something or the coffee.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q15_r4": "Q15 Tell me whether you liked the salt in this dish less, more or just right (neither too much nor too little)? Note: If the respondent says that the salt was too much, then ask if it was a little more or quite a lot, and if the respondent says that it was less, then ask if it was a little less or a lot less.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q16_r4": "Q16 The chicken cube / powder sample we gave to make this dish. State if, this chicken cube / powder is available at the same shop where you usually buy chicken cube / powder, what is the probability that you will buy this chicken cube / powder or not? Note: If the respondent says I will buy it, ask her maybe I will buy it or definitely I will buy it and if she says she won't buy it, ask her maybe I won't buy it or definitely I won't buy it.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q17_r4": "Q17 Tell me whether you liked or disliked the combination of the taste of this dish and the chicken.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q18_r4": "Q18 Tell me how close you felt the taste of the chicken in this dish to the original taste?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/acknowledge100": "Q19 Out of these four, which chicken cube / powder do you like the most?",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/acknowledge26": "Interviewer said: Now I will ask you some more questions related to claims. These questions will be about the same test products that you have used in this study.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/acknowledge46": "The interviewer shows the claims to the respondent in turn.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q21_c1": "Q21 Overall did you like or dislike this product test claim? Note: If the respondent says that he liked the claim, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q22_c1": "Q22 Tell us what you liked about this product test claim? If you like even a small thing, tell them too. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q23_c1": "Q23 Tell us what you did not like about this product test claim? If you don't like even a small thing, tell them. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q24_c1": "Q24 How unique or non-unique did you find this product test claim? Note: If the respondent says the claim felt unique, ask if the claim felt unique enough, and if the respondent says it felt non-unique, ask them if the claim felt unique enough. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q25_c1": "Q25 How believable or unbelievable do you find this product test claim? Note: If the respondent says that the claim seems believable, ask if they find something believable enough, and if they say that they find it unbelievable, ask them if they find something unbelievable enough. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q26_c1": "Q26 How consistent or inconsistent is this product test claim with you? Note: If the respondent says the claim is consistent, ask if something is consistent or fairly consistent, and if the respondent says inconsistent, ask them if anything is inconsistent or fairly inconsistent. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q27_c1": "Q27 If this product is introduced in the market, will you buy this product because of this product test claim or not? Note: If the respondent says that she will buy because of the claim, then ask whether she will probably buy or definitely will buy and if she says she will not buy, then ask whether she will probably not buy or definitely won't buy. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q21_c2": "Q21 Overall did you like or dislike this product test claim? Note: If the respondent says that he liked the claim, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q22_c2": "Q22 Tell us what you liked about this product test claim? If you like even a small thing, tell them too. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q23_c2": "Q23 Tell us what you did not like about this product test claim? If you don't like even a small thing, tell them. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q24_c2": "Q24 How unique or non-unique did you find this product test claim? Note: If the respondent says the claim felt unique, ask if the claim felt unique enough, and if the respondent says it felt non-unique, ask them if the claim felt unique enough. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q25_c2": "Q25 How believable or unbelievable do you find this product test claim? Note: If the respondent says that the claim seems believable, ask if they find something believable enough, and if they say that they find it unbelievable, ask them if they find something unbelievable enough. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q26_c2": "Q26 How consistent or inconsistent is this product test claim with you? Note: If the respondent says the claim is consistent, ask if something is consistent or fairly consistent, and if the respondent says inconsistent, ask them if anything is inconsistent or fairly inconsistent. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q27_c2": "Q27 If this product is introduced in the market, will you buy this product because of this product test claim or not? Note: If the respondent says that she will buy because of the claim, then ask whether she will probably buy or definitely will buy and if she says she will not buy, then ask whether she will probably not buy or definitely won't buy. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q21_c3": "Q21 Overall did you like or dislike this product test claim? Note: If the respondent says that he liked the claim, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q22_c3": "Q22 Tell us what you liked about this product test claim? If you like even a small thing, tell them too. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q23_c3": "Q23 Tell us what you did not like about this product test claim? If you don't like even a small thing, tell them. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q24_c3": "Q24 How unique or non-unique did you find this product test claim? Note: If the respondent says the claim felt unique, ask if the claim felt unique enough, and if the respondent says it felt non-unique, ask them if the claim felt unique enough. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q25_c3": "Q25 How believable or unbelievable do you find this product test claim? Note: If the respondent says that the claim seems believable, ask if they find something believable enough, and if they say that they find it unbelievable, ask them if they find something unbelievable enough. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q26_c3": "Q26 How consistent or inconsistent is this product test claim with you? Note: If the respondent says the claim is consistent, ask if something is consistent or fairly consistent, and if the respondent says inconsistent, ask them if anything is inconsistent or fairly inconsistent. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q27_c3": "Q27 If this product is introduced in the market, will you buy this product because of this product test claim or not? Note: If the respondent says that she will buy because of the claim, then ask whether she will probably buy or definitely will buy and if she says she will not buy, then ask whether she will probably not buy or definitely won't buy. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q21_c4": "Q21 Overall did you like or dislike this product test claim? Note: If the respondent says that he liked the claim, then he should be asked if he liked something or liked it enough, and if he said that he did not like it, then ask him if he did not like something or didn't like it enough.",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q22_c4": "Q22 Tell us what you liked about this product test claim? If you like even a small thing, tell them too. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q23_c4": "Q23 Tell us what you did not like about this product test claim? If you don't like even a small thing, tell them. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q24_c4": "Q24 How unique or non-unique did you find this product test claim? Note: If the respondent says the claim felt unique, ask if the claim felt unique enough, and if the respondent says it felt non-unique, ask them if the claim felt unique enough. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q25_c4": "Q25 How believable or unbelievable do you find this product test claim? Note: If the respondent says that the claim seems believable, ask if they find something believable enough, and if they say that they find it unbelievable, ask them if they find something unbelievable enough. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q26_c4": "Q26 How consistent or inconsistent is this product test claim with you? Note: If the respondent says the claim is consistent, ask if something is consistent or fairly consistent, and if the respondent says inconsistent, ask them if anything is inconsistent or fairly inconsistent. Claim:",
+    "hint/terminate1/terminate2/terminate3/terminate4/terminate5/terminate6/terminate7/terminate8/terminate9/terminate10/terminate11/terminate12/terminate13/terminate14/terminate15/terminate16/terminate17/terminate18/terminate19/terminate20/q27_c4": "Q27 If this product is introduced in the market, will you buy this product because of this product test claim or not? Note: If the respondent says that she will buy because of the claim, then ask whether she will probably buy or definitely will buy and if she says she will not buy, then ask whether she will probably not buy or definitely won't buy. Claim:"
+  },
+  "question_metrics": {},
+  "suggest_english_for_urdu": true,
+  "excel_styling": {
+    "coloringDirection": "row_wise",
+    "theme": "emerald",
+    "customPrimaryColor": "#1E3A8A",
+    "customSecondaryColor": "#DBEAFE",
+    "customStripeColor": "#F0F7FF",
+    "borderStyle": "bold",
+    "borderColor": "dark",
+    "applyToBothSheets": true,
+    "styleSheet1": true,
+    "styleSheet2": true
+  }
+}

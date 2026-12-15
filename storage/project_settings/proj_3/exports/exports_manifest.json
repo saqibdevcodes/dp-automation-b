@@ -1,0 +1,205 @@
+[
+  {
+    "file_id": "exp_1795507891_61ffd5",
+    "filename": "Tabulation_Crispy_Coating_HUT_Study_2026_20261124_131131.xlsx",
+    "created_at": "2026-11-24T08:11:31.593029+00:00",
+    "project_id": 3,
+    "form_id": "Crispy_Coating_HUT_Study_2026",
+    "form_name": "Crispy_Coating_HUT_Study_2026",
+    "file_size": "491.2 KB",
+    "file_size_bytes": 502997,
+    "records_count": 300,
+    "questions_count": 292,
+    "banner_cuts": [
+      "city",
+      "s1"
+    ],
+    "styling": {
+      "coloringDirection": "column_wise",
+      "theme": "classic_pastel",
+      "customPrimaryColor": "#1E3A8A",
+      "customSecondaryColor": "#DBEAFE",
+      "customStripeColor": "#F0F7FF",
+      "borderStyle": "thin",
+      "borderColor": "default",
+      "applyToBothSheets": true,
+      "styleSheet1": true,
+      "styleSheet2": true
+    },
+    "is_cleaned": false
+  },
+  {
+    "file_id": "exp_1795446663_480752",
+    "filename": "Cleaned_Tabulation_Biryani_Masala_Mix_HUT_2024_20261123_201103.xlsx",
+    "created_at": "2026-11-23T15:11:03.518788+00:00",
+    "project_id": 3,
+    "form_id": "Biryani_Masala_Mix_HUT_2024",
+    "form_name": "Biryani_Masala_Mix_HUT_2024",
+    "file_size": "890.9 KB",
+    "file_size_bytes": 912232,
+    "records_count": 583,
+    "questions_count": 330,
+    "banner_cuts": [
+      "s1",
+      "city"
+    ],
+    "styling": {
+      "coloringDirection": "header_only",
+      "theme": "indigo",
+      "customPrimaryColor": "#1E3A8A",
+      "customSecondaryColor": "#DBEAFE",
+      "customStripeColor": "#F0F7FF",
+      "borderStyle": "thin",
+      "borderColor": "light",
+      "applyToBothSheets": true,
+      "styleSheet1": true,
+      "styleSheet2": true
+    },
+    "is_cleaned": true
+  },
+  {
+    "file_id": "exp_1795445967_9addc8",
+    "filename": "Tabulation_Biryani_Masala_Mix_HUT_2024_20261123_195927.xlsx",
+    "created_at": "2026-11-23T14:59:28.085923+00:00",
+    "project_id": 3,
+    "form_id": "Biryani_Masala_Mix_HUT_2024",
+    "form_name": "Biryani_Masala_Mix_HUT_2024",
+    "file_size": "888.5 KB",
+    "file_size_bytes": 909812,
+    "records_count": 583,
+    "questions_count": 330,
+    "banner_cuts": [
+      "s1",
+      "city"
+    ],
+    "styling": {
+      "coloringDirection": "header_only",
+      "theme": "indigo",
+      "customPrimaryColor": "#1E3A8A",
+      "customSecondaryColor": "#DBEAFE",
+      "customStripeColor": "#F0F7FF",
+      "borderStyle": "thin",
+      "borderColor": "light",
+      "applyToBothSheets": true,
+      "styleSheet1": true,
+      "styleSheet2": true
+    },
+    "is_cleaned": false
+  },
+  {
+    "file_id": "exp_1795445835_22330a",
+    "filename": "Tabulation_Biryani_Masala_Mix_HUT_2024_20261123_195715.xlsx",
+    "created_at": "2026-11-23T14:57:15.489195+00:00",
+    "project_id": 3,
+    "form_id": "Biryani_Masala_Mix_HUT_2024",
+    "form_name": "Biryani_Masala_Mix_HUT_2024",
+    "file_size": "888.5 KB",
+    "file_size_bytes": 909812,
+    "records_count": 583,
+    "questions_count": 330,
+    "banner_cuts": [
+      "s1",
+      "city"
+    ],
+    "styling": {
+      "coloringDirection": "header_only",
+      "theme": "indigo",
+      "customPrimaryColor": "#1E3A8A",
+      "customSecondaryColor": "#DBEAFE",
+      "customStripeColor": "#F0F7FF",
+      "borderStyle": "thin",
+      "borderColor": "light",
+      "applyToBothSheets": true,
+      "styleSheet1": true,
+      "styleSheet2": true
+    },
+    "is_cleaned": false
+  },
+  {
+    "file_id": "exp_1795429534_0aa0ef",
+    "filename": "Tabulation_Biryani_Masala_Mix_HUT_2024_20261123_152534.xlsx",
+    "created_at": "2026-11-23T10:25:34.600819+00:00",
+    "project_id": 3,
+    "form_id": "Biryani_Masala_Mix_HUT_2024",
+    "form_name": "Biryani_Masala_Mix_HUT_2024",
+    "file_size": "917.0 KB",
+    "file_size_bytes": 938964,
+    "records_count": 583,
+    "questions_count": 331,
+    "banner_cuts": [
+      "city"
+    ],
+    "styling": {
+      "coloringDirection": "column_wise",
+      "theme": "classic_pastel",
+      "customPrimaryColor": "#1E3A8A",
+      "customSecondaryColor": "#DBEAFE",
+      "customStripeColor": "#F0F7FF",
+      "borderStyle": "thin",
+      "borderColor": "default",
+      "applyToBothSheets": true,
+      "styleSheet1": true,
+      "styleSheet2": true
+    },
+    "is_cleaned": false
+  },
+  {
+    "file_id": "exp_1795420690_96a274",
+    "filename": "Tabulation_Biryani_Masala_Mix_HUT_2024_20261123_125810.xlsx",
+    "created_at": "2026-11-23T07:58:10.620086+00:00",
+    "project_id": 3,
+    "form_id": "Biryani_Masala_Mix_HUT_2024",
+    "form_name": "Biryani_Masala_Mix_HUT_2024",
+    "file_size": "917.0 KB",
+    "file_size_bytes": 938962,
+    "records_count": 583,
+    "questions_count": 330,
+    "banner_cuts": [
+      "city",
+      "s1"
+    ],
+    "styling": {
+      "coloringDirection": "column_wise",
+      "theme": "classic_pastel",
+      "customPrimaryColor": "#1E3A8A",
+      "customSecondaryColor": "#DBEAFE",
+      "customStripeColor": "#F0F7FF",
+      "borderStyle": "thin",
+      "borderColor": "default",
+      "applyToBothSheets": true,
+      "styleSheet1": true,
+      "styleSheet2": true
+    },
+    "is_cleaned": false
+  },
+  {
+    "file_id": "exp_1795063219_9a06e8",
+    "filename": "Tabulation_Chicken_Powder_HUT_2026_20261119_094019.xlsx",
+    "created_at": "2026-11-19T04:40:19.395331+00:00",
+    "project_id": 3,
+    "form_id": "Chicken_Powder_HUT_2026",
+    "form_name": "Chicken_Powder_HUT_2026",
+    "file_size": "641.7 KB",
+    "file_size_bytes": 657118,
+    "records_count": 659,
+    "questions_count": 210,
+    "banner_cuts": [
+      "s2",
+      "city",
+      "area"
+    ],
+    "styling": {
+      "coloringDirection": "row_wise",
+      "theme": "emerald",
+      "customPrimaryColor": "#1E3A8A",
+      "customSecondaryColor": "#DBEAFE",
+      "customStripeColor": "#F0F7FF",
+      "borderStyle": "bold",
+      "borderColor": "dark",
+      "applyToBothSheets": true,
+      "styleSheet1": true,
+      "styleSheet2": true
+    },
+    "is_cleaned": false
+  }
+]
